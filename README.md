@@ -1,5 +1,9 @@
 # Benin Tour 🌍
 
+[![GitHub](https://img.shields.io/badge/GitHub-sha--riyat%2FBeninTour-blue?logo=github)](https://github.com/sha-riyat/BeninTour)
+[![Flutter](https://img.shields.io/badge/Flutter-3.19%2B-02569B?logo=flutter)](https://flutter.dev)
+[![Firebase](https://img.shields.io/badge/Firebase-Enabled-orange?logo=firebase)](https://firebase.google.com)
+
 **Benin Tour** est une application mobile Flutter (Android & iOS) permettant de découvrir les sites touristiques emblématiques du Bénin : monuments historiques, musées, sites naturels, plages, lieux spirituels, marchés et expériences culturelles immersives.
 
 L'application combine une interface moderne avec navigation par onglets, une carte interactive OpenStreetMap, l'authentification Firebase (Google, Facebook, mode invité), et un système de données hybride (Firebase Firestore + JSON local en fallback offline).
@@ -98,11 +102,11 @@ Avant de commencer, assurez-vous d'avoir installé :
 ### 1. Cloner le projet
 
 ```bash
-git clone <url-du-repo-git>
-cd benin_tour
+git clone https://github.com/sha-riyat/BeninTour.git
+cd BeninTour/benin_tour
 ```
 
-Si vous partez du code source sans Git, décompressez simplement l'archive et naviguez dans le dossier.
+Si vous partez du code source sans Git, décompressez simplement l'archive et naviguez dans le dossier `benin_tour`.
 
 ### 2. Installer Flutter
 
