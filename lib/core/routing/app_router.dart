@@ -11,6 +11,7 @@ import 'package:benin_tour/features/explore/presentation/pages/explore_page.dart
 import 'package:benin_tour/features/map/presentation/pages/map_page.dart';
 import 'package:benin_tour/features/favorites/presentation/pages/favorites_page.dart';
 import 'package:benin_tour/features/profile/presentation/pages/profile_page.dart';
+import 'package:benin_tour/features/profile/presentation/pages/about_page.dart';
 import 'package:benin_tour/features/place_detail/presentation/pages/place_detail_page.dart';
 
 final _rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'root');
@@ -124,6 +125,11 @@ final goRouterProvider = Provider<GoRouter>((ref) {
           return PlaceDetailPage(placeId: placeId, place: state.extra);
         },
       ),
+      GoRoute(
+        path: Routes.about,
+        name: Routes.about,
+        builder: (context, state) => const AboutPage(),
+      ),
     ],
   );
 });
@@ -138,6 +144,7 @@ class Routes {
   static const String profile = '/profile';
   static const String placeDetail = '/place/:id';
   static const String placeDetailName = 'place-detail';
+  static const String about = '/about';
 
   static String placeDetailPath(String id) => '/place/$id';
 }

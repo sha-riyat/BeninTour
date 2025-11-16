@@ -56,6 +56,12 @@ class ProfilePage extends HookConsumerWidget {
             ),
             const SizedBox(height: 32),
             ListTile(
+              leading: const Icon(Icons.info_outline),
+              title: const Text('À propos de Benin Tour'),
+              subtitle: const Text('Crédits et informations sur le projet'),
+              onTap: () => context.push(Routes.about),
+            ),
+            ListTile(
               leading: const Icon(Icons.lock_outline),
               title: const Text('Politique de confidentialité'),
               onTap: () {},
@@ -83,3 +89,5 @@ class ProfilePage extends HookConsumerWidget {
     );
   }
 }
+
+// Ancienne section Crédits déplacée vers AboutPage.
