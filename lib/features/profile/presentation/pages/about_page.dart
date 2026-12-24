@@ -1,177 +1,126 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import 'package:benin_tour/core/config/app_constants.dart';
+import 'package:benin_tour/core/theme/app_colors.dart';
+import 'package:benin_tour/core/theme/app_theme.dart';
+import 'package:benin_tour/core/widgets/benin_pattern_painter.dart';
+
 class AboutPage extends StatelessWidget {
   const AboutPage({super.key});
 
+  Future<void> _launchExternal(String url) async {
+    final uri = Uri.parse(url);
+    if (await canLaunchUrl(uri)) {
+      await launchUrl(uri, mode: LaunchMode.externalApplication);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
+    final palette = context.palette;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('À propos de Benin Tour')),
-      body: Padding(
-        padding: const EdgeInsets.all(24),
-        child: ListView(
-          children: <Widget>[
-            Text(
-              'Benin Tour',
-              style: textTheme.headlineSmall?.copyWith(
-                fontWeight: FontWeight.bold,
-              ),
+      appBar: AppBar(title: const Text('À propos')),
+      body: ListView(
+        padding: const EdgeInsets.all(22),
+        children: <Widget>[
+          Text(
+            'BENIN TOUR • VERSION ${AppConstants.appVersion}',
+            style: AppTheme.monoMeta(context, color: palette.terracotta),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            'Célébrer le patrimoine vivant du Bénin',
+            style: AppTheme.editorialSerif(context, fontSize: 28),
+          ),
+          const SizedBox(height: 14),
+          Text(
+            'Benin Tour est une application Android indépendante dédiée à la découverte des 101 sites emblématiques répartis dans les 12 départements du Bénin : palais royaux, musées, sites UNESCO, forêts sacrées, cascades, parcs nationaux et plages.',
+            style: Theme.of(context).textTheme.bodyLarge,
+          ),
+          const SizedBox(height: 22),
+          const BeninEditorialDivider(),
+          const SizedBox(height: 20),
+          Text('CRÉDITS & CONTRIBUTEURS', style: AppTheme.monoMeta(context)),
+          const SizedBox(height: 12),
+          _CreditCard(
+            name: 'Juvenal le Guide',
+            role: 'Guide touristique & contributeur principal de contenus',
+            linkLabel: 'TikTok : @juvenal_le_guide',
+            onTapLink: () => _launchExternal(
+              'https://www.tiktok.com/@juvenal_le_guide',
             ),
-            const SizedBox(height: 4),
-            Text(
-              'Version 1.0.0',
-              style: textTheme.bodySmall?.copyWith(color: Colors.black54),
-            ),
-            const SizedBox(height: 16),
-            Text(
-              'Benin Tour est une application mobile indépendante dédiée à la découverte des sites touristiques du Bénin : monuments, sites naturels, lieux spirituels, marchés et expériences immersives.',
-              style: textTheme.bodyMedium,
-            ),
-            const SizedBox(height: 24),
-            Text(
-              'Crédits',
-              style: textTheme.titleMedium?.copyWith(
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-            const SizedBox(height: 8),
-            Text(
-              'Les contenus de cette application ont été réalisés grâce aux contributions de passionnés du tourisme et de la culture béninoise.',
-              style: textTheme.bodySmall,
-            ),
-            const SizedBox(height: 12),
-            const _CreditLine(
-              name: 'Juvenal le Guide',
-              role: 'Guide touristique et contributeur principal de contenus',
-              extra: 'TikTok : @juvenal_le_guide',
-              url:
-                  'https://www.tiktok.com/@juvenal_le_guide?is_from_webapp=1&sender_device=pc',
-            ),
-            const _CreditLine(
-              name: 'Elie Hounsou',
-              role: 'Contributeur de contenus touristiques',
-            ),
-            const _CreditLine(
-              name: 'Shariyat Ganse',
-              role: 'Développement et conception de l’application',
-            ),
-            const SizedBox(height: 24),
-            Text(
-              'Contact',
-              style: textTheme.titleMedium?.copyWith(
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-            const SizedBox(height: 8),
-            Text(
-              'Pour toute suggestion, question ou collaboration, vous pouvez écrire à :',
-              style: textTheme.bodySmall,
-            ),
-            const SizedBox(height: 8),
-            GestureDetector(
-              onTap: () async {
-                final uri = Uri(scheme: 'mailto', path: 'sewaganse@gmail.com');
-                if (await canLaunchUrl(uri)) {
-                  await launchUrl(uri);
-                }
-              },
-              child: Text(
-                'sewaganse@gmail.com',
-                style: textTheme.bodyMedium?.copyWith(
-                  fontWeight: FontWeight.w600,
-                  color: Colors.teal,
-                  decoration: TextDecoration.underline,
-                ),
-              ),
-            ),
-          ],
-        ),
+          ),
+          const _CreditCard(
+            name: 'Elie Hounsou',
+            role: 'Contributeur de contenus touristiques et culturels',
+          ),
+          const _CreditCard(
+            name: 'Shariyat Ganse',
+            role: 'Conception, architecture & développement',
+          ),
+          const _CreditCard(
+            name: 'Communauté Wikimedia Commons & OpenStreetMap',
+            role: 'Photographies sous licences libres CC & données cartographiques',
+          ),
+          const SizedBox(height: 20),
+          Text('CONTACT', style: AppTheme.monoMeta(context)),
+          const SizedBox(height: 10),
+          OutlinedButton.icon(
+            onPressed: () =>
+                _launchExternal('mailto:${AppConstants.contactEmail}'),
+            icon: const Icon(Icons.mail_outline_rounded, size: 18),
+            label: const Text(AppConstants.contactEmail),
+          ),
+        ],
       ),
     );
   }
 }
 
-class _CreditLine extends StatelessWidget {
-  const _CreditLine({
+class _CreditCard extends StatelessWidget {
+  const _CreditCard({
     required this.name,
     required this.role,
-    this.extra,
-    this.url,
+    this.linkLabel,
+    this.onTapLink,
   });
 
   final String name;
   final String role;
-  final String? extra;
-  final String? url;
+  final String? linkLabel;
+  final VoidCallback? onTapLink;
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
+    final palette = context.palette;
+    return Container(
+      margin: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: palette.surface,
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: palette.hairline),
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: <Widget>[
-              const Icon(Icons.person_outline, size: 18, color: Colors.black54),
-              const SizedBox(width: 8),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: <Widget>[
-                    Text(
-                      name,
-                      style: textTheme.bodyMedium?.copyWith(
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                    Text(
-                      role,
-                      style: textTheme.bodySmall?.copyWith(
-                        color: Colors.black54,
-                      ),
-                    ),
-                  ],
+          Text(name, style: Theme.of(context).textTheme.titleSmall),
+          const SizedBox(height: 2),
+          Text(role, style: Theme.of(context).textTheme.bodySmall),
+          if (linkLabel != null && onTapLink != null) ...<Widget>[
+            const SizedBox(height: 6),
+            GestureDetector(
+              onTap: onTapLink,
+              child: Text(
+                linkLabel!,
+                style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                  color: palette.terracotta,
+                  fontWeight: FontWeight.w700,
+                  decoration: TextDecoration.underline,
                 ),
               ),
-            ],
-          ),
-          if (extra != null) ...<Widget>[
-            const SizedBox(height: 4),
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                const SizedBox(width: 26),
-                Expanded(
-                  child: GestureDetector(
-                    onTap: url == null
-                        ? null
-                        : () async {
-                            final uri = Uri.parse(url!);
-                            if (await canLaunchUrl(uri)) {
-                              await launchUrl(
-                                uri,
-                                mode: LaunchMode.externalApplication,
-                              );
-                            }
-                          },
-                    child: Text(
-                      extra!,
-                      style: textTheme.bodySmall?.copyWith(
-                        color: Colors.teal,
-                        decoration: url != null
-                            ? TextDecoration.underline
-                            : null,
-                      ),
-                    ),
-                  ),
-                ),
-              ],
             ),
           ],
         ],

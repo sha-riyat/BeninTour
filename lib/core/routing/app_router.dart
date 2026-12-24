@@ -1,69 +1,51 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import 'package:benin_tour/core/widgets/home_shell_page.dart';
+import 'package:benin_tour/features/auth/domain/entities/auth_session.dart';
 import 'package:benin_tour/features/auth/presentation/controllers/auth_controller.dart';
 import 'package:benin_tour/features/auth/presentation/pages/welcome_page.dart';
-import 'package:benin_tour/features/explore/presentation/pages/explore_page.dart';
-import 'package:benin_tour/features/map/presentation/pages/map_page.dart';
 import 'package:benin_tour/features/favorites/presentation/pages/favorites_page.dart';
-import 'package:benin_tour/features/profile/presentation/pages/profile_page.dart';
+import 'package:benin_tour/features/map/presentation/pages/map_page.dart';
+import 'package:benin_tour/features/passport/presentation/pages/passport_page.dart';
+import 'package:benin_tour/features/places/domain/entities/place.dart';
+import 'package:benin_tour/features/places/presentation/pages/explore_page.dart';
+import 'package:benin_tour/features/places/presentation/pages/place_detail_page.dart';
 import 'package:benin_tour/features/profile/presentation/pages/about_page.dart';
-import 'package:benin_tour/features/place_detail/presentation/pages/place_detail_page.dart';
+import 'package:benin_tour/features/profile/presentation/pages/legal_page.dart';
+import 'routes.dart';
 
 final _rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'root');
 
-class _AuthStateListenable extends ChangeNotifier {
-  _AuthStateListenable(this._stream) {
-    _subscription = _stream.listen((_) {
-      notifyListeners();
-    });
-  }
-
-  final Stream _stream;
-  late final StreamSubscription _subscription;
-
-  @override
-  void dispose() {
-    _subscription.cancel();
-    super.dispose();
-  }
-}
-
+/// Instance unique de GoRouter (jamais recréée au changement d'auth grâce à `ref.listen`).
+/// Corrige définitivement le blocage du mode invité (`AuthGuest` -> accès complet).
 final goRouterProvider = Provider<GoRouter>((ref) {
-  final authState = ref.watch(authControllerProvider);
+  final refreshNotifier = ValueNotifier<int>(0);
+  ref.onDispose(refreshNotifier.dispose);
+
+  ref.listen<AuthSession>(authControllerProvider, (_, _) {
+    refreshNotifier.value++;
+  });
 
   return GoRouter(
     navigatorKey: _rootNavigatorKey,
     initialLocation: Routes.welcome,
-    refreshListenable: _AuthStateListenable(
-      ref.watch(authControllerProvider.notifier).stream,
-    ),
+    refreshListenable: refreshNotifier,
     redirect: (context, state) {
-      final isSplash = state.fullPath == null;
-      final isWelcome = state.fullPath == Routes.welcome;
+      final session = ref.read(authControllerProvider);
+      final location = state.matchedLocation;
+      final isWelcome = location == Routes.welcome;
 
-      // Tant que le statut n'est pas connu, on ne redirige pas.
-      if (authState.status == AuthStatus.unknown || isSplash) {
-        return null;
+      if (session is AuthUnknown) return null;
+
+      // Invité ou connecté Google -> accès libre à l'app
+      if (session.canEnterApp) {
+        return isWelcome ? Routes.explore : null;
       }
 
-      final isAuthenticated = authState.status == AuthStatus.authenticated;
-
-      // Utilisateur non connecté -> forcer l'écran de bienvenue.
-      if (!isAuthenticated && !isWelcome) {
-        return Routes.welcome;
-      }
-
-      // Utilisateur connecté qui essaie d'aller sur /welcome -> envoyer vers l'accueil (explore).
-      if (isAuthenticated && isWelcome) {
-        return Routes.explore;
-      }
-
-      return null;
+      // Non authentifié -> retour écran de bienvenue
+      return isWelcome ? null : Routes.welcome;
     },
     routes: <RouteBase>[
       GoRoute(
@@ -106,12 +88,12 @@ final goRouterProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-            initialLocation: Routes.profile,
+            initialLocation: Routes.passport,
             routes: <RouteBase>[
               GoRoute(
-                path: Routes.profile,
-                name: Routes.profile,
-                builder: (context, state) => const ProfilePage(),
+                path: Routes.passport,
+                name: Routes.passport,
+                builder: (context, state) => const PassportPage(),
               ),
             ],
           ),
@@ -120,31 +102,28 @@ final goRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: Routes.placeDetail,
         name: Routes.placeDetailName,
+        parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) {
-          final placeId = state.pathParameters['id'] ?? '';
-          return PlaceDetailPage(placeId: placeId, place: state.extra);
+          final id = state.pathParameters['id'] ?? '';
+          final extra = state.extra;
+          return PlaceDetailPage(
+            placeId: id,
+            initialPlace: extra is Place ? extra : null,
+          );
         },
       ),
       GoRoute(
         path: Routes.about,
         name: Routes.about,
+        parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => const AboutPage(),
+      ),
+      GoRoute(
+        path: Routes.legal,
+        name: Routes.legal,
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const LegalPage(),
       ),
     ],
   );
 });
-
-class Routes {
-  const Routes._();
-
-  static const String welcome = '/welcome';
-  static const String explore = '/explore';
-  static const String map = '/map';
-  static const String favorites = '/favorites';
-  static const String profile = '/profile';
-  static const String placeDetail = '/place/:id';
-  static const String placeDetailName = 'place-detail';
-  static const String about = '/about';
-
-  static String placeDetailPath(String id) => '/place/$id';
-}
