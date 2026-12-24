@@ -1,15 +1,16 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 
-import 'package:benin_tour/core/config/app_config.dart';
+import 'package:benin_tour/features/favorites/presentation/controllers/favorites_controller.dart';
+import 'floating_glass_dock.dart';
 
-class HomeShellPage extends HookConsumerWidget {
+class HomeShellPage extends ConsumerWidget {
   const HomeShellPage({super.key, required this.navigationShell});
 
   final StatefulNavigationShell navigationShell;
 
-  void _onDestinationSelected(int index) {
+  void _onSelected(int index) {
     navigationShell.goBranch(
       index,
       initialLocation: index == navigationShell.currentIndex,
@@ -18,35 +19,36 @@ class HomeShellPage extends HookConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final favoritesCount =
+        ref.watch(favoritesControllerProvider).asData?.value.length ?? 0;
+
     return Scaffold(
-      backgroundColor: Colors.white,
-      body: SafeArea(child: navigationShell),
-      bottomNavigationBar: NavigationBar(
-        height: 72,
-        elevation: 0,
-        indicatorColor: AppConfig.primaryColor.withValues(alpha: 0.12),
-        selectedIndex: navigationShell.currentIndex,
-        onDestinationSelected: _onDestinationSelected,
-        destinations: const <NavigationDestination>[
-          NavigationDestination(
-            icon: Icon(Icons.explore_outlined),
-            selectedIcon: Icon(Icons.explore),
+      extendBody: true,
+      body: navigationShell,
+      bottomNavigationBar: FloatingGlassDock(
+        currentIndex: navigationShell.currentIndex,
+        onSelected: _onSelected,
+        items: <FloatingDockItem>[
+          const FloatingDockItem(
             label: 'Explorer',
+            icon: Icons.explore_outlined,
+            activeIcon: Icons.explore_rounded,
           ),
-          NavigationDestination(
-            icon: Icon(Icons.map_outlined),
-            selectedIcon: Icon(Icons.map),
+          const FloatingDockItem(
             label: 'Carte',
+            icon: Icons.map_outlined,
+            activeIcon: Icons.map_rounded,
           ),
-          NavigationDestination(
-            icon: Icon(Icons.favorite_border),
-            selectedIcon: Icon(Icons.favorite),
+          FloatingDockItem(
             label: 'Favoris',
+            icon: Icons.bookmark_border_rounded,
+            activeIcon: Icons.bookmark_rounded,
+            badgeCount: favoritesCount,
           ),
-          NavigationDestination(
-            icon: Icon(Icons.person_outline),
-            selectedIcon: Icon(Icons.person),
-            label: 'Profil',
+          const FloatingDockItem(
+            label: 'Passeport',
+            icon: Icons.workspace_premium_outlined,
+            activeIcon: Icons.workspace_premium_rounded,
           ),
         ],
       ),
