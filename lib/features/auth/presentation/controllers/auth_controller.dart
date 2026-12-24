@@ -1,159 +1,114 @@
+import 'dart:async';
 import 'dart:developer' as developer;
 
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_facebook_auth/flutter_facebook_auth.dart';
-import 'package:google_sign_in/google_sign_in.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
-enum AuthStatus { unknown, guest, authenticated }
+import '../../data/repositories/firebase_auth_repository.dart';
+import '../../domain/entities/auth_session.dart';
 
-@immutable
-class AuthState {
-  const AuthState({
-    this.status = AuthStatus.unknown,
-    this.user,
-    this.isLoading = false,
-    this.errorMessage,
-  });
-
-  final AuthStatus status;
-  final User? user;
-  final bool isLoading;
-  final String? errorMessage;
-
-  AuthState copyWith({
-    AuthStatus? status,
-    User? user,
-    bool? isLoading,
-    String? errorMessage,
-  }) {
-    return AuthState(
-      status: status ?? this.status,
-      user: user ?? this.user,
-      isLoading: isLoading ?? this.isLoading,
-      errorMessage: errorMessage,
-    );
-  }
-}
-
-final firebaseAuthProvider = Provider<FirebaseAuth>((ref) {
-  return FirebaseAuth.instance;
-});
-
-final authControllerProvider = StateNotifierProvider<AuthController, AuthState>(
-  (ref) {
-    return AuthController(ref);
-  },
+final authControllerProvider = NotifierProvider<AuthController, AuthSession>(
+  AuthController.new,
 );
 
-class AuthController extends StateNotifier<AuthState> {
-  AuthController(this._ref) : super(const AuthState()) {
-    _init();
+/// Contrôleur d'authentification Riverpod 3 (Notifier pur, sans StateNotifier).
+class AuthController extends Notifier<AuthSession> {
+  static const String _guestPrefKey = 'benin_tour_guest_mode_v2';
+  final SharedPreferencesAsync _prefs = SharedPreferencesAsync();
+  StreamSubscription<AuthUser?>? _authSub;
+
+  @override
+  AuthSession build() {
+    final repo = ref.read(authRepositoryProvider);
+
+    ref.onDispose(() {
+      _authSub?.cancel();
+    });
+
+    _authSub = repo.watchAuthUser().listen((user) {
+      if (!ref.mounted) return;
+      if (user != null) {
+        state = AuthAuthenticated(user);
+      } else if (state is AuthAuthenticated) {
+        state = const AuthUnauthenticated();
+      }
+    });
+
+    final current = repo.currentUser;
+    if (current != null) {
+      return AuthAuthenticated(current);
+    }
+
+    _restoreGuestPreference();
+    return const AuthUnknown();
   }
 
-  final Ref _ref;
-
-  FirebaseAuth get _auth => _ref.read(firebaseAuthProvider);
-
-  void _init() {
-    final currentUser = _auth.currentUser;
-    if (currentUser != null) {
-      state = state.copyWith(
-        status: AuthStatus.authenticated,
-        user: currentUser,
-      );
-    } else {
-      state = state.copyWith(status: AuthStatus.guest);
+  Future<void> _restoreGuestPreference() async {
+    final isGuest = await _prefs.getBool(_guestPrefKey) ?? false;
+    if (!ref.mounted) return;
+    if (state is AuthUnknown) {
+      state = isGuest ? const AuthGuest() : const AuthUnauthenticated();
     }
   }
 
   Future<void> continueAsGuest() async {
-    state = state.copyWith(status: AuthStatus.guest, user: null);
+    await _prefs.setBool(_guestPrefKey, true);
+    state = const AuthGuest();
   }
 
   Future<void> signInWithGoogle() async {
-    try {
-      state = state.copyWith(isLoading: true, errorMessage: null);
-      developer.log('Attempting Google sign-in...', name: 'AuthController');
-      final googleUser = await GoogleSignIn(scopes: <String>['email']).signIn();
-      developer.log('Google user: $googleUser', name: 'AuthController');
-      if (googleUser == null) {
-        developer.log(
-          'Google sign-in cancelled by user',
-          name: 'AuthController',
-        );
-        state = state.copyWith(isLoading: false);
-        return;
-      }
-      final googleAuth = await googleUser.authentication;
-      developer.log(
-        'Google auth: accessToken=${googleAuth.accessToken != null}, idToken=${googleAuth.idToken != null}',
-        name: 'AuthController',
-      );
-      final credential = GoogleAuthProvider.credential(
-        accessToken: googleAuth.accessToken,
-        idToken: googleAuth.idToken,
-      );
-      developer.log(
-        'Signing in with Firebase credential...',
-        name: 'AuthController',
-      );
-      final userCred = await _auth.signInWithCredential(credential);
-      developer.log(
-        'Firebase sign-in successful: uid=${userCred.user?.uid}',
-        name: 'AuthController',
-      );
-      state = state.copyWith(
-        status: AuthStatus.authenticated,
-        user: userCred.user,
-        isLoading: false,
-      );
-    } on FirebaseAuthException catch (error) {
-      developer.log(
-        'FirebaseAuthException: ${error.code} - ${error.message}',
-        name: 'AuthController',
-        error: error,
-      );
-      state = state.copyWith(isLoading: false, errorMessage: error.message);
-    } catch (error) {
-      developer.log(
-        'Unexpected error during Google sign-in',
-        name: 'AuthController',
-        error: error,
-      );
-      state = state.copyWith(isLoading: false, errorMessage: error.toString());
-    }
-  }
+    final previous = state;
+    state = switch (previous) {
+      AuthGuest() => const AuthGuest(isLoading: true),
+      _ => const AuthUnauthenticated(isLoading: true),
+    };
 
-  Future<void> signInWithFacebook() async {
     try {
-      state = state.copyWith(isLoading: true, errorMessage: null);
-      final result = await FacebookAuth.instance.login();
-      if (result.status != LoginStatus.success || result.accessToken == null) {
-        state = state.copyWith(isLoading: false);
+      final user = await ref.read(authRepositoryProvider).signInWithGoogle();
+      if (!ref.mounted) return;
+
+      if (user == null) {
+        // Annulé par l'utilisateur
+        state = switch (previous) {
+          AuthGuest() => const AuthGuest(),
+          _ => const AuthUnauthenticated(),
+        };
         return;
       }
-      final credential = FacebookAuthProvider.credential(
-        result.accessToken!.tokenString,
-      );
-      final userCred = await _auth.signInWithCredential(credential);
-      state = state.copyWith(
-        status: AuthStatus.authenticated,
-        user: userCred.user,
-        isLoading: false,
-      );
+
+      await _prefs.setBool(_guestPrefKey, false);
+      state = AuthAuthenticated(user);
     } on FirebaseAuthException catch (error) {
-      state = state.copyWith(isLoading: false, errorMessage: error.message);
+      developer.log(
+        'FirebaseAuthException: ${error.code}',
+        name: 'AuthController',
+        error: error,
+      );
+      final msg = error.message ?? 'Connexion Google impossible (${error.code}).';
+      state = switch (previous) {
+        AuthGuest() => AuthGuest(errorMessage: msg),
+        _ => AuthUnauthenticated(errorMessage: msg),
+      };
     } catch (error) {
-      state = state.copyWith(isLoading: false, errorMessage: error.toString());
+      developer.log(
+        'Erreur Google Sign-In',
+        name: 'AuthController',
+        error: error,
+      );
+      const msg =
+          'Impossible de finaliser la connexion Google. Réessaie ou explore sans compte.';
+      state = switch (previous) {
+        AuthGuest() => const AuthGuest(errorMessage: msg),
+        _ => const AuthUnauthenticated(errorMessage: msg),
+      };
     }
   }
 
   Future<void> signOut() async {
-    await _auth.signOut();
-    await GoogleSignIn().signOut();
-    await FacebookAuth.instance.logOut();
-    state = state.copyWith(status: AuthStatus.guest, user: null);
+    await _prefs.setBool(_guestPrefKey, false);
+    await ref.read(authRepositoryProvider).signOut();
+    if (!ref.mounted) return;
+    state = const AuthUnauthenticated();
   }
 }
