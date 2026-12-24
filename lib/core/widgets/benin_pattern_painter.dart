@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Motif géométrique subtil inspiré des tentures appliquées d'Abomey
 /// et des frises architecturales des Tata Somba de l'Atacora.

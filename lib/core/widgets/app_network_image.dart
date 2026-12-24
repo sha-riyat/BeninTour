@@ -1,5 +1,5 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:benin_tour/core/config/app_constants.dart';
 import 'package:benin_tour/core/theme/app_colors.dart';

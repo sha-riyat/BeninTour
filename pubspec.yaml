@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.11.1
 
   # State management & Navigation (2026 stack)
   flutter_riverpod: ^3.3.1

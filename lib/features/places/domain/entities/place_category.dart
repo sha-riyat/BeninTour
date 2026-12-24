@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Catégories officielles des sites touristiques du Bénin (source unique de vérité).
 enum PlaceCategory {

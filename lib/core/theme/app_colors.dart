@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Palette éditoriale « Papier Lin, Terre d'Abomey & Or Royal » (Light & Dark).
 /// Conçue pour sortir du Material générique tout en célébrant l'identité du Bénin.
