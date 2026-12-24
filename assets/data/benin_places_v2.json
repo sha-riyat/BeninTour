@@ -1,0 +1,3221 @@
+[
+  {
+    "id": "place_du_souvenir",
+    "name": "Place du Souvenir",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "monument",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Monument commémoratif inauguré en 1979 après la tentative de coup d’État du 16 janvier 1977.",
+    "description": "Monument commémoratif inauguré en 1979 après la tentative de coup d’État du 16 janvier 1977. La statue monumentale représente trois combattants nus brandissant des armes et le drapeau béninois, symbole de la résistance héroïque. L’ensemble est complété par un tunnel menant à une petite galerie commémorative et une esplanade paysagée.",
+    "activities": "Se recueillir et observer la sculpture des héros, parcourir l’esplanade, lire les panneaux historiques et assister aux cérémonies annuelles du 16 janvier. L’espace paysager avec bancs et éclairage se prête à la promenade et aux photos, surtout de nuit lorsque le monument est illuminé.",
+    "accessibility": "Située dans le quartier Cadjéhoun à Cotonou, près de l’aéroport, la place est facilement accessible en voiture ou en taxi. Esplanade ouverte en permanence et gratuite, avec stationnement aux abords.",
+    "latitude": 6.354167,
+    "longitude": 2.404167,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Place_des_martyres_du_benin_02.jpg/1280px-Place_des_martyres_du_benin_02.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Place_des_martyres_du_benin_03.jpg/1280px-Place_des_martyres_du_benin_03.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Place des martyres du benin 02.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Place des martyres du benin 03.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "place_de_l_amazone",
+    "name": "Place de l’Amazone",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "monument",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Esplanade emblématique inaugurée en juillet 2022 pour honorer les Amazones du royaume de Dahomey.",
+    "description": "Esplanade emblématique inaugurée en juillet 2022 pour honorer les Amazones du royaume de Dahomey. Elle est dominée par une statue de bronze de 30 mètres représentant une guerrière tenant un sabre et un bouclier, symbole de courage féminin et de fierté nationale.",
+    "activities": "Flâner sur l’esplanade, admirer la statue colossale et la vue sur la côte atlantique, se prendre en photo et assister à des cérémonies civiques et culturelles organisées sur le site.",
+    "accessibility": "Située sur le boulevard de la Marina, face au Palais présidentiel, la place est ouverte en permanence et gratuite. On s’y rend facilement en voiture, taxi ou zemidjan. Parking aménagé et allées accessibles.",
+    "latitude": 6.34889,
+    "longitude": 2.4075,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Place_de_l%27amazone_Cotonou_05.jpg/1280px-Place_de_l%27amazone_Cotonou_05.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Place_de_l%27amazone_Cotonou_03.jpg/1280px-Place_de_l%27amazone_Cotonou_03.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Place de l'amazone Cotonou 05.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Place de l'amazone Cotonou 03.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "route_des_peches",
+    "name": "Route des Pêches",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "beach",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Piste littorale d’environ 40 km reliant Cotonou à Ouidah en longeant l’océan Atlantique.",
+    "description": "Piste littorale d’environ 40 km reliant Cotonou à Ouidah en longeant l’océan Atlantique. Cette ancienne piste de pêcheurs et voie de transit des esclaves est aujourd’hui un projet d’aménagement touristique qui combine plages sauvages, villages de pêche, sites vodoun et mémoire de la traite.",
+    "activities": "Parcourir la route en voiture ou en quad le long des plages bordées de cocotiers, observer les pêcheurs tirer les immenses filets, monter en pirogue dans les mangroves de la lagune, s’arrêter pour pique‑niquer sur des plages désertes et visiter des temples ou des vestiges coloniaux disséminés sur le parcours.",
+    "accessibility": "Accessible depuis Fidjrossè à Cotonou. Une partie de la route est bitumée mais des tronçons restent sablonneux, d’où l’intérêt d’un véhicule tout‑terrain. Passage libre toute l’année mais préférable en saison sèche.",
+    "latitude": 6.346622,
+    "longitude": 2.278253,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Plage_de_Cotonou_1.jpg/1280px-Plage_de_Cotonou_1.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Des_enfants_%C3%A0_la_plage_Cotonou_%28B%C3%A9nin%29.jpg/1280px-Des_enfants_%C3%A0_la_plage_Cotonou_%28B%C3%A9nin%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Plage de Cotonou 1.jpg",
+        "year": "2025",
+        "license": "CC BY 4.0"
+      },
+      {
+        "file": "Des enfants à la plage Cotonou (Bénin).jpg",
+        "year": "2024",
+        "license": "CC0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "complexe_touristique_agualand",
+    "name": "Complexe Touristique AgouaLand",
+    "city": "Abomey-Calavi",
+    "department": "Atlantique",
+    "category": "park",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Parc zoologique et touristique créé en 2021 à Togba (Abomey‑Calavi).",
+    "description": "Parc zoologique et touristique créé en 2021 à Togba (Abomey‑Calavi). Étendu sur 10 hectares, il réunit plus d’une centaine d’espèces animales (lions, tigres, singes, oiseaux, reptiles) et reconstitue des éléments du patrimoine béninois tels que des palais et temples miniatures pour sensibiliser à la biodiversité et à la culture locale.",
+    "activities": "Visiter le grand zoo avec un guide, observer fauves, reptiles, oiseaux et primates, participer à des animations pédagogiques, profiter des aires de jeux, des restaurants et de l’hôtel du site, se promener dans le jardin fleuri et assister à des événements culturels ponctuels (festivals, spectacles).",
+    "accessibility": "Situé à environ 15 km au nord de Cotonou sur la route d’Abomey‑Calavi. Accès par voiture ou taxi avec parking. Le zoo se visite de jour, tandis que l’esplanade et les restaurants restent ouverts plus longtemps. Prévoir des chaussures confortables.",
+    "latitude": 6.48114,
+    "longitude": 2.29696,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Cours_exposition_symbole_voudoun_au_parc_Agoualand_au_B%C3%A9nin.jpg/1280px-Cours_exposition_symbole_voudoun_au_parc_Agoualand_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Symbole_du_Vodoun_Dans_Ayidohoedo_au_parc_Agoualand_au_B%C3%A9nin.jpg/1280px-Symbole_du_Vodoun_Dans_Ayidohoedo_au_parc_Agoualand_au_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Cours exposition symbole voudoun au parc Agoualand au Bénin.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Symbole du Vodoun Dans Ayidohoedo au parc Agoualand au Bénin.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "ganvie_village_lacustre",
+    "name": "Ganvié – Village lacustre",
+    "city": "Sô-Ava",
+    "department": "Atlantique",
+    "category": "heritage",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Cité lacustre emblématique située au milieu du lac Nokoué, fondée au XVIIIᵉ siècle par le peuple toffinou fuyant les razzias esclava…",
+    "description": "Cité lacustre emblématique située au milieu du lac Nokoué, fondée au XVIIIᵉ siècle par le peuple toffinou fuyant les razzias esclavagistes. Les quelque 30 000 habitants vivent dans des maisons sur pilotis et se déplacent en pirogue, d’où le surnom de “Venise de l’Afrique”.",
+    "activities": "Effectuer une excursion en pirogue à moteur ou à rame à travers les ruelles aquatiques, visiter le marché flottant, observer les piscicultures et les pêcheurs, découvrir l’église et la mosquée sur pilotis, participer à la pêche traditionnelle ou visiter l’auberge‑musée du lac.",
+    "accessibility": "Départ en pirogue depuis l’embarcadère de Calavi (à environ 30 minutes de Cotonou). Visites de 7 h à 18 h. Prévoir gilet de sauvetage et respect des habitants. Les déplacements se font uniquement en pirogue.",
+    "latitude": 6.467,
+    "longitude": 2.417,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/A_Beninese_woman_paddles_to_a_nearby_market.jpg/1280px-A_Beninese_woman_paddles_to_a_nearby_market.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/20170319-2017_A630398_%2832908197663%29.jpg/1280px-20170319-2017_A630398_%2832908197663%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "A Beninese woman paddles to a nearby market.jpg",
+        "year": "2024",
+        "license": "CC BY 4.0"
+      },
+      {
+        "file": "20170319-2017 A630398 (32908197663).jpg",
+        "year": "2017",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "place_bayol",
+    "name": "Place Bayol",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "monument",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Grande place publique de Porto‑Novo aménagée à l’époque coloniale.",
+    "description": "Grande place publique de Porto‑Novo aménagée à l’époque coloniale. Elle abrite une statue du roi Toffa Iᵉʳ (Te‑Agbanlin), premier roi de Porto‑Novo, et sert de jardin arboré au cœur de la ville.",
+    "activities": "Se promener dans le jardin, admirer la statue du roi Toffa en tenue traditionnelle, lire les panneaux qui retracent l’histoire du royaume, se reposer à l’ombre et profiter de ce point de départ vers d’autres sites du centre‑ville.",
+    "accessibility": "Place ouverte et gratuite en centre‑ville d’Adjina. Accessible à pied ou en taxi depuis les autres monuments. Terrain plat avec allées praticables.",
+    "latitude": 6.47319,
+    "longitude": 2.62029,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/L%27avenue_Victor-Ballot_ou_l%27actuelle_place_Jean-Bayol_-_A63178S.jpg/1280px-L%27avenue_Victor-Ballot_ou_l%27actuelle_place_Jean-Bayol_-_A63178S.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/L%27avenue_Victor-Ballot_ou_l%27actuelle_place_Jean-Bayol_-_A63179S.jpg/1280px-L%27avenue_Victor-Ballot_ou_l%27actuelle_place_Jean-Bayol_-_A63179S.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "L'avenue Victor-Ballot ou l'actuelle place Jean-Bayol - A63178S.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "L'avenue Victor-Ballot ou l'actuelle place Jean-Bayol - A63179S.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "grande_mosquee_porto_novo",
+    "name": "Grande Mosquée de Porto‑Novo",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "monument",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Édifice religieux édifié entre 1912 et 1935 par la communauté afro‑brésilienne musulmane.",
+    "description": "Édifice religieux édifié entre 1912 et 1935 par la communauté afro‑brésilienne musulmane. Son architecture afro‑brésilienne baroque, inspirée des églises de Salvador de Bahia, lui donne l’apparence d’une cathédrale avec des arcades, un clocher et des vitraux colorés.",
+    "activities": "Observer l’impressionnante façade ocre rose et ses minarets, visiter l’intérieur en dehors des heures de prière pour admirer la nef voûtée, monter à l’étage pour la vue sur la ville avec la permission du muezzin et en apprendre davantage sur l’histoire afro‑brésilienne de Porto‑Novo.",
+    "accessibility": "Située près du marché central, accessible à pied ou en taxi. L’intérieur est ouvert en semaine entre 9 h‑12 h et 15 h‑18 h sauf pendant les prières. Le clocher n’est pas adapté aux personnes à mobilité réduite, mais l’esplanade et la nef sont accessibles.",
+    "latitude": 6.471716,
+    "longitude": 2.628061,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Grande_Mosquee_de_Porto-Novo.jpg/1280px-Grande_Mosquee_de_Porto-Novo.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Grande_Mosqu%C3%A9e_de_Porto-Novo_au_B%C3%A9nin_01.jpg/1280px-Grande_Mosqu%C3%A9e_de_Porto-Novo_au_B%C3%A9nin_01.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Grande Mosquee de Porto-Novo.jpg",
+        "year": "2025",
+        "license": "CC BY 4.0"
+      },
+      {
+        "file": "Grande Mosquée de Porto-Novo au Bénin 01.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "musee_honme",
+    "name": "Musée Honmè",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "museum",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Ancien palais intérieur du roi Toffa Iᵉʳ de Porto‑Novo construit à la fin du XIXᵉ siècle.",
+    "description": "Ancien palais intérieur du roi Toffa Iᵉʳ de Porto‑Novo construit à la fin du XIXᵉ siècle. Transformé en musée en 1988, il conserve trône, costumes, armes et insignes du pouvoir de la cour royale et fait découvrir les différentes cours cérémonielles du palais.",
+    "activities": "Suivre une visite guidée des cours royales (cour des Reines, cour du Roi, cour de la Reine‑mère…), observer le trône offert par les Européens, les fétiches royaux et les armes anciennes, visiter le temple des pythons et la case sacrée Yoho, et assister à des ateliers sur les tambours et la fabrication des chaises royales.",
+    "accessibility": "Situé dans le quartier Avassa, derrière la Grande Mosquée. Visites guidées de 9 h à 12 h et de 15 h30 à 18 h. Certaines salles ont des portes basses et le sol est en terre, mais la plupart des cours sont de plain‑pied.",
+    "latitude": 6.46931,
+    "longitude": 2.624985,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Musee_Honm%C3%A8_de_Porto-Novo_au_B%C3%A9nin.jpg/1280px-Musee_Honm%C3%A8_de_Porto-Novo_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/La_cour_du_Mus%C3%A9e_Honm%C3%A8_%C3%A0_Porto_Novo.jpg/1280px-La_cour_du_Mus%C3%A9e_Honm%C3%A8_%C3%A0_Porto_Novo.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Musee Honmè de Porto-Novo au Bénin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "La cour du Musée Honmè à Porto Novo.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "temple_abessan",
+    "name": "Temple Abessan",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "spiritual",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Sanctuaire yoruba dédié à la déesse Iya Abèsan, considéré comme la mère aux neuf têtes.",
+    "description": "Sanctuaire yoruba dédié à la déesse Iya Abèsan, considéré comme la mère aux neuf têtes. Le temple, en terre ocre et en forme de termitière conique entourée de neuf visages sculptés, symbolise la légende de la fondation de Porto‑Novo et de la première divinité de la ville.",
+    "activities": "Admirer l’architecture insolite du temple depuis l’extérieur (l’intérieur reste réservé aux initiés), écouter le prêtre ou un guide local raconter les légendes associées à Abèsan et assister occasionnellement aux cérémonies rituelles à proximité pendant les fêtes traditionnelles yorubas.",
+    "accessibility": "Situé dans le quartier Okèvron (Akron). On peut s’y rendre à pied depuis le centre‑ville ou en moto‑taxi. Le site est en plein air et gratuit. Les visiteurs doivent respecter la nature sacrée des lieux et ne pas pénétrer à l’intérieur du sanctuaire.",
+    "latitude": 6.46902,
+    "longitude": 2.63284,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Vodoun_Porto_Novo_03.jpg/1280px-Vodoun_Porto_Novo_03.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Vodoun_Porto_Novo_04.jpg/1280px-Vodoun_Porto_Novo_04.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Vodoun Porto Novo 03.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Vodoun Porto Novo 04.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "cathedrale_notre_dame_porto_novo",
+    "name": "Cathédrale Notre‑Dame de l’Immaculée Conception",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "monument",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Église catholique fondée en 1864 et agrandie dans les années 1930.",
+    "description": "Église catholique fondée en 1864 et agrandie dans les années 1930. Elle mêle style classique européen et touches locales, avec une façade en mosaïque de tuiles rouges et blanches et un clocher à tourelles qui domine l’entrée de Porto‑Novo.",
+    "activities": "Visiter la nef lumineuse soutenue par des piliers bleu ciel, admirer les vitraux blancs et les mosaïques de l’abside, assister aux messes dominicales avec la chorale, et photographier la façade et le clocher, surtout au coucher du soleil.",
+    "accessibility": "Située à l’entrée de la ville sur la RNIE 1, près de la Place Toffa. L’église est ouverte de 6 h30 à 19 h tous les jours. L’intérieur et le parvis sont de plain‑pied et accessibles en fauteuil.",
+    "latitude": 6.471806,
+    "longitude": 2.619867,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Vue_de_c%C3%B4t%C3%A9_2_de_la_Cath%C3%A9drale_Notre_Dame_de_l%27Immacul%C3%A9e_Conception_Porto-Novo.jpg/1280px-Vue_de_c%C3%B4t%C3%A9_2_de_la_Cath%C3%A9drale_Notre_Dame_de_l%27Immacul%C3%A9e_Conception_Porto-Novo.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Vue de côté 2 de la Cathédrale Notre Dame de l'Immaculée Conception Porto-Novo.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "atelier_forge_traditionnelle_porto_novo",
+    "name": "Atelier de forge traditionnelle",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "heritage",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Ateliers à ciel ouvert tenus par des forgerons yoruba qui perpétuent l’art du fer depuis des générations.",
+    "description": "Ateliers à ciel ouvert tenus par des forgerons yoruba qui perpétuent l’art du fer depuis des générations. Les artisans produisent des machettes, houes, couteaux et objets décoratifs ou cultuels à l’aide d’un foyer de forge, d’un soufflet et d’une enclume.",
+    "activities": "Assister à une démonstration de forge, observer la chauffe du métal et la mise en forme à coups de marteau, converser avec les forgerons sur l’importance sociale de leur métier et acheter des outils ou de petites œuvres en fer.",
+    "accessibility": "Les ateliers se trouvent dans des quartiers comme Adjohoun ou Agbokou. Visites possibles en journée du lundi au samedi. Le sol est en terre et l’activité génère chaleur et étincelles, donc prudence et chaussures fermées nécessaires.",
+    "latitude": 6.472566,
+    "longitude": 2.65087,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Grande_Mosquee_Porto-Novo_Benin_Joseph_Herve_Ahissou.jpg/1280px-Grande_Mosquee_Porto-Novo_Benin_Joseph_Herve_Ahissou.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Benin_National_Library_ext.jpg/1280px-Benin_National_Library_ext.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Grande_Mosquee_Porto-Novo_Benin_Joseph_Herve_Ahissou.jpg",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      },
+      {
+        "file": "Benin National Library ext.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "centre_culturel_ouadada",
+    "name": "Centre Culturel OUADADA",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "heritage",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Centre culturel, artistique et touristique fondé en 2003 pour promouvoir l’art contemporain, le patrimoine local et le tourisme resp…",
+    "description": "Centre culturel, artistique et touristique fondé en 2003 pour promouvoir l’art contemporain, le patrimoine local et le tourisme responsable. Il comprend une salle de spectacles, une galerie d’exposition, un centre de documentation, des résidences d’artistes et un restaurant.",
+    "activities": "Visiter des expositions d’art contemporain, assister à des concerts, pièces de théâtre ou projections de films, participer à des ateliers de formation (photo, vidéo, graphisme), organiser une visite guidée de Porto‑Novo via le centre, et se restaurer sur place tout en rencontrant les artistes en résidence.",
+    "accessibility": "Localisé dans le quartier Adjina, facilement repérable et doté d’un parking. La galerie et la salle sont de plain‑pied, tandis que les résidences se trouvent à l’étage sans ascenseur. Ouvert du mardi au samedi, entrée libre.",
+    "latitude": 6.472929,
+    "longitude": 2.611168,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/DEGAN_Gabin_%28_the_statue_of_king_TOFFA_%29.jpg/1280px-DEGAN_Gabin_%28_the_statue_of_king_TOFFA_%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "DEGAN Gabin ( the statue of king TOFFA ).jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "riviere_noire_adjarra",
+    "name": "Rivière Noire d’Adjarra",
+    "city": "Adjarra",
+    "department": "Ouémé",
+    "category": "nature",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Cours d’eau sacré aux eaux sombres, serpente dans les marais d’Adjarra.",
+    "description": "Cours d’eau sacré aux eaux sombres, serpente dans les marais d’Adjarra. La rivière est entourée de mangroves et de palmiers raphia et constitue un écosystème préservé, longtemps utilisé pour des rituels.",
+    "activities": "Faire une balade en pirogue accompagnée d’un guide local pour observer la faune (oiseaux, singes, crocodiles), traverser la mangrove, visiter un village voisin comme Sado pour découvrir la fabrication du sodabi et des paniers en raphia, et profiter d’un moment de tranquillité sur l’eau.",
+    "accessibility": "Excursions sur réservation avec des guides d’Adjarra. Départs depuis le village d’Ananho, à 20 km de Porto‑Novo. Prévoyez chapeau, anti‑moustique et gilet de sauvetage. La pirogue est stable mais l’embarquement demande de l’équilibre.",
+    "latitude": 6.501876,
+    "longitude": 2.703826,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Rivi%C3%A8re_noire_%C3%A0_Adjarra_au_B%C3%A9nin.jpg/1280px-Rivi%C3%A8re_noire_%C3%A0_Adjarra_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Rivi%C3%A8re_noire_%C3%A0_Adjarra_au_B%C3%A9nin_01.jpg/1280px-Rivi%C3%A8re_noire_%C3%A0_Adjarra_au_B%C3%A9nin_01.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Rivière noire à Adjarra au Bénin.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Rivière noire à Adjarra au Bénin 01.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mai"
+  },
+  {
+    "id": "atelier_tam_tam_adjarra",
+    "name": "Atelier de fabrication de tam‑tam",
+    "city": "Adjarra",
+    "department": "Ouémé",
+    "category": "heritage",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Dans la commune d’Adjarra, des familles d’artisans sculptent à la main des tambours traditionnels (djembés, tam‑tams) en bois d’irok…",
+    "description": "Dans la commune d’Adjarra, des familles d’artisans sculptent à la main des tambours traditionnels (djembés, tam‑tams) en bois d’iroko ou d’acajou, un savoir‑faire transmis depuis des générations.",
+    "activities": "Observer le façonnage d’un tambour : creusage du tronc avec herminette, sculpture des motifs, préparation et tension de la peau de chèvre ou d’antilope, et accordage. Essayer de sculpter ou de tendre la corde sous supervision et assister à une démonstration musicale où l’artisan joue de l’instrument terminé.",
+    "accessibility": "Les ateliers se visitent du lundi au samedi de 9 h à 17 h. Ils sont généralement en plein air dans des cours de maison. Le sol est sablonneux avec des copeaux de bois ; prévoir chaussures fermées et hydratation.",
+    "latitude": 6.53173,
+    "longitude": 2.66275,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/March%C3%A9_d%27Adjarra%2C_d%C3%A9partment_de_l%27Ou%C3%A9m%C3%A9_au_B%C3%A9nin.jpg/1280px-March%C3%A9_d%27Adjarra%2C_d%C3%A9partment_de_l%27Ou%C3%A9m%C3%A9_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c7/Adjarra-Le_March%C3%A9_%28Dahomey%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Marché d'Adjarra, départment de l'Ouémé au Bénin.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Adjarra-Le Marché (Dahomey).jpg",
+        "year": "2018",
+        "license": "Public domain"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "atelier_sodabi_sado",
+    "name": "Atelier de fabrication de Sodabi",
+    "city": "Adjarra",
+    "department": "Ouémé",
+    "category": "heritage",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Dans le village de Sado, la distillation artisanale de sodabi transforme le vin de palme en un alcool fort.",
+    "description": "Dans le village de Sado, la distillation artisanale de sodabi transforme le vin de palme en un alcool fort. Les techniques ancestrales, transmises de génération en génération, sont au cœur de cette tradition du sud béninois.",
+    "activities": "Assister à la collecte du vin de palme, observer la distillation dans un alambic rudimentaire chauffé au feu de bois, suivre la condensation dans un serpentin et goûter au sodabi fraîchement distillé. Échanger avec les distillateurs sur l’usage social et rituel de cette boisson et éventuellement acheter une bouteille.",
+    "accessibility": "Atelier ouvert du lundi au samedi de 8 h à 16 h. Il est installé en plein air dans la cour d’une maison ; le sol est en terre battue. Les visiteurs sont invités à boire avec modération et à donner une contribution au producteur.",
+    "latitude": 6.5542,
+    "longitude": 2.6616,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Coolers_in_the_Preparation_of_Sodabi_%28Alcohol_in_Benin%29.jpg/1280px-Coolers_in_the_Preparation_of_Sodabi_%28Alcohol_in_Benin%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Sodabi_b%C3%A9nin.jpg/1280px-Sodabi_b%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Coolers in the Preparation of Sodabi (Alcohol in Benin).jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Sodabi bénin.jpg",
+        "year": "2024",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "musee_akaba_idena",
+    "name": "Musée AKABA IDENA",
+    "city": "Kétou",
+    "department": "Plateau",
+    "category": "museum",
+    "circuitStage": "Plateau Yoruba & Kétou",
+    "shortDescription": "Site historique de Kétou abritant les portes fortifiées mâle et femelle qui constituaient l’unique entrée du royaume.",
+    "description": "Site historique de Kétou abritant les portes fortifiées mâle et femelle qui constituaient l’unique entrée du royaume. Les portes sacrées protégeaient la cité et, selon la légende, se refermaient seules en cas de danger.",
+    "activities": "Visiter les deux portes en terre ocre et leurs sculptures, écouter les récits des batailles où elles se seraient déplacées, observer les vestiges du rempart et du fossé défensif, découvrir les sanctuaires vodoun voisins et des artisanes sculptant le bois sur place.",
+    "accessibility": "Le musée en plein air se situe à 2 km du palais royal de Kétou. Visites guidées du mardi au dimanche de 9 h à 13 h et de 15 h à 18 h. Terrain en terre avec quelques marches.",
+    "latitude": 7.36343,
+    "longitude": 2.60168,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Entr%C3%A9e_du_mus%C3%A9e_Akaba_idena.jpg/1280px-Entr%C3%A9e_du_mus%C3%A9e_Akaba_idena.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/La_cour_du_mus%C3%A9e_Akaba_idena_%C3%A0_K%C3%A9tou.jpg/1280px-La_cour_du_mus%C3%A9e_Akaba_idena_%C3%A0_K%C3%A9tou.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Entrée du musée Akaba idena.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "La cour du musée Akaba idena à Kétou.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "tas_aitanol",
+    "name": "Tas d’ordures sacrées d’Aïtan‑Ola",
+    "city": "Kétou",
+    "department": "Plateau",
+    "category": "spiritual",
+    "circuitStage": "Plateau Yoruba & Kétou",
+    "shortDescription": "Fétiche unique à Kétou sous la forme d’un immense monticule d’ordures solidifiées.",
+    "description": "Fétiche unique à Kétou sous la forme d’un immense monticule d’ordures solidifiées. Selon la tradition, une vieille femme s’y fit enterrer vivante et demanda qu’on verse des déchets sur elle ; l’endroit devint un lieu de prière et de bénédiction.",
+    "activities": "Monter sur les gradins aménagés autour du monticule pour bénéficier d’une vue panoramique sur Kétou, écouter les légendes racontées par le gardien, faire un vœu en plantant un bâton et en versant de l’huile de palme, ou simplement contempler ce lieu mystique entretenu par la communauté.",
+    "accessibility": "Situé au cœur de Kétou dans un enclos accessible tous les jours de 8 h à 18 h. Escaliers irréguliers sur le monticule ; prévoir des chaussures confortables. Les visiteurs doivent respecter les règles (ne rien brûler ni jeter sur le tas).",
+    "latitude": 7.359399,
+    "longitude": 2.600398,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/La_porte_pour_homme_du_mus%C3%A9e_Akaba_idena.jpg/1280px-La_porte_pour_homme_du_mus%C3%A9e_Akaba_idena.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Le_mus%C3%A9e_Akaba_idena_de_K%C3%A9tou.jpg/1280px-Le_mus%C3%A9e_Akaba_idena_de_K%C3%A9tou.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "La porte pour homme du musée Akaba idena.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Le musée Akaba idena de Kétou.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "place_oyingin",
+    "name": "Place OYINGIN",
+    "city": "Kétou",
+    "department": "Plateau",
+    "category": "monument",
+    "circuitStage": "Plateau Yoruba & Kétou",
+    "shortDescription": "Esplanade créée en 1994 pour le centenaire de la renaissance de Kétou.",
+    "description": "Esplanade créée en 1994 pour le centenaire de la renaissance de Kétou. Elle abrite une statue en bronze du roi Oyingin (Gbaguidi VI), souverain qui reconstruisit la ville après sa destruction par le Dahomey en 1886.",
+    "activities": "Observer la statue du roi en habit royal tenant un sabre, lire les plaques commémoratives sur la guerre Dahomey‑Kétou et la renaissance de 1894, assister aux cérémonies officielles locales et se reposer sur cette place publique.",
+    "accessibility": "Place publique en centre‑ville, ouverte et gratuite en permanence. Sol pavé et bancs disponibles. Peu d’ombre en milieu de journée.",
+    "latitude": 7.360278,
+    "longitude": 2.605278,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Sculpteurs_sur_bois.jpg/1280px-Sculpteurs_sur_bois.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Sculpteurs sur bois.jpg",
+        "year": "2026",
+        "license": "CC0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "place_oduduwa",
+    "name": "Place ODUDUWA",
+    "city": "Kétou",
+    "department": "Plateau",
+    "category": "monument",
+    "circuitStage": "Plateau Yoruba & Kétou",
+    "shortDescription": "Place récente rendant hommage à Oduduwa, ancêtre mythique des peuples yorubas.",
+    "description": "Place récente rendant hommage à Oduduwa, ancêtre mythique des peuples yorubas. Un monument contemporain en fer recyclé et matériaux modernes représente Oduduwa ou des symboles de la culture yoruba.",
+    "activities": "Contempler le monument et les panneaux pédagogiques retraçant les migrations yoruba et l’histoire des rois Alakétu, assister à des spectacles de masques Gèlèdè lors des festivals et se détendre dans cet espace moderne.",
+    "accessibility": "Située à proximité du marché de Kétou, accessible à pied ou en véhicule. Esplanade ouverte 24 h/24, propre et aménagée avec un trottoir accessible aux fauteuils roulants.",
+    "latitude": 7.35865,
+    "longitude": 2.60795,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/1/12/Oduduwa_groove_where_Oduduwa_is_believed_to_have_descended.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Oduduwa_groove_where_Oduduwa_is_believed_to_have_descended.jpg",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "musee_guelede",
+    "name": "Musée Guèlèdè – Professeur Ibitokou Bénédict",
+    "city": "Kétou",
+    "department": "Plateau",
+    "category": "museum",
+    "circuitStage": "Plateau Yoruba & Kétou",
+    "shortDescription": "Musée privé consacré à l’art et à la tradition Guèlèdè, société de masques dirigée par les femmes Yoruba‑Nago.",
+    "description": "Musée privé consacré à l’art et à la tradition Guèlèdè, société de masques dirigée par les femmes Yoruba‑Nago. Il présente une riche collection de masques polychromes, costumes, instruments et photographies retraçant l’histoire du culte.",
+    "activities": "Visiter les salles d’exposition avec un guide pour découvrir les masques Guèlèdè et leurs symboliques, visionner des vidéos de danses, admirer les costumes rituels et essayer quelques instruments de musique traditionnels, voire assister à une démonstration de chant ou de pas de danse en saison.",
+    "accessibility": "Localisé au centre de Kétou près de l’Hôtel de Ville. Ouvert du mardi au dimanche de 9 h à 17 h. Bâtiment de plain‑pied accessible, ventilé et convivial.",
+    "latitude": 7.35582,
+    "longitude": 2.60415,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Festival_ds_masques_10.jpg/1280px-Festival_ds_masques_10.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Festival_ds_masques_16.jpg/1280px-Festival_ds_masques_16.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Festival ds masques 10.jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Festival ds masques 16.jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "grotte_notre_dame_arigbo",
+    "name": "Grotte mariale Notre‑Dame d’Arigbo",
+    "city": "Dassa-Zoumé",
+    "department": "Collines",
+    "category": "spiritual",
+    "circuitStage": "Collines & Savalou",
+    "shortDescription": "Important sanctuaire catholique consacré en 1954 au pied d’une colline de Dassa.",
+    "description": "Important sanctuaire catholique consacré en 1954 au pied d’une colline de Dassa. La grotte naturelle abrite une statue de la Vierge et a été surnommée la ‘Lourdes du Dahomey’. Elle est surmontée d’un chemin de croix monumental menant à une grande croix lumineuse.",
+    "activities": "Parcourir le chemin de croix jalonné de 14 stations, grimper jusqu’au sommet de la colline pour la vue panoramique, se recueillir devant la statue dans la grotte, assister à des messes en plein air ou participer aux pèlerinages annuels de l’Assomption et de l’Ascension.",
+    "accessibility": "Située à environ 10 km de Dassa, accessible par route jusqu’au parking. L’esplanade et la grotte sont praticables en fauteuil, mais le chemin de croix est escarpé. Ouverte de 6 h à 19 h toute l’année.",
+    "latitude": 7.77534,
+    "longitude": 2.18652,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/GROTTE_MARIALE_-_DASSA_-_BENIN.jpg/1280px-GROTTE_MARIALE_-_DASSA_-_BENIN.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Grotte_Notre-Dame_d%E2%80%99arigbo_de_Dassa-zoume_au_B%C3%A9nin_01.jpg/1280px-Grotte_Notre-Dame_d%E2%80%99arigbo_de_Dassa-zoume_au_B%C3%A9nin_01.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "GROTTE MARIALE - DASSA - BENIN.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Grotte Notre-Dame d’arigbo de Dassa-zoume au Bénin 01.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Août (Pèlerinage) & Toute l'année"
+  },
+  {
+    "id": "collines_okouta",
+    "name": "Collines Okouta (Les Mamelles de Savè)",
+    "city": "Savè",
+    "department": "Collines",
+    "category": "nature",
+    "circuitStage": "Collines & Savalou",
+    "shortDescription": "Deux collines jumelles emblématiques de la région des Collines, surnommées les ‘Mamelles de Savè’.",
+    "description": "Deux collines jumelles emblématiques de la région des Collines, surnommées les ‘Mamelles de Savè’. Formations de grès précambriennes culminant à environ 423 m, elles sont liées à une légende de deux sœurs pétrifiées et servent de repère aux voyageurs.",
+    "activities": "Faire une randonnée jusqu’au sommet (20 minutes de marche) pour profiter d’une vue panoramique à 360°, observer la faune locale (oiseaux, damans) et écouter les contes traditionnels tchabè sur la création des collines.",
+    "accessibility": "Accès libre le long de la RNIE 3 entre Savè et Bantè. Sentier raide et caillouteux, non adapté aux personnes à mobilité réduite. Visite recommandée tôt le matin ou en fin d’après‑midi pour éviter la chaleur.",
+    "latitude": 8.04028,
+    "longitude": 2.50472,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Sav%C3%A8_02.jpg/1280px-Sav%C3%A8_02.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Sav%C3%A8_04.jpg/1280px-Sav%C3%A8_04.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Savè 02.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Savè 04.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "place_bio_guera",
+    "name": "Place Bio Guéra (Parakou)",
+    "city": "Parakou",
+    "department": "Borgou",
+    "category": "monument",
+    "circuitStage": "Borgou & Route de la Gaani",
+    "shortDescription": "Place monumentale de Parakou honorant le prince guerrier Bio Guéra (1856‑1916), héros de la résistance contre la pénétration française.",
+    "description": "Place monumentale de Parakou honorant le prince guerrier Bio Guéra (1856‑1916), héros de la résistance contre la pénétration française. Une statue équestre représentant le prince brandissant sa lance trône au centre du rond‑point.",
+    "activities": "Admirer la statue et les fresques retraçant la biographie de Bio Guéra, se détendre à l’ombre des arbres, assister aux cérémonies nationales du 1ᵉʳ août ou aux dépôts de gerbes et prendre des photos souvenirs.",
+    "accessibility": "Place publique ouverte en continu sur l’avenue principale de Parakou. Accessible à pied et aux fauteuils, avec un petit parking à proximité. Prudence en traversant la route.",
+    "latitude": 9.338753,
+    "longitude": 2.636451,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Place_de_la_municipalit%C3%A9_10.jpg/1280px-Place_de_la_municipalit%C3%A9_10.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Place_de_la_municipalité_10.jpg",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "marche_arzeke",
+    "name": "Marché Arzèkè",
+    "city": "Parakou",
+    "department": "Borgou",
+    "category": "heritage",
+    "circuitStage": "Borgou & Route de la Gaani",
+    "shortDescription": "Deuxième plus grand marché à ciel ouvert du Bénin, rénové en 1997.",
+    "description": "Deuxième plus grand marché à ciel ouvert du Bénin, rénové en 1997. Couvrant plus d’un hectare, il rassemble plus de 1 700 étals vendant produits agricoles, épices, tissus, quincaillerie et artisanat, et attire commerçants du Niger, du Nigeria et du Burkina Faso.",
+    "activities": "Flâner entre les stands pour acheter fruits, légumes, ignames, épices, tissus colorés, outils, paniers, écouter les vendeuses chanter leurs marchandises, goûter la cuisine de rue (brochettes, beignets de haricot, bière de mil) et observer les artisans au travail (forgerons, tisserands).",
+    "accessibility": "Ouvert tous les jours de 7 h à 19 h, avec pic d’activité les mardis et samedis. Le marché est traversé par la route Inter‑État Cotonou–Malanville ; les visiteurs doivent faire attention au trafic. Allées larges mais poussiéreuses ; accompagnement recommandé pour les non‑locaux.",
+    "latitude": 9.3372,
+    "longitude": 2.62877,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/March%C3%A9_Arz%C3%A8k%C3%A8_Parakou.jpg/1280px-March%C3%A9_Arz%C3%A8k%C3%A8_Parakou.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/DEGAN_Gabin_%28_ARZEKE_market%29.jpg/1280px-DEGAN_Gabin_%28_ARZEKE_market%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Marché Arzèkè Parakou.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "DEGAN Gabin ( ARZEKE market).jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année (Mardi & Samedi)"
+  },
+  {
+    "id": "musee_ethnographique_parakou",
+    "name": "Musée ethnographique de plein air",
+    "city": "Parakou",
+    "department": "Borgou",
+    "category": "museum",
+    "circuitStage": "Borgou & Route de la Gaani",
+    "shortDescription": "Musée à ciel ouvert inauguré en 2004 pour valoriser les cultures du Nord‑Bénin.",
+    "description": "Musée à ciel ouvert inauguré en 2004 pour valoriser les cultures du Nord‑Bénin. Il présente des reconstitutions grandeur nature d’habitats bariba, peulh, dendi et somba, ainsi qu’une collection d’objets ethnographiques et archéologiques.",
+    "activities": "Suivre une visite guidée des concessions reconstituées, apprendre la construction traditionnelle des cases, observer des objets (instruments de musique, outils agropastoraux, parures), participer à des ateliers de tissage ou de pilage du mil, et assister aux contes et musiques traditionnels lors du festival annuel des Griotiques.",
+    "accessibility": "Situé à Tourou, à 2 km du centre de Parakou. Ouvert du mardi au dimanche de 9 h à 12 h et 15 h à 18 h. Terrains sablonneux et herbeux avec légères pentes ; visites accompagnées par des guides passionnés.",
+    "latitude": 9.32889,
+    "longitude": 2.61861,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Parakoupleinairmuseum.jpg/1280px-Parakoupleinairmuseum.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Parakoupleinairmuseum.jpg",
+        "year": "2009",
+        "license": "CC BY 3.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "musee_regional_natitingou",
+    "name": "Musée régional de Natitingou",
+    "city": "Natitingou",
+    "department": "Atacora",
+    "category": "museum",
+    "circuitStage": "Safari Pendjari & Atacora",
+    "shortDescription": "Musée installé dans un fort colonial construit vers 1915 et transformé en institution culturelle en 1982.",
+    "description": "Musée installé dans un fort colonial construit vers 1915 et transformé en institution culturelle en 1982. Il conserve plus de 360 objets illustrant la culture des peuples de l’Atacora (Somba, Waaba, Dendi) : maquettes de tatas, armes, poteries, bijoux et photographies anciennes.",
+    "activities": "Visiter les salles thématiques présentant l’architecture des tatas Somba, les objets de la vie quotidienne et les armes anciennes, monter sur la terrasse du fort pour la vue sur Natitingou, écouter les explications sur la période coloniale et assister à des démonstrations musicales dans la cour.",
+    "accessibility": "Situé en ville sur la route de Kouaba, accessible à pied ou en taxi. Ouvert du mardi au dimanche de 9 h à 12 h et de 15 h à 18 h 30. Les escaliers vers l’étage sont raides, mais le rez‑de‑chaussée et la cour sont accessibles.",
+    "latitude": 10.31089,
+    "longitude": 1.38036,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Vue_de_face_du_Mus%C3%A9e_KABA_de_Natitingou_01.jpg/1280px-Vue_de_face_du_Mus%C3%A9e_KABA_de_Natitingou_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Bureau_r%C3%A9gional_de_RBT-WAP_GIC-WAP_%C3%A0_Natitingou_au_B%C3%A9nin.jpg/1280px-Bureau_r%C3%A9gional_de_RBT-WAP_GIC-WAP_%C3%A0_Natitingou_au_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Vue de face du Musée KABA de Natitingou 01.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Bureau régional de RBT-WAP GIC-WAP à Natitingou au Bénin.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "refuge_animalier_degaulle",
+    "name": "Refuge animalier Chez DEGAULLE",
+    "city": "Natitingou",
+    "department": "Atacora",
+    "category": "park",
+    "circuitStage": "Safari Pendjari & Atacora",
+    "shortDescription": "Refuge privé créé par Degau Panda pour recueillir et soigner des animaux sauvages blessés ou saisis.",
+    "description": "Refuge privé créé par Degau Panda pour recueillir et soigner des animaux sauvages blessés ou saisis. Il abrite singes, cobras, pythons, crocodiles, tortues, rapaces, paons et même moutons à quatre cornes, cohabitant dans la cour de la propriété.",
+    "activities": "Visite guidée interactive avec le propriétaire ou ses assistants, rencontre avec des singes en liberté, présentation de serpents et possibilité de toucher un python, observation de crocodiles et de tortues, séance photo et découverte de la petite clinique pour animaux.",
+    "accessibility": "Ouvert tous les jours sur rendez‑vous. Le refuge est une cour en terre avec animaux en semi‑liberté ; il faut suivre les consignes du guide et donner une participation pour l’entretien des animaux. Non adapté aux jeunes enfants turbulents.",
+    "latitude": 10.30416,
+    "longitude": 1.37962,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Precis_antilope_autour_du_complexe_Pendjari.jpg/1280px-Precis_antilope_autour_du_complexe_Pendjari.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Waterbuck_dans_le_complexe_Pendjari._02.jpg/1280px-Waterbuck_dans_le_complexe_Pendjari._02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Precis antilope autour du complexe Pendjari.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Waterbuck dans le complexe Pendjari. 02.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mai"
+  },
+  {
+    "id": "chutes_de_kota",
+    "name": "Chutes de Kota",
+    "city": "Natitingou",
+    "department": "Atacora",
+    "category": "nature",
+    "circuitStage": "Safari Pendjari & Atacora",
+    "shortDescription": "Série de cascades de 100 m de dénivelé située à Kotopounga, à l’est de Natitingou.",
+    "description": "Série de cascades de 100 m de dénivelé située à Kotopounga, à l’est de Natitingou. Alimentées par des sources souterraines, elles coulent toute l’année et se déversent dans des bassins naturels entourés de forêt.",
+    "activities": "Marcher 10–15 minutes sur un sentier pour atteindre la cascade principale, se baigner dans la vasque d’eau fraîche, escalader les rochers pour accéder à d’autres vasques, observer la flore et la faune de la galerie forestière et pique‑niquer à l’ombre.",
+    "accessibility": "Accès à 2 km de piste depuis la route de Tanguiéta. Petite contribution demandée par le comité local. Le sentier est en pente et rocailleux, glissant en saison des pluies.",
+    "latitude": 10.2105,
+    "longitude": 1.4419,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Chutes_de_Kota-Campement_%281%29.jpg/1280px-Chutes_de_Kota-Campement_%281%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Chutes_de_Kota-Campement_%282%29.jpg/1280px-Chutes_de_Kota-Campement_%282%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Chutes de Kota-Campement (1).jpg",
+        "year": "2017",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Chutes de Kota-Campement (2).jpg",
+        "year": "2017",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Août à Janvier"
+  },
+  {
+    "id": "architecture_tata_somba",
+    "name": "Architecture Tata Somba (Koutammakou – UNESCO)",
+    "city": "Boukoumbé",
+    "department": "Atacora",
+    "category": "heritage",
+    "circuitStage": "Safari Pendjari & Atacora",
+    "shortDescription": "Habitat traditionnel fortifié du peuple Betammaribè (Somba) de l’Atacora.",
+    "description": "Habitat traditionnel fortifié du peuple Betammaribè (Somba) de l’Atacora. Les tatas sont des maisons en terre à deux niveaux avec terrasses, tourelles et autels fétiches, conçues pour protéger la famille et les réserves contre les attaques.",
+    "activities": "Participer à un circuit guidé dans un village somba, entrer dans un tata habité pour découvrir l’agencement des pièces et les autels, monter sur les terrasses, observer la construction en banco et les toits en chaume, et éventuellement participer au replâtrage d’un mur ou passer une nuit dans une chambre d’hôte tata.",
+    "accessibility": "Accès par pistes en terre nécessitant un 4 × 4. Les visites se font à pied et impliquent de monter des échelles en bois pour atteindre les terrasses. Prévoir de bonnes chaussures et respecter la vie privée des habitants.",
+    "latitude": 10.1833,
+    "longitude": 1.1,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tata_somba%2C_la_maison_traditionnelle_%C3%A0_%C3%A9tage.jpg/1280px-Tata_somba%2C_la_maison_traditionnelle_%C3%A0_%C3%A9tage.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Tata_somba_otamari.jpg/1280px-Tata_somba_otamari.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Tata somba, la maison traditionnelle à étage.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Tata somba otamari.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": true,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "chutes_de_tanougou",
+    "name": "Chutes de Tanougou",
+    "city": "Tanguiéta",
+    "department": "Atacora",
+    "category": "nature",
+    "circuitStage": "Safari Pendjari & Atacora",
+    "shortDescription": "Cascade de 20 m de haut située à Tanongou, en périphérie du parc de la Pendjari.",
+    "description": "Cascade de 20 m de haut située à Tanongou, en périphérie du parc de la Pendjari. La chute se jette dans un bassin profond entouré de forêt, constituant une halte rafraîchissante après un safari.",
+    "activities": "Se baigner dans la grande cuvette au pied de la cascade, grimper le long des rochers pour accéder à de plus petites chutes, observer la faune (papillons, singes), pique‑niquer à l’ombre et assister aux démonstrations de plongeon des jeunes du village.",
+    "accessibility": "Accessible tous les jours de 8 h à 17 h. On y accède par une piste depuis l’entrée nord du parc de la Pendjari et un escalier descend vers la cascade. Contribution de la communauté (env. 2 000 FCFA). Prévoyez sandales d’eau et prudence car le bassin est profond.",
+    "latitude": 10.805372,
+    "longitude": 1.444495,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Chutes_de_Tanougou_%282%29.jpg/1280px-Chutes_de_Tanougou_%282%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Chutes_de_Tanougou_%283%29.jpg/1280px-Chutes_de_Tanougou_%283%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Chutes de Tanougou (2).jpg",
+        "year": "2017",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Chutes de Tanougou (3).jpg",
+        "year": "2017",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Août à Février"
+  },
+  {
+    "id": "atelier_fromage_peulh",
+    "name": "Atelier de fabrication de fromage Peulh",
+    "city": "Natitingou",
+    "department": "Atacora",
+    "category": "heritage",
+    "circuitStage": "Safari Pendjari & Atacora",
+    "shortDescription": "Atelier de production artisanale du wagashi, fromage à base de lait de vache introduit par les éleveurs peulh.",
+    "description": "Atelier de production artisanale du wagashi, fromage à base de lait de vache introduit par les éleveurs peulh. Le lait est coagulé grâce à un extrait végétal et transformé en galettes, souvent fumées ou frites.",
+    "activities": "Assister à la traite des vaches, participer à la préparation de la présure naturelle, observer l’épaississement du lait, façonner sa propre galette de fromage, déguster du wagashi frais ou frit et apprendre le rôle économique du fromage dans la communauté.",
+    "accessibility": "Les ateliers se tiennent de 7 h à 12 h dans des campements peulh autour de Natitingou. Prévoir un transport pour se rendre dans les villages. Le sol est en terre, non adapté aux fauteuils roulants.",
+    "latitude": 10.2965,
+    "longitude": 1.3915,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Arts_culinaire_du_B%C3%A9nin_-_Les_plats_de_la_cuisine_b%C3%A9ninoise_14.jpg/1280px-Arts_culinaire_du_B%C3%A9nin_-_Les_plats_de_la_cuisine_b%C3%A9ninoise_14.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Brochette_de_%28Walagashi%29_fromage_au_B%C3%A9nin.jpg/1280px-Brochette_de_%28Walagashi%29_fromage_au_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Arts culinaire du Bénin - Les plats de la cuisine béninoise 14.jpg",
+        "year": "2024",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Brochette de (Walagashi) fromage au Bénin.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "parc_national_pendjari",
+    "name": "Parc National de la Pendjari (UNESCO)",
+    "city": "Tanguiéta",
+    "department": "Atacora",
+    "category": "park",
+    "circuitStage": "Safari Pendjari & Atacora",
+    "shortDescription": "Réserve de 4 800 km² intégrée au complexe transfrontalier W‑Arly‑Pendjari.",
+    "description": "Réserve de 4 800 km² intégrée au complexe transfrontalier W‑Arly‑Pendjari. C’est l’une des dernières zones d’Afrique de l’Ouest où l’on peut observer lions, éléphants, buffles, hippopotames et antilopes en liberté, gérée depuis 2017 par African Parks.",
+    "activities": "Partir en safari en 4 × 4 accompagné d’un guide pour observer la faune dans la savane, assister au lever et au coucher du soleil depuis des points d’eau comme la mare Bali, faire un safari nocturne sur autorisation pour voir hyènes et léopards, visiter la salle d’interprétation à l’entrée du parc et séjourner dans les lodges ou campements pour profiter pleinement de la nature.",
+    "accessibility": "Entrée principale à Porga, à environ 2 h de route de Natitingou. Le parc est ouvert toute l’année mais la saison sèche (décembre à mai) offre la meilleure visibilité. Circulation uniquement en véhicule tout‑terrain avec guide obligatoire. Les tarifs incluent droit d’entrée, guide et location de véhicule.",
+    "latitude": 11.05,
+    "longitude": 1.517,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/BF-Parc_national_de_la_Pendjari-Perdreau_au_feu_de_bois.jpg/1280px-BF-Parc_national_de_la_Pendjari-Perdreau_au_feu_de_bois.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Arbres_dans_la_savane.jpg/1280px-Arbres_dans_la_savane.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "BF-Parc national de la Pendjari-Perdreau au feu de bois.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Arbres dans la savane.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": true,
+    "bestTimeToVisit": "Décembre à Mai"
+  },
+  {
+    "id": "palais_royal_savalou",
+    "name": "Palais royal de Savalou",
+    "city": "Savalou",
+    "department": "Collines",
+    "category": "heritage",
+    "circuitStage": "Collines & Savalou",
+    "shortDescription": "Siège de l’ancien royaume de Savalou, construit vers 1900 sous le roi Gbaguidi VIII.",
+    "description": "Siège de l’ancien royaume de Savalou, construit vers 1900 sous le roi Gbaguidi VIII. Ce palais de terre et de briques est encore habité par la dynastie et abrite un musée mettant en valeur les trésors royaux : trône, costumes, armes, tambours et insignes.",
+    "activities": "Visiter les salles du musée avec un guide (souvent un membre de la famille royale), voir les objets d’apparat et entendre l’histoire du roi Soha Gbaguidi I, découvrir la case des ignames sacrées et les tambours royaux et, sur demande, se faire photographier en costume traditionnel sur un trône touristique.",
+    "accessibility": "Situé au centre de Savalou. Ouvert du mardi au dimanche de 9 h à 17 h, sauf jours de cérémonies. Les cours sont de plain‑pied mais le sol est en terre. Tenue respectueuse recommandée.",
+    "latitude": 7.931639,
+    "longitude": 1.972778,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/A_Vod%C3%BAn_%28Voodoo%29_site_called_Dancoli_%28Dankoli%29_in_city_of_Savalou%2C_Benin_%282025%29.jpg/1280px-A_Vod%C3%BAn_%28Voodoo%29_site_called_Dancoli_%28Dankoli%29_in_city_of_Savalou%2C_Benin_%282025%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Monument_%C3%A0_Savalou.jpg/1280px-Monument_%C3%A0_Savalou.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "A Vodún (Voodoo) site called Dancoli (Dankoli) in city of Savalou, Benin (2025).jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Monument à Savalou.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Août (Fête de l'Igname) & Toute l'année"
+  },
+  {
+    "id": "atelier_gari_savalou",
+    "name": "Atelier de fabrication du Gari",
+    "city": "Savalou",
+    "department": "Collines",
+    "category": "heritage",
+    "circuitStage": "Collines & Savalou",
+    "shortDescription": "Coopératives artisanales à Savalou où les femmes transforment le manioc en gari, semoule fermentée qui accompagne de nombreux plats…",
+    "description": "Coopératives artisanales à Savalou où les femmes transforment le manioc en gari, semoule fermentée qui accompagne de nombreux plats béninois. Le processus comprend râpage, fermentation, pressage, tamisage et cuisson.",
+    "activities": "Observer ou participer aux différentes étapes : râper le manioc avec une râpe mécanique ou manuelle, presser la pulpe dans des sacs, tamiser la pâte fermentée et la griller dans de grands poêles en remuant continuellement. Goûter le gari encore tiède et acheter un sachet de production locale.",
+    "accessibility": "Les ateliers sont ouverts du lundi au samedi de 8 h à 16 h. Situés dans des halles ouvertes en village. Le sol peut être poussiéreux et la chaleur du four intense.",
+    "latitude": 7.9352,
+    "longitude": 1.9648,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Presseuse_de_p%C3%A2te_de_manioc_utilis%C3%A9e_dans_le_processus_de_fabrication_de_gari_02.jpg/1280px-Presseuse_de_p%C3%A2te_de_manioc_utilis%C3%A9e_dans_le_processus_de_fabrication_de_gari_02.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/%C3%89pluchage_de_tubercules_de_manioc_dans_le_processus_de_production_de_gari_02.jpg/1280px-%C3%89pluchage_de_tubercules_de_manioc_dans_le_processus_de_production_de_gari_02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Presseuse de pâte de manioc utilisée dans le processus de fabrication de gari 02.jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Épluchage de tubercules de manioc dans le processus de production de gari 02.jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "sur_les_traces_de_soha",
+    "name": "Sur les traces de Soha",
+    "city": "Savalou",
+    "department": "Collines",
+    "category": "heritage",
+    "circuitStage": "Collines & Savalou",
+    "shortDescription": "Circuit historique autour de Savalou retraçant la vie du fondateur Soha Gbaguidi Iᵉʳ (XVᵉ siècle).",
+    "description": "Circuit historique autour de Savalou retraçant la vie du fondateur Soha Gbaguidi Iᵉʳ (XVᵉ siècle). Il relie son village natal Dame Wogou, la pierre du buffle, la mare sacrée de Zougoundo, le site de la première capitale et la forêt d’Aïnon où il aurait médité avant de prendre le pouvoir.",
+    "activities": "Avec un guide, visiter les différents sites historiques, écouter les récits des exploits de Soha et les légendes locales, toucher la pierre du buffle pour recevoir sa bravoure, s’arrêter à la source sacrée et finir la visite au palais actuel pour dialoguer avec un dignitaire sur l’héritage de Soha.",
+    "accessibility": "Circuit sur réservation via l’office de tourisme de Savalou. Dure environ 4 heures ; nécessite un véhicule pour relier les sites et de courtes marches en milieu naturel.",
+    "latitude": 7.9268,
+    "longitude": 1.9695,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Savalu_Benin_Africa.jpg/1280px-Savalu_Benin_Africa.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/G%C3%A9n%C3%A9alogie_de_la_dynastie_des_Gbaguidi_fondateur_du_royaume_de_Savalou_01.jpg/1280px-G%C3%A9n%C3%A9alogie_de_la_dynastie_des_Gbaguidi_fondateur_du_royaume_de_Savalou_01.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Savalu Benin Africa.jpg",
+        "year": "2008",
+        "license": "Public domain"
+      },
+      {
+        "file": "Généalogie de la dynastie des Gbaguidi fondateur du royaume de Savalou 01.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "fetiche_dankoli",
+    "name": "Collines jumelles – Fétiche DANKOLI",
+    "city": "Savalou",
+    "department": "Collines",
+    "category": "spiritual",
+    "circuitStage": "Collines & Savalou",
+    "shortDescription": "Site vaudou situé entre Savalou et Bantè comprenant deux collines jumelles et un fétiche très puissant, symbolisé par un tronc d’arb…",
+    "description": "Site vaudou situé entre Savalou et Bantè comprenant deux collines jumelles et un fétiche très puissant, symbolisé par un tronc d’arbre planté dans un monticule d’argile couvert de bâtonnets, de cauris, d’huile et de sang. Selon la légende, il représente le chasseur Dankoli et ses jumeaux.",
+    "activities": "Observer les fidèles planter un bâton et faire des offrandes (huile de palme, sodabi, poulet) en formulant un vœu, participer éventuellement au rituel avec l’aide d’un prêtre vaudou, grimper sur l’une des collines jumelles pour prendre une photo panoramique et discuter avec le gardien sur l’histoire du fétiche.",
+    "accessibility": "Site en bordure de la RNIE 3. Accessible à toute heure, mais un gardien est présent de l’aube au crépuscule. Terrain plat autour du fétiche ; collines d’environ 50 m accessibles par un petit sentier. Les visiteurs doivent respecter les règles et préparer une petite contribution.",
+    "latitude": 7.9195,
+    "longitude": 1.9812,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Dankoli_Vodoun_temple_at_Savalou_in_B%C3%A9nin_01.jpg/1280px-The_Dankoli_Vodoun_temple_at_Savalou_in_B%C3%A9nin_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/The_Dankoli_Vodoun_temple_at_Savalou_in_B%C3%A9nin_02.jpg/1280px-The_Dankoli_Vodoun_temple_at_Savalou_in_B%C3%A9nin_02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "The Dankoli Vodoun temple at Savalou in Bénin 01.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "The Dankoli Vodoun temple at Savalou in Bénin 02.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "musee_histoire_abomey",
+    "name": "Palais Royaux & Musée Historique d'Abomey (UNESCO)",
+    "city": "Abomey",
+    "department": "Zou",
+    "category": "museum",
+    "circuitStage": "Royaume du Danhomè (Abomey)",
+    "shortDescription": "Situé dans les palais royaux d’Abomey (Ghèzo et Glèlè), classés patrimoine mondial de l’UNESCO.",
+    "description": "Situé dans les palais royaux d’Abomey (Ghèzo et Glèlè), classés patrimoine mondial de l’UNESCO. Le musée retrace l’épopée du royaume du Danxomè (XVIIᵉ–XIXᵉ siècles) au moyen de trônes royaux, bas‑reliefs, sceptres, armes, fétiches et la fameuse chaise incrustée de crânes.",
+    "activities": "Suivre un guide à travers les cours royales, admirer la reconstitution du cercle des Amazones, visiter la salle des bas‑reliefs et des fétiches royaux, voir la chaise aux crânes et les armes européennes, apprendre la généalogie des rois et les rituels de sacrifice, et participer au rituel symbolique devant le temple des rois en versant une goutte de sodabi.",
+    "accessibility": "Ouvert tous les jours sauf le lundi, de 9 h à 12 h et de 15 h à 18 h. Les cours sont en terre avec des portes basses. Les visiteurs doivent suivre un guide et se vêtir correctement.",
+    "latitude": 7.18667,
+    "longitude": 1.99444,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Abomey-K%C3%B6nigspalast3.jpg/1280px-Abomey-K%C3%B6nigspalast3.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Abomey-Königspalast3.jpg",
+        "year": "2009",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": true,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "temple_vaudoun_abomey",
+    "name": "Temple Vaudoun (Hévioso)",
+    "city": "Abomey",
+    "department": "Zou",
+    "category": "spiritual",
+    "circuitStage": "Royaume du Danhomè (Abomey)",
+    "shortDescription": "Temple vodoun dédié au dieu du tonnerre Héviosso (Shango), situé à Abomey.",
+    "description": "Temple vodoun dédié au dieu du tonnerre Héviosso (Shango), situé à Abomey. Bâti au XIXᵉ siècle, il présente une façade en terre rouge ornée de symboles d’éclairs et un iroko sacré à l’entrée.",
+    "activities": "Visiter l’extérieur du temple, écouter le prêtre raconter l’histoire de Héviosso et des rois guerriers qui l’adoraient, assister à un rituel public un vendredi ou lors de la fête de Shango, verser de l’huile de palme au pied de l’iroko sacré et voir les objets rituels (haches, cloches) présentés par le prêtre.",
+    "accessibility": "Accessible sur demande via un guide local. Le temple se trouve dans le quartier Djègbè d’Abomey. L’intérieur reste réservé aux initiés. Les visiteurs sont priés de respecter les interdits (pas de photos sans accord, pas de vêtements noirs).",
+    "latitude": 7.170138,
+    "longitude": 2.008244,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Le_Pontife_Daagbo_Hounon_au_temple_des_pythons_avant_les_c%C3%A9r%C3%A9monies_officielles.jpg/1280px-Le_Pontife_Daagbo_Hounon_au_temple_des_pythons_avant_les_c%C3%A9r%C3%A9monies_officielles.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Palais_du_TOHUIYO_AGBALE_ADANMANYIKPOWE_01.jpg/1280px-Palais_du_TOHUIYO_AGBALE_ADANMANYIKPOWE_01.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Le Pontife Daagbo Hounon au temple des pythons avant les cérémonies officielles.jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Palais du TOHUIYO AGBALE ADANMANYIKPOWE 01.jpg",
+        "year": "2024",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "creusee_fortification_abomey",
+    "name": "Creusée de fortification",
+    "city": "Abomey",
+    "department": "Zou",
+    "category": "monument",
+    "circuitStage": "Royaume du Danhomè (Abomey)",
+    "shortDescription": "Vestige des fossés et murailles qui encerclaient autrefois la capitale du Danxomè.",
+    "description": "Vestige des fossés et murailles qui encerclaient autrefois la capitale du Danxomè. Un segment bien conservé derrière le palais de Goho permet de visualiser la profondeur du fossé et l’épaisseur des murs en terre qui protégeaient la ville.",
+    "activities": "Descendre dans le fossé pour mesurer l’ingéniosité défensive des rois, observer la muraille en terre orange et les cactus, écouter les explications sur les guerres menées par Abomey et découvrir la brèche où le roi Béhanzin aurait fui l’assaut français.",
+    "accessibility": "Portion accessible gratuitement en dehors du circuit du musée. Terrain en terre irrégulier ; il est possible de voir le fossé depuis le dessus si on ne souhaite pas descendre.",
+    "latitude": 7.1912,
+    "longitude": 1.9885,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Les_murs_d%27enceinte_et_entr%C3%A9es_des_palais_de_null_Gl%C3%A9l%C3%A9_et_null_Gu%C3%A9zo_sur_la_place_Singbodji_-_A63486S.jpg/1280px-Les_murs_d%27enceinte_et_entr%C3%A9es_des_palais_de_null_Gl%C3%A9l%C3%A9_et_null_Gu%C3%A9zo_sur_la_place_Singbodji_-_A63486S.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Les_murs_d%27enceinte_et_entr%C3%A9es_des_palais_de_null_Gl%C3%A9l%C3%A9_et_null_Gu%C3%A9zo_sur_la_place_Singbodji_-_A63488S.jpg/1280px-Les_murs_d%27enceinte_et_entr%C3%A9es_des_palais_de_null_Gl%C3%A9l%C3%A9_et_null_Gu%C3%A9zo_sur_la_place_Singbodji_-_A63488S.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Les murs d'enceinte et entrées des palais de null Glélé et null Guézo sur la place Singbodji - A63486S.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Les murs d'enceinte et entrées des palais de null Glélé et null Guézo sur la place Singbodji - A63488S.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "arbre_maudit_abomey",
+    "name": "Arbre maudit",
+    "city": "Abomey",
+    "department": "Zou",
+    "category": "spiritual",
+    "circuitStage": "Royaume du Danhomè (Abomey)",
+    "shortDescription": "Vieux fromager (kapokier) près du palais royal d’Abomey associé à des sacrifices humains et à diverses malédictions.",
+    "description": "Vieux fromager (kapokier) près du palais royal d’Abomey associé à des sacrifices humains et à diverses malédictions. La tradition raconte que des prisonniers royaux y furent attachés et exécutés, et que des esprits y habitent.",
+    "activities": "S’approcher du tronc imposant pour voir les entailles et écouter les histoires mystérieuses de guides locaux, toucher l’écorce et sentir l’énergie du lieu, sans emporter de morceaux d’écorce, et photographier les racines géantes contrastant avec les murs d’enceinte.",
+    "accessibility": "Site extérieur accessible en journée. Chemin herbeux menant à l’arbre ; pas de restriction, mais il est conseillé de ne pas s’y rendre la nuit et de respecter les croyances locales.",
+    "latitude": 7.1825,
+    "longitude": 1.9985,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Arbre_situ%C3%A9_dans_le_sanctuaire_des_Singes_de_Drabo_%C3%A0_Abomey-Calavi_%28B%C3%A9nin%29.jpg/1280px-Arbre_situ%C3%A9_dans_le_sanctuaire_des_Singes_de_Drabo_%C3%A0_Abomey-Calavi_%28B%C3%A9nin%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Certains_arbres_rencontr%C3%A9s_dans_le_sanctuaire_ses_singes_de_Drabo_%C3%A0_Abomey-Calavi_%28B%C3%A9nin%29.jpg/1280px-Certains_arbres_rencontr%C3%A9s_dans_le_sanctuaire_ses_singes_de_Drabo_%C3%A0_Abomey-Calavi_%28B%C3%A9nin%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Arbre situé dans le sanctuaire des Singes de Drabo à Abomey-Calavi (Bénin).jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Certains arbres rencontrés dans le sanctuaire ses singes de Drabo à Abomey-Calavi (Bénin).jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "village_souterrain_agongointo",
+    "name": "Village souterrain d’Agongointo",
+    "city": "Bohicon",
+    "department": "Zou",
+    "category": "heritage",
+    "circuitStage": "Royaume du Danhomè (Abomey)",
+    "shortDescription": "Parc archéologique de 7 hectares près de Bohicon, comprenant des habitations souterraines creusées au XVIᵉ–XVIIᵉ siècle pour abriter…",
+    "description": "Parc archéologique de 7 hectares près de Bohicon, comprenant des habitations souterraines creusées au XVIᵉ–XVIIᵉ siècle pour abriter les guerriers et les populations lors des attaques. Les caves ont des chambres, des puits d’aération et des tunnels dissimulés.",
+    "activities": "Visiter le musée de site présentant les objets retrouvés (poteries, pipes, armes), suivre un sentier surplombant les excavations et descendre dans l’une des maisons restaurées grâce à un escalier métallique pour vivre l’ambiance souterraine, puis découvrir les grandes caves interconnectées depuis les passerelles.",
+    "accessibility": "Ouvert tous les jours de 9 h à 13 h et 15 h à 18 h. Les passerelles permettent d’observer sans descendre, mais la descente dans la cave peut être difficile pour les personnes à mobilité réduite.",
+    "latitude": 7.18912,
+    "longitude": 2.08402,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Cabane_au_village_souterrain_d%27Agongointo.jpg/1280px-Cabane_au_village_souterrain_d%27Agongointo.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Lotus_au_village_souterrain_d%27Agongointo.jpg/1280px-Lotus_au_village_souterrain_d%27Agongointo.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Cabane au village souterrain d'Agongointo.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Lotus au village souterrain d'Agongointo.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "ancien_pont_metallique",
+    "name": "Ancien pont métallique",
+    "city": "Grand-Popo",
+    "department": "Mono",
+    "category": "monument",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Vestige d’un pont en treillis métallique construit vers 1900 pour franchir le fleuve Mono entre Grand‑Popo et la rive togolaise.",
+    "description": "Vestige d’un pont en treillis métallique construit vers 1900 pour franchir le fleuve Mono entre Grand‑Popo et la rive togolaise. Délaissé et partiellement effondré après la construction d’un pont moderne, il reste un monument historique insolite.",
+    "activities": "Marcher jusqu’à la carcasse rouillée, observer la structure rivetée plongeant dans la lagune, écouter un guide raconter son histoire et les anecdotes de la période coloniale, prendre des photos artistiques et regarder les pêcheurs passer sous la travée.",
+    "accessibility": "Accès libre par une courte marche dans le sable depuis le centre de Grand‑Popo. Ne pas grimper sur la structure pour des raisons de sécurité.",
+    "latitude": 6.285,
+    "longitude": 1.844,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Un_vieux_pont_%C3%A0_Grand-Popo_au_B%C3%A9nin.jpg/1280px-Un_vieux_pont_%C3%A0_Grand-Popo_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Monument_aux_morts_-_Grand-Popo_08.jpg/1280px-Monument_aux_morts_-_Grand-Popo_08.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Un vieux pont à Grand-Popo au Bénin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Monument aux morts - Grand-Popo 08.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "villa_karo",
+    "name": "Villa Karo (Centre culturel finno-africain)",
+    "city": "Grand-Popo",
+    "department": "Mono",
+    "category": "museum",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Centre culturel finno‑africain fondé en 2000 dans une villa coloniale restaurée face à la mer.",
+    "description": "Centre culturel finno‑africain fondé en 2000 dans une villa coloniale restaurée face à la mer. Il abrite un musée d’objets vodoun et d’art contemporain, une bibliothèque, des résidences d’artistes et un espace d’échanges culturels.",
+    "activities": "Explorer la collection d’objets vodoun et les expositions d’art moderne, consulter des ouvrages dans la bibliothèque, rencontrer des artistes en résidence et assister à des concerts, ateliers ou projections organisés dans la cour ou sur la terrasse face à l’océan.",
+    "accessibility": "Situé au centre de Grand‑Popo (quartier Adjaha). Ouvert du mardi au dimanche de 9 h à 17 h. L’étage n’est pas équipé d’ascenseur mais le rez‑de‑chaussée est accessible. Entrée libre avec possibilité de laisser un don.",
+    "latitude": 6.27886,
+    "longitude": 1.82534,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/A_LA_PLAGE_DE_VILLA_KARO.jpg/1280px-A_LA_PLAGE_DE_VILLA_KARO.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Beach_seiners_in_Grand-Popo_Benin_2.jpg/1280px-Beach_seiners_in_Grand-Popo_Benin_2.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "A LA PLAGE DE VILLA KARO.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Beach seiners in Grand-Popo Benin 2.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "place_nonvitcha",
+    "name": "Place NONVITCHA",
+    "city": "Grand-Popo",
+    "department": "Mono",
+    "category": "monument",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Esplanade en bord de mer dédiée à l’Association Nonvitcha, créée en 1923 pour renforcer les liens entre les communautés xwla et xwel…",
+    "description": "Esplanade en bord de mer dédiée à l’Association Nonvitcha, créée en 1923 pour renforcer les liens entre les communautés xwla et xwela de Grand‑Popo. On y trouve une statue moderne représentant deux mains entremêlées, symbole d’union.",
+    "activities": "Se promener au bord de l’océan, contempler le monument commémoratif, lire l’histoire de la fête Nonvitcha sur les panneaux, assister aux préparatifs et aux célébrations du festival de la Pentecôte (chants, danses, messes, concerts) et profiter de la brise marine.",
+    "accessibility": "Esplanade ouverte en permanence et gratuite. Sol sablonneux et dallé. Très fréquentée pendant la fête annuelle ; plus tranquille le reste du temps.",
+    "latitude": 6.276375,
+    "longitude": 1.80672,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Mosque_in_Grand_Popo_Benin.jpg/1280px-Mosque_in_Grand_Popo_Benin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Mosque in Grand Popo Benin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Pentecôte (Fête Nonvitcha) & Toute l'année"
+  },
+  {
+    "id": "village_pecheurs_grand_popo",
+    "name": "Village des pêcheurs",
+    "city": "Grand-Popo",
+    "department": "Mono",
+    "category": "heritage",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Communauté de pêcheurs (notamment à Avlo) vivant entre la lagune et l’océan.",
+    "description": "Communauté de pêcheurs (notamment à Avlo) vivant entre la lagune et l’océan. Les habitants, xwla ou fanti, se consacrent à la pêche artisanale et au fumage du poisson dans des cases en bambou.",
+    "activities": "Accompagner les pêcheurs tôt le matin pour tirer collectivement les filets en chantant, aider à trier les prises sur la plage, visiter les installations de fumage du poisson et la construction des pirogues, découvrir la case communautaire et déguster un poisson grillé sur place.",
+    "accessibility": "Accessible en pirogue depuis Grand‑Popo ou par piste. Visites préférables entre 6 h et 10 h ou 15 h et 17 h. Sol sablonneux ; prévoir chapeau et hydratation. Une petite contribution est recommandée pour le chef de village.",
+    "latitude": 6.2738,
+    "longitude": 1.8165,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Zangbeto_arrivant_sur_le_rive_du_lac_par_pirogue_pour_la_f%C3%AAte_du_10_Janvier_2020_%C3%A0_Grand-Popo_au_B%C3%A9nin.jpg/1280px-Zangbeto_arrivant_sur_le_rive_du_lac_par_pirogue_pour_la_f%C3%AAte_du_10_Janvier_2020_%C3%A0_Grand-Popo_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/La_faune_et_la_flore_%28_paysage%29_de_Gb%C3%A9hou%C3%A9.jpg/1280px-La_faune_et_la_flore_%28_paysage%29_de_Gb%C3%A9hou%C3%A9.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Zangbeto arrivant sur le rive du lac par pirogue pour la fête du 10 Janvier 2020 à Grand-Popo au Bénin.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "La faune et la flore ( paysage) de Gbéhoué.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "bouche_du_roy",
+    "name": "Bouche du Roy",
+    "city": "Grand-Popo",
+    "department": "Mono",
+    "category": "nature",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Embouchure du fleuve Mono dans l’océan Atlantique, classée réserve de biosphère.",
+    "description": "Embouchure du fleuve Mono dans l’océan Atlantique, classée réserve de biosphère. Ce site lagunaire abrite des mangroves, des bancs de sable et une riche faune aviaire. On y voit nettement le mélange des eaux douces et salées.",
+    "activities": "Faire une excursion en pirogue depuis Avlo ou Grand‑Popo, naviguer entre les mangroves pour observer les crabes et les oiseaux, marcher sur la langue de sable jusqu’au point où le fleuve rencontre la mer, observer les traces de pontes de tortues et visiter un petit éco‑musée avant de déguster une boisson locale.",
+    "accessibility": "Excursions programmées le matin ou l’après‑midi (environ 2 h), organisées par des guides locaux. Accès uniquement en pirogue ; embarquement possible pour tous avec gilet de sauvetage fourni. Eviter la baignade en raison des courants.",
+    "latitude": 6.2952,
+    "longitude": 1.9312,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Barque_motoris%C3%A9e_%C3%A0_la_bouche_du_Roy_sur_le_fleuve_Mono.jpg/1280px-Barque_motoris%C3%A9e_%C3%A0_la_bouche_du_Roy_sur_le_fleuve_Mono.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Bouche_du_Roy_vue_de_face.jpg/1280px-Bouche_du_Roy_vue_de_face.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Barque motorisée à la bouche du Roy sur le fleuve Mono.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Bouche du Roy vue de face.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "poteries_de_se",
+    "name": "Poteries de Sè",
+    "city": "Sè",
+    "department": "Mono",
+    "category": "heritage",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Village artisanal de Sè, à environ 90 km de Cotonou, réputé pour sa communauté de femmes potières.",
+    "description": "Village artisanal de Sè, à environ 90 km de Cotonou, réputé pour sa communauté de femmes potières. Ces artisanes façonnent manuellement des pots, vases, assiettes et jarres dont l’originalité et la finesse sont reconnues dans tout le Bénin【853785656733519†L55-L63】.",
+    "activities": "Découvrir le processus complet de fabrication : collecte de l’argile, tournage manuel, décoration et cuisson au feu de bois, observer les femmes travailler en groupe, participer à un atelier d’initiation et acheter des pièces uniques en souvenir.",
+    "accessibility": "Accessible en voiture depuis Cotonou via la route du lac Ahémé. Village ouvert à la visite toute l’année. Les ateliers sont en plein air et le sol est sablonneux ; non adapté aux fauteuils roulants.",
+    "latitude": 6.5335,
+    "longitude": 1.8255,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/POTERIE%2C_B%C3%A9nin.jpg/1280px-POTERIE%2C_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Poterie_de_S%C3%A8_%28B%C3%A9nin%29_%281%29.jpg/1280px-Poterie_de_S%C3%A8_%28B%C3%A9nin%29_%281%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "POTERIE, Bénin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Poterie de Sè (Bénin) (1).jpg",
+        "year": "2017",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "source_eau_chaude_possotome",
+    "name": "Source d’eau chaude de Possotomè",
+    "city": "Possotomè",
+    "department": "Mono",
+    "category": "nature",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Source thermale située à Possotomè, village au bord du lac Ahémé.",
+    "description": "Source thermale située à Possotomè, village au bord du lac Ahémé. L’eau, connue pour ses vertus, jaillit à environ 40 °C et est embouteillée pour être commercialisée dans tout le pays【948200319810195†L82-L88】.",
+    "activities": "Approcher la fontaine publique et sentir la chaleur de l’eau, boire ou emporter de l’eau directement à la source, discuter avec les habitants sur les croyances associées à cette source et combiner la visite avec une promenade au bord du lac.",
+    "accessibility": "Située dans le village de Possotomè, accessible en voiture ou en moto. La fontaine est ouverte à tous. Prudence en manipulant l’eau chaude.",
+    "latitude": 6.521662,
+    "longitude": 1.968125,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Le_lac_Ah%C3%A9m%C3%A9.jpg/1280px-Le_lac_Ah%C3%A9m%C3%A9.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Le_lac_Ahémé.jpg",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "marche_de_troc_sehomi",
+    "name": "Marché de troc de Sèhomi",
+    "city": "Bopa",
+    "department": "Mono",
+    "category": "heritage",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Marché original situé à Sèhomi près du lac Ahémé où les habitants, majoritairement des femmes, pratiquent encore le troc.",
+    "description": "Marché original situé à Sèhomi près du lac Ahémé où les habitants, majoritairement des femmes, pratiquent encore le troc. Les produits s’échangent sans argent : poisson, sel, fruits, légumes et petits objets artisanaux【808002117426965†L222-L264】【362630040928000†L282-L283】.",
+    "activities": "Observer les échanges de biens sans monnaie, comprendre les règles de troc expliquées par un guide, participer en apportant un produit à échanger et découvrir la solidarité communautaire qui sous‑tend cette pratique ancestrale.",
+    "accessibility": "Accessible via les circuits écotouristiques organisés autour du lac Ahémé. Le marché a lieu certains jours et se tient sous des abris en bambou. Le sol est en terre et l’ambiance informelle.",
+    "latitude": 6.506494,
+    "longitude": 1.963264,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Pirogue_sur_le_lac_Ah%C3%A9m%C3%A9_%C3%A0_Possotom%C3%A9.jpg/1280px-Pirogue_sur_le_lac_Ah%C3%A9m%C3%A9_%C3%A0_Possotom%C3%A9.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Pirogue sur le lac Ahémé à Possotomé.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "foret_sacree_lac_aheme",
+    "name": "Forêt sacrée de Kpétou et Sèhomi",
+    "city": "Comè",
+    "department": "Mono",
+    "category": "spiritual",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Deux forêts sacrées situées près du lac Ahémé (Kpétou et Sèhomi) abritent des divinités vodoun, des arbres centenaires et une biodiv…",
+    "description": "Deux forêts sacrées situées près du lac Ahémé (Kpétou et Sèhomi) abritent des divinités vodoun, des arbres centenaires et une biodiversité préservée. Elles servent de lieux de cérémonies et de refuges pour des singes et plantes médicinales【808002117426965†L222-L264】.",
+    "activities": "Accompagné d’un guide, parcourir les sentiers ombragés, observer les singes et les oiseaux, écouter les explications sur les divinités et les rituels pratiqués, assister à un rituel (si autorisé), et découvrir les vertus des plantes médicinales locales.",
+    "accessibility": "Les forêts se visitent dans le cadre de circuits écotouristiques. Elles sont accessibles en pirogue ou à pied depuis les villages voisins. Les visiteurs doivent respecter le silence et les consignes des gardiens.",
+    "latitude": 6.426928,
+    "longitude": 1.922626,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pirogue_sur_le_lac_Ah%C3%A9m%C3%A9_%C3%A0_Possotom%C3%A9_2.jpg/1280px-Pirogue_sur_le_lac_Ah%C3%A9m%C3%A9_%C3%A0_Possotom%C3%A9_2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c6/Vue_panoramique_de_mangroves_sur_le_lac_Ah%C3%A9m%C3%A9_au_Sud-Ouest_du_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Pirogue sur le lac Ahémé à Possotomé 2.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Vue panoramique de mangroves sur le lac Ahémé au Sud-Ouest du Bénin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "temple_des_pythons",
+    "name": "Temple des Pythons",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "spiritual",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Sanctuaire vodoun fondé au début du XVIIIᵉ siècle après qu’un roi Kpassè échappa à ses ennemis grâce aux pythons.",
+    "description": "Sanctuaire vodoun fondé au début du XVIIIᵉ siècle après qu’un roi Kpassè échappa à ses ennemis grâce aux pythons. Le temple comprend deux cours : l’une abrite des dizaines de pythons vivants dans une hutte et une jarre sacrée blanche (‘zingbin’), l’autre possède un iroko sacré où se déroulent des rites【480119934085270†L87-L129】.",
+    "activities": "Visiter la première cour et entrer dans la hutte pour voir et, si on le souhaite, manipuler doucement les pythons sous la supervision des prêtres, découvrir la jarre sacrée, puis se rendre dans la seconde cour pour admirer l’iroko sacré et écouter l’histoire du temple et de son rôle dans la culture de Ouidah.",
+    "accessibility": "Situé en face de la basilique de Ouidah. Accessible en voiture, à pied ou en moto‑taxi. Visite possible tous les jours. Les photos avec les pythons sont autorisées moyennant un don.",
+    "latitude": 6.359971,
+    "longitude": 2.085041,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Temple_des_Pythons_de_Ouidah_02.jpg/1280px-Temple_des_Pythons_de_Ouidah_02.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Ouidah-Temple_des_Pythons-Enclos.jpg/1280px-Ouidah-Temple_des_Pythons-Enclos.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Temple des Pythons de Ouidah 02.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Ouidah-Temple des Pythons-Enclos.jpg",
+        "year": "2017",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Janvier (Vodun Days) & Toute l'année"
+  },
+  {
+    "id": "foret_sacree_kpasse",
+    "name": "Forêt sacrée de Kpassè (Kpassé Zoun)",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "spiritual",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Îlot forestier au cœur de Ouidah dédié au roi Kpassè, fondateur du royaume de Houéda.",
+    "description": "Îlot forestier au cœur de Ouidah dédié au roi Kpassè, fondateur du royaume de Houéda. Ouverte aux non‑initiés depuis 1992, la forêt renferme un iroko considéré comme l’incarnation du roi et constitue un musée à ciel ouvert de statues contemporaines représentant les divinités vodoun comme Tolègba, Hêviosso Assou et Dansi Tchakatou【707126193253914†L42-L56】【883510256395529†L34-L37】.",
+    "activities": "Parcourir la forêt sous la guidance d’un gardien, admirer les nombreuses sculptures et autels, assister à des cérémonies autour des divinités, se recueillir auprès de l’iroko sacré et apprendre l’histoire de Kpassè et l’importance de cette forêt pour les habitants de Ouidah.",
+    "accessibility": "Située en centre‑ville de Ouidah et accessible à pied. La forêt est ouverte aux visiteurs sous la conduite d’un guide. Il s’agit d’un lieu sacré ; il convient de respecter les rituels et de demander l’autorisation avant de prendre des photos.",
+    "latitude": 6.364837,
+    "longitude": 2.096369,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/e/e0/For%C3%AAt_sacr%C3%A9e_de_Kpass%C3%A8_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/9/94/For%C3%AAt_sacr%C3%A9e_de_Kpass%C3%A8_02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Forêt sacrée de Kpassè 01.jpg",
+        "year": "2026",
+        "license": "CC0"
+      },
+      {
+        "file": "Forêt sacrée de Kpassè 02.jpg",
+        "year": "2026",
+        "license": "CC0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Janvier (Vodun Days) & Toute l'année"
+  },
+  {
+    "id": "musee_fondation_zinsou",
+    "name": "Musée de la Fondation Zinsou",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "museum",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Musée d’art contemporain installé dans la Villa Ajavon derrière la basilique de Ouidah.",
+    "description": "Musée d’art contemporain installé dans la Villa Ajavon derrière la basilique de Ouidah. Il présente la collection de la famille Zinsou : sculptures, installations, peintures, photographies, vidéos et lithographies, et affirme que l’accès à la culture est un droit【454544514956776†L139-L186】.",
+    "activities": "Parcourir les expositions d’art africain contemporain, participer à des visites guidées, ateliers pour enfants et conférences, et découvrir des créations de talents béninois et internationaux dans un cadre élégant.",
+    "accessibility": "Le musée est situé derrière la basilique de Ouidah. Entrée libre. Horaires variables selon les expositions. L’espace est climatisé et accessible aux personnes à mobilité réduite.",
+    "latitude": 6.361504,
+    "longitude": 2.085363,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bus_de_la_Fondation_zinsou%2C_Ouidah_au_B%C3%A9nin.jpg/1280px-Bus_de_la_Fondation_zinsou%2C_Ouidah_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Lab_de_la_fondation_zinsou.jpg/1280px-Lab_de_la_fondation_zinsou.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Bus de la Fondation zinsou, Ouidah au Bénin.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Lab de la fondation zinsou.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "route_des_esclaves",
+    "name": "Route des esclaves",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "monument",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Chemin mémoriel de 3,5 km traversant Ouidah jusqu’à la plage, emprunté jadis par les esclaves du marché au navire.",
+    "description": "Chemin mémoriel de 3,5 km traversant Ouidah jusqu’à la plage, emprunté jadis par les esclaves du marché au navire. Bordée de monuments et mémoriaux qui racontent l’histoire douloureuse de la traite et la résilience des captifs【40270474370413†L55-L63】.",
+    "activities": "Marcher lentement le long du tracé en compagnie d’un guide, s’arrêter devant les monuments (Arbre de l’oubli, Zoungbodji, Porte du Non‑Retour) pour écouter l’histoire des esclaves, réfléchir et se recueillir, et terminer sur la plage face à l’océan.",
+    "accessibility": "Parcours pédestre en plein air soumis à la chaleur et au soleil ; prévoir de l’eau et un chapeau. La route est plate mais offre peu d’ombre. Les guides locaux enrichissent la visite par leurs récits.",
+    "latitude": 6.3425,
+    "longitude": 2.0865,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Route_des_esclaves_%C3%A0_Ouidah_au_B%C3%A9nin.jpg/1280px-Route_des_esclaves_%C3%A0_Ouidah_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Route_des_esclaves_%C3%A0_Ouidah_au_B%C3%A9nin_en_chantier.jpg/1280px-Route_des_esclaves_%C3%A0_Ouidah_au_B%C3%A9nin_en_chantier.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Route des esclaves à Ouidah au Bénin.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Route des esclaves à Ouidah au Bénin en chantier.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "atelier_sel_djegbadji",
+    "name": "Atelier de fabrication de sel à Djegbadji",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "heritage",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Djegbadji, petit village sur une île de la lagune de Ouidah, est connu comme la cité du sel.",
+    "description": "Djegbadji, petit village sur une île de la lagune de Ouidah, est connu comme la cité du sel. Accessible uniquement en barque, il vit de la pêche et de la production artisanale de sel, surtout menée par les femmes. Elles utilisent des techniques ancestrales pour extraire le sel du sol salé et de l’eau de la lagune【387000588598536†L49-L75】【639747487377449†L34-L49】.",
+    "activities": "Prendre une barque pour rejoindre le village, assister au test de salinité avec des petits cailloux, observer la filtration de l’eau, voir le chauffage des solutions salines dans des fours en terre ou la lixiviation du sol salé dans des paniers de palétuviers, puis récolter et goûter le sel. Discuter avec les femmes sur leur savoir‑faire et acheter du sel artisanal.",
+    "accessibility": "Accessible en pirogue depuis Ouidah. Les ateliers se déroulent en plein air, dans des quartiers entourés de mangroves. Le sol est en terre et parfois boueux. Prévoir un chapeau et respecter les consignes des villageoises.",
+    "latitude": 6.327818,
+    "longitude": 2.082377,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Dj%C3%A8gbadji.jpg/1280px-Dj%C3%A8gbadji.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Djègbadji.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "monument_bio_guera_cotonou",
+    "name": "Monument Bio Guéra (Cotonou)",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "monument",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Inauguré en juillet 2022 sur l'esplanade de l'aéroport international Cardinal Bernardin Gantin, ce monument de bronze de 10 mètres r…",
+    "description": "Inauguré en juillet 2022 sur l'esplanade de l'aéroport international Cardinal Bernardin Gantin, ce monument de bronze de 10 mètres représente le héros national Bio Guéra sur son cheval cabré, figure emblématique de la résistance anticoloniale du Nord-Bénin (1915-1916).",
+    "activities": "Admirer la sculpture monumentale et les jeux de lumière nocturnes, découvrir l'histoire du guerrier baatonu et profiter des jardins paysagers aménagés à l'entrée de Cotonou.",
+    "accessibility": "Situé au rond-point de l'aéroport de Cotonou (Cadjèhoun). Accès libre et gratuit 24 h/24, esplanade pavée et accessible aux personnes à mobilité réduite.",
+    "latitude": 6.35033,
+    "longitude": 2.38756,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Cotonou_-_monument_Bio_Gu%C3%A9ra_20251004.jpg/1280px-Cotonou_-_monument_Bio_Gu%C3%A9ra_20251004.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Monument_de_Bio_Guera_%C3%A0_Cotonou.jpg/1280px-Monument_de_Bio_Guera_%C3%A0_Cotonou.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Cotonou - monument Bio Guéra 20251004.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Monument de Bio Guera à Cotonou.jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "mur_du_patrimoine_cotonou",
+    "name": "Mur du Patrimoine (Fresque du Port de Cotonou)",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "heritage",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Long de près d'un kilomètre le long du Port Autonome de Cotonou, ce musée de street art à ciel ouvert figure parmi les plus grandes…",
+    "description": "Long de près d'un kilomètre le long du Port Autonome de Cotonou, ce musée de street art à ciel ouvert figure parmi les plus grandes fresques murales d'Afrique. Réalisé par des artistes béninois et internationaux dans le cadre du festival Effet Graff, il célèbre la culture, l'histoire et la créativité contemporaine du Bénin.",
+    "activities": "Déambuler à pied le long des fresques colorées, photographier les œuvres monumentales et découvrir la scène artistique urbaine de Cotonou.",
+    "accessibility": "Longe le boulevard de la Marina et l'enceinte du Port de Cotonou. Libre d'accès en permanence ; visite conseillée tôt le matin ou en fin d'après-midi.",
+    "latitude": 6.355,
+    "longitude": 2.41,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Oeuvre_Coexitence.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Ciel%2C_mur%2C_bitume.jpg/1280px-Ciel%2C_mur%2C_bitume.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Oeuvre Coexitence.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Ciel, mur, bitume.jpg",
+        "year": "2026",
+        "license": "CC0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "marche_dantokpa",
+    "name": "Marché International de Dantokpa",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "heritage",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Plus grand marché à ciel ouvert d'Afrique de l'Ouest, s'étendant sur près de 20 hectares au bord de la lagune de Cotonou.",
+    "description": "Plus grand marché à ciel ouvert d'Afrique de l'Ouest, s'étendant sur près de 20 hectares au bord de la lagune de Cotonou. Véritable cœur économique du Bénin, Dantokpa rassemble des milliers d'étals de tissus wax, d'épices, d'objets d'art et un impressionnant secteur dédié aux articles rituels vodun.",
+    "activities": "Explorer les allées dédiées aux pagnes wax et hollandais, découvrir la section fétiches et plantes médicinales, goûter à la cuisine de rue béninoise et ressentir l'effervescence commerciale.",
+    "accessibility": "Situé au bord de la lagune près du pont Martin Luther King. Très fréquenté ; il est conseillé d'y aller avec un guide local et de veiller à ses effets personnels.",
+    "latitude": 6.37556,
+    "longitude": 2.43139,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/March%C3%A9_Dantokpa_1.jpg/1280px-March%C3%A9_Dantokpa_1.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Vue_panoramique_march%C3%A9_Dantokpa_au_B%C3%A9nin.jpg/1280px-Vue_panoramique_march%C3%A9_Dantokpa_au_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Marché Dantokpa 1.jpg",
+        "year": "2025",
+        "license": "CC BY 4.0"
+      },
+      {
+        "file": "Vue panoramique marché Dantokpa au Bénin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "centre_promotion_artisanat_cotonou",
+    "name": "Centre de Promotion de l'Artisanat (CPA)",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "heritage",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Village artisanal emblématique au cœur de Cotonou regroupant des dizaines d'ateliers et de boutiques de créateurs venus de tout le p…",
+    "description": "Village artisanal emblématique au cœur de Cotonou regroupant des dizaines d'ateliers et de boutiques de créateurs venus de tout le pays. On y trouve sculptures sur bois, bronzes à la cire perdue, tentures d'Abomey, maroquinerie, bijoux et instruments de musique traditionnels.",
+    "activities": "Rencontrer les artisans au travail, acheter des souvenirs authentiques faits main (bronzes, masques, batiks, sacs en raphia) et s'initier aux savoir-faire béninois.",
+    "accessibility": "Situé à proximité de l'avenue Steinmetz et du Hall des Arts à Cotonou. Ouvert tous les jours de 8 h 30 à 19 h, accès facile en voiture ou zémidjan.",
+    "latitude": 6.35972,
+    "longitude": 2.41889,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Centre_de_promotion_de_l%27artisanat_de_Cotonou_01.jpg/1280px-Centre_de_promotion_de_l%27artisanat_de_Cotonou_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Centre_de_promotion_de_l%27artisanat_de_Cotonou_02.jpg/1280px-Centre_de_promotion_de_l%27artisanat_de_Cotonou_02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Centre de promotion de l'artisanat de Cotonou 01.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Centre de promotion de l'artisanat de Cotonou 02.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "plage_fidjrosse",
+    "name": "Plage de Fidjrossè",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "beach",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Grande plage urbaine de sable doré bordée de cocotiers qui marque le départ de la Route des Pêches à l'ouest de Cotonou.",
+    "description": "Grande plage urbaine de sable doré bordée de cocotiers qui marque le départ de la Route des Pêches à l'ouest de Cotonou. Récemment réaménagée avec une promenade moderne et des restaurants de plage, elle est le rendez-vous privilégié des Cotonois au coucher du soleil.",
+    "activities": "Se promener sur le sable, savourer du poisson braisé dans les paillotes, observer les pêcheurs à la senne et admirer le coucher du soleil sur l'Atlantique (baignade déconseillée en raison de la barre).",
+    "accessibility": "À 10 minutes de l'aéroport de Cotonou par la Route des Pêches. Parking aménagé, accès libre et nombreux établissements en bord de mer.",
+    "latitude": 6.3472,
+    "longitude": 2.36264,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Plage_de_Fidjross%C3%A8_%28B%C3%A9nin%29.jpg/1280px-Plage_de_Fidjross%C3%A8_%28B%C3%A9nin%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Jeunes_sur_la_plage_de_Fidjross%C3%A8_%C3%A0_Cotonou_au_B%C3%A9nin.jpg/1280px-Jeunes_sur_la_plage_de_Fidjross%C3%A8_%C3%A0_Cotonou_au_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Plage de Fidjrossè (Bénin).jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Jeunes sur la plage de Fidjrossè à Cotonou au Bénin.jpg",
+        "year": "2024",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "cathedrale_notre_dame_cotonou",
+    "name": "Cathédrale Notre-Dame-de-Miséricorde de Cotonou",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "monument",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Édifice emblématique immédiatement reconnaissable à ses rayures géométriques bordeaux et blanches, inauguré au début du XXe siècle p…",
+    "description": "Édifice emblématique immédiatement reconnaissable à ses rayures géométriques bordeaux et blanches, inauguré au début du XXe siècle près de l'ancien pont de Cotonou. Siège de l'archidiocèse de Cotonou, son architecture singulière en fait l'un des monuments les plus photographiés de la ville.",
+    "activities": "Admirer la façade rayée unique en Afrique de l'Ouest, visiter la nef lumineuse et assister aux chants liturgiques lors des célébrations dominicales.",
+    "accessibility": "Située près du pont de Cotonou et du boulevard Saint-Michel. Ouverte tous les jours en dehors des offices, accès de plain-pied.",
+    "latitude": 6.35635,
+    "longitude": 2.43917,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Cath%C3%A9drale_Notre-Dame-de-misericordes_%C3%A0_Cotonou.jpg/1280px-Cath%C3%A9drale_Notre-Dame-de-misericordes_%C3%A0_Cotonou.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Cath%C3%A9drale_Notre-Dame-de-Mis%C3%A9ricorde_de_Cotonou%2C_B%C3%A9nin_02.jpg/1280px-Cath%C3%A9drale_Notre-Dame-de-Mis%C3%A9ricorde_de_Cotonou%2C_B%C3%A9nin_02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Cathédrale Notre-Dame-de-misericordes à Cotonou.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Cathédrale Notre-Dame-de-Miséricorde de Cotonou, Bénin 02.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "jardins_de_mathieu",
+    "name": "Jardins de Mathieu & Monument aux Dévoués",
+    "city": "Cotonou",
+    "department": "Littoral",
+    "category": "monument",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Grand parc urbain et mémorial contemporain aménagé sur l'ancien domaine présidentiel le long du boulevard de la Marina.",
+    "description": "Grand parc urbain et mémorial contemporain aménagé sur l'ancien domaine présidentiel le long du boulevard de la Marina. Le site abrite le Monument aux Dévoués, un hommage solennel aux fils et filles tombés pour la patrie, au cœur d'espaces verts paysagers.",
+    "activities": "Se promener dans les allées ombragées, découvrir le mémorial et profiter d'une pause calme face à la brise marine au cœur de Cotonou.",
+    "accessibility": "Boulevard de la Marina, à proximité de la Place de l'Amazone. Allées accessibles aux fauteuils roulants et sécurisées.",
+    "latitude": 6.3526,
+    "longitude": 2.4265,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Place_de_l%27%C3%A9toile_rouge_%C3%A0_Cotonou_-_B%C3%A9nin_06.jpg/1280px-Place_de_l%27%C3%A9toile_rouge_%C3%A0_Cotonou_-_B%C3%A9nin_06.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Place_de_l%27%C3%A9toile_rouge_%C3%A0_Cotonou_-_B%C3%A9nin_26.jpg/1280px-Place_de_l%27%C3%A9toile_rouge_%C3%A0_Cotonou_-_B%C3%A9nin_26.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Place de l'étoile rouge à Cotonou - Bénin 06.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Place de l'étoile rouge à Cotonou - Bénin 26.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "porte_du_non_retour",
+    "name": "Porte du Non-Retour & Marina de Ouidah",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "monument",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Arc mémorial monumental érigé en 1995 sur la plage de Djègbadji avec le soutien de l'UNESCO, marquant le point final de la Route des…",
+    "description": "Arc mémorial monumental érigé en 1995 sur la plage de Djègbadji avec le soutien de l'UNESCO, marquant le point final de la Route des Esclaves. Entièrement mise en valeur par les aménagements récents de la Marina de Ouidah, l'esplanade accueille chaque janvier les grandes cérémonies des Vodun Days.",
+    "activities": "Se recueillir devant l'arc aux bas-reliefs de Fortuné Bandeira, parcourir l'esplanade rénovée face à l'océan, visiter la nouvelle Marina et assister aux festivités des Vodun Days.",
+    "accessibility": "Au bout des 4 km de la Route des Esclaves sur la plage de Ouidah. Route bitumée et grands parkings aménagés.",
+    "latitude": 6.324252,
+    "longitude": 2.08958,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Door_of_no_return.jpg/1280px-Door_of_no_return.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Door_of_no_return.jpg",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Janvier (Vodun Days) & Toute l'année"
+  },
+  {
+    "id": "fort_portugais_ouidah",
+    "name": "Fort Portugais & Musée d'Histoire de Ouidah (MIME)",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "museum",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Construit en 1721 par les Portugais (Fort São João Baptista de Ajudá), ce fort historique abrite le Musée d'Histoire de Ouidah, tran…",
+    "description": "Construit en 1721 par les Portugais (Fort São João Baptista de Ajudá), ce fort historique abrite le Musée d'Histoire de Ouidah, transformé dans le cadre du projet du Musée International de la Mémoire et de l'Esclavage (MIME). Il retrace l'histoire du royaume de Xwéda, de la traite transatlantique et des liens afro-brésiliens.",
+    "activities": "Parcourir les bastions historiques, découvrir les collections sur la traite négrière et la diaspora afro-brésilienne, et suivre une visite guidée historique.",
+    "accessibility": "En plein centre-ville de Ouidah, à 500 m de la Basilique. Accessible en voiture et à pied ; vérifier les horaires d'ouverture liés aux réaménagements du MIME.",
+    "latitude": 6.358895,
+    "longitude": 2.090124,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Front_and_back_of_the_residence_of_the_governor_%28residente%29_of_the_Portuguese_fort_S%C3%A3o_Jo%C3%A3o_Baptista_de_Ajud%C3%A1_in_Ouidah%2C_Benin.jpg/1280px-Front_and_back_of_the_residence_of_the_governor_%28residente%29_of_the_Portuguese_fort_S%C3%A3o_Jo%C3%A3o_Baptista_de_Ajud%C3%A1_in_Ouidah%2C_Benin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Chapel_in_Ouidah_historical_museum_Benin_Jan_2018_in_January_2018.jpg/1280px-Chapel_in_Ouidah_historical_museum_Benin_Jan_2018_in_January_2018.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Front and back of the residence of the governor (residente) of the Portuguese fort São João Baptista de Ajudá in Ouidah, Benin.jpg",
+        "year": "2024",
+        "license": "CC BY 4.0"
+      },
+      {
+        "file": "Chapel in Ouidah historical museum Benin Jan 2018 in January 2018.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "basilique_ouidah",
+    "name": "Basilique de l'Immaculée-Conception de Ouidah",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "monument",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Construite entre 1903 et 1909 dans un style néogothique, première basilique mineure d'Afrique de l'Ouest.",
+    "description": "Construite entre 1903 et 1909 dans un style néogothique, première basilique mineure d'Afrique de l'Ouest. Elle fait symboliquement face au Temple des Pythons de l'autre côté de la place, illustrant la coexistence pacifique entre christianisme et spiritualité vodun au Bénin.",
+    "activities": "Admirer l'architecture coloniale et les vitraux, visiter le parvis historique et observer le dialogue architectural unique avec le Temple des Pythons juste en face.",
+    "accessibility": "Rue Monseigneur Dartois, au cœur de Ouidah. Entrée libre en dehors des offices, accès facile à pied.",
+    "latitude": 6.360597,
+    "longitude": 2.084859,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vue_externe_de_la_Basilique_de_l%27Immacul%C3%A9e-Conception_de_Ouidah_05.jpg/1280px-Vue_externe_de_la_Basilique_de_l%27Immacul%C3%A9e-Conception_de_Ouidah_05.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Vue_externe_de_la_Basilique_de_l%27Immacul%C3%A9e-Conception_de_Ouidah_12.jpg/1280px-Vue_externe_de_la_Basilique_de_l%27Immacul%C3%A9e-Conception_de_Ouidah_12.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Vue externe de la Basilique de l'Immaculée-Conception de Ouidah 05.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Vue externe de la Basilique de l'Immaculée-Conception de Ouidah 12.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "place_chacha_ouidah",
+    "name": "Place Chacha (Place aux Enchères)",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "monument",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Point de départ officiel de la Route des Esclaves à Ouidah.",
+    "description": "Point de départ officiel de la Route des Esclaves à Ouidah. Anciennement devant la résidence de Francisco Félix de Souza (dit le « Chacha »), cette place servait de marché aux enchères avant la longue marche des captifs vers la plage.",
+    "activities": "Commencer la visite guidée de la Route des Esclaves, observer le monument commémoratif et comprendre l'histoire du quartier afro-brésilien de Ouidah.",
+    "accessibility": "Centre historique de Ouidah, à quelques minutes à pied du Fort Portugais. Accès libre 24 h/24.",
+    "latitude": 6.356532,
+    "longitude": 2.085065,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Place_Chacha_ou_place_des_ench%C3%A8res_01.jpg/1280px-Place_Chacha_ou_place_des_ench%C3%A8res_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Place_Chacha_ou_place_des_ench%C3%A8res_02.jpg/1280px-Place_Chacha_ou_place_des_ench%C3%A8res_02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Place Chacha ou place des enchères 01.jpg",
+        "year": "2025",
+        "license": "CC0"
+      },
+      {
+        "file": "Place Chacha ou place des enchères 02.jpg",
+        "year": "2025",
+        "license": "CC0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "plage_avlekete",
+    "name": "Plage d'Avlékété & Littoral de Ouidah",
+    "city": "Ouidah",
+    "department": "Atlantique",
+    "category": "beach",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Station balnéaire paisible entre Cotonou et Ouidah le long de la nouvelle Route des Pêches, choisie pour accueillir d'importants pro…",
+    "description": "Station balnéaire paisible entre Cotonou et Ouidah le long de la nouvelle Route des Pêches, choisie pour accueillir d'importants projets hôteliers et écotouristiques. Entre océan Atlantique et lagune côtière, Avlékété séduit par ses cocoteraies et son calme.",
+    "activities": "Se détendre sur la plage, pratiquer des balades en pirogue sur la lagune, observer les oiseaux côtiers et profiter des restaurants et lodges de bord de mer.",
+    "accessibility": "Accessible directement par la Route des Pêches bitumée, à 35 minutes de Cotonou et 15 minutes de Ouidah.",
+    "latitude": 6.348435,
+    "longitude": 2.204006,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Tentes_%C3%A0_la_plage_de_Ouidah.jpg/1280px-Tentes_%C3%A0_la_plage_de_Ouidah.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Tata_a_la_Plage_de_Ouidah.jpg/1280px-Tata_a_la_Plage_de_Ouidah.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Tentes à la plage de Ouidah.jpg",
+        "year": "2026",
+        "license": "CC0"
+      },
+      {
+        "file": "Tata a la Plage de Ouidah.jpg",
+        "year": "2025",
+        "license": "CC0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "vallee_du_sitatunga",
+    "name": "Parc Naturel Communautaire de la Vallée du Sitatunga",
+    "city": "Abomey-Calavi",
+    "department": "Atlantique",
+    "category": "park",
+    "circuitStage": "Cotonou & Lac Nokoué",
+    "shortDescription": "Réserve naturelle communautaire créée autour de Zinvié pour protéger le sitatunga, une antilope aquatique rare et menacée.",
+    "description": "Réserve naturelle communautaire créée autour de Zinvié pour protéger le sitatunga, une antilope aquatique rare et menacée. Cette zone humide d'une biodiversité exceptionnelle mêle forêts marécageuses, rivières calmes et villages écotouristiques gérés par l'ONG CREDI.",
+    "activities": "Excursions silencieuses en pirogue à l'aube pour observer le sitatunga, les singes à ventre rouge et de nombreux oiseaux, randonnées guidées et visite de la ferme pédagogique.",
+    "accessibility": "Située à Zinvié (commune d'Abomey-Calavi), à environ 45 minutes au nord de Cotonou. Réservation recommandée auprès de CREDI-ONG.",
+    "latitude": 6.613382,
+    "longitude": 2.356796,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/D%C3%A9sherbage_de_la_vall%C3%A9e_de_Sitatunga_au_B%C3%A9nin.jpg/1280px-D%C3%A9sherbage_de_la_vall%C3%A9e_de_Sitatunga_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/La_vall%C3%A9e_de_Sitatunga_23.jpg/1280px-La_vall%C3%A9e_de_Sitatunga_23.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Désherbage de la vallée de Sitatunga au Bénin.jpg",
+        "year": "2024",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "La vallée de Sitatunga 23.jpg",
+        "year": "2024",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mai"
+  },
+  {
+    "id": "monument_toussaint_louverture_allada",
+    "name": "Place & Statue Toussaint Louverture (Allada)",
+    "city": "Allada",
+    "department": "Atlantique",
+    "category": "monument",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Monument érigé à Allada en hommage à Toussaint Louverture, héros de l'indépendance d'Haïti dont le père Gaou Guinou était originaire…",
+    "description": "Monument érigé à Allada en hommage à Toussaint Louverture, héros de l'indépendance d'Haïti dont le père Gaou Guinou était originaire du royaume d'Allada. Ce lieu symbolise le pont historique et fraternel entre le Bénin et les Caraïbes.",
+    "activities": "Découvrir la statue commémorative, visiter l'espace culturel dédié aux liens Bénin-Haïti et poursuivre la visite vers le palais royal d'Allada.",
+    "accessibility": "En bordure de la RNIE 2 à Allada, à 55 km au nord de Cotonou. Accès libre et facile en voiture.",
+    "latitude": 6.679969,
+    "longitude": 2.14735,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Divinite-vodun-legba-lac-sacre-awouto-allada-benin.jpg/1280px-Divinite-vodun-legba-lac-sacre-awouto-allada-benin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Place_Toussaint_Louverture_Allada.jpg/1280px-Place_Toussaint_Louverture_Allada.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Divinite-vodun-legba-lac-sacre-awouto-allada-benin.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Place Toussaint Louverture Allada.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "palais_royal_allada",
+    "name": "Palais Royal d'Allada (Togoudo)",
+    "city": "Allada",
+    "department": "Atlantique",
+    "category": "heritage",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Berceau historique des royaumes du Sud-Bénin (Allada, Danhomè et Hogbonou/Porto-Novo), fondé au XVIe siècle par les descendants d'Ad…",
+    "description": "Berceau historique des royaumes du Sud-Bénin (Allada, Danhomè et Hogbonou/Porto-Novo), fondé au XVIe siècle par les descendants d'Adja-Tado. Le palais royal perpétue les traditions dynastiques et abrite les récits fondateurs de la région.",
+    "activities": "Visite guidée des cours royales, découverte de l'arbre généalogique des trois royaumes frères et échanges sur l'histoire précoloniale du Bénin.",
+    "accessibility": "Situé au centre d'Allada (RNIE 2). Visites organisées en journée avec un guide du palais.",
+    "latitude": 6.66547,
+    "longitude": 2.15138,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/1/10/Roi_d%27Allada-1900.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Roi_d'Allada-1900.jpg",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "foret_classee_lama",
+    "name": "Forêt Classée de la Lama",
+    "city": "Toffo",
+    "department": "Atlantique",
+    "category": "nature",
+    "circuitStage": "Ouidah & Mémoire",
+    "shortDescription": "Dernier grand massif de forêt dense semi-décidue naturelle du Sud-Bénin, s'étendant sur plus de 16 000 hectares dont un noyau centra…",
+    "description": "Dernier grand massif de forêt dense semi-décidue naturelle du Sud-Bénin, s'étendant sur plus de 16 000 hectares dont un noyau central strictement protégé. Elle constitue le principal refuge du cercopithèque à ventre rouge (Zinkaka), espèce endémique rare.",
+    "activities": "Randonnées naturalistes guidées sous la canopée, observation depuis les miradors (singes à ventre rouge, céphalophes, calaos) et séjours en écolodge forestier.",
+    "accessibility": "À environ 80 km au nord de Cotonou via la RNIE 2 (bifurcation vers Toffo/Kô). Accès réglementé avec écoguides de l'ONAB.",
+    "latitude": 6.93563,
+    "longitude": 2.148477,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Mirador_%28surveillance%29_sur%C3%A9lev%C3%A9_dans_la_for%C3%AAt_class%C3%A9es_de_la_Lama_au_B%C3%A9nin_01.jpg/1280px-Mirador_%28surveillance%29_sur%C3%A9lev%C3%A9_dans_la_for%C3%AAt_class%C3%A9es_de_la_Lama_au_B%C3%A9nin_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Mirador_%28surveillance%29_sur%C3%A9lev%C3%A9_dans_la_for%C3%AAt_class%C3%A9es_de_la_Lama_au_B%C3%A9nin_03.jpg/1280px-Mirador_%28surveillance%29_sur%C3%A9lev%C3%A9_dans_la_for%C3%AAt_class%C3%A9es_de_la_Lama_au_B%C3%A9nin_03.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Mirador (surveillance) surélevé dans la forêt classées de la Lama au Bénin 01.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Mirador (surveillance) surélevé dans la forêt classées de la Lama au Bénin 03.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "musee_international_vodun",
+    "name": "Musée International du Vodun (MIV)",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "museum",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Projet culturel phare du Bénin à l'entrée de Porto-Novo, conçu par Koffi & Diabaté Architectes (primé au World Architecture Festival).",
+    "description": "Projet culturel phare du Bénin à l'entrée de Porto-Novo, conçu par Koffi & Diabaté Architectes (primé au World Architecture Festival). Son architecture circulaire contemporaine inspirée des tata somba et des calebasses vise à offrir une lecture encyclopédique, artistique et scientifique des traditions Vodun et Orisha à travers le monde.",
+    "activities": "Découvrir la muséographie dédiée aux panthéons Vodun et à leur rayonnement dans les Amériques, explorer les jardins thématiques et les expositions contemporaines.",
+    "accessibility": "Situé à l'entrée ouest de Porto-Novo (secteur Place Toffa / lagune). Vérifier le calendrier d'ouverture des galeries selon l'avancement des inaugurations.",
+    "latitude": 6.49,
+    "longitude": 2.618,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Vodoun_Porto_Novo_01.jpg/1280px-Vodoun_Porto_Novo_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Vodoun_Porto_Novo_02.jpg/1280px-Vodoun_Porto_Novo_02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Vodoun Porto Novo 01.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Vodoun Porto Novo 02.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "musee_ethnographique_porto_novo",
+    "name": "Musée Ethnographique Alexandre Sènou Adandé",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "museum",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Installé dans un bâtiment colonial de 1922 au cœur de Porto-Novo et rénové dans le cadre de la valorisation culturelle, ce musée con…",
+    "description": "Installé dans un bâtiment colonial de 1922 au cœur de Porto-Novo et rénové dans le cadre de la valorisation culturelle, ce musée conserve plus de 1 500 pièces majeures : masques Guèlèdè, tambours royaux, objets du culte Fa, poteries et armes anciennes.",
+    "activities": "Visite guidée des galeries thématiques (masques yoruba, arts du bois, divination Fa, histoire de Porto-Novo) et découverte de la bibliothèque patrimoniale.",
+    "accessibility": "Centre historique de Porto-Novo, près du Jardin des Plantes et de la Nature. Ouvert du mardi au dimanche.",
+    "latitude": 6.4733,
+    "longitude": 2.6175,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Gate_of_Porto_Novo_ethnographic_museum_Benin_Dec_2017.jpg/1280px-Gate_of_Porto_Novo_ethnographic_museum_Benin_Dec_2017.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Gate of Porto Novo ethnographic museum Benin Dec 2017.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "musee_da_silva",
+    "name": "Musée Da Silva des Arts et de la Culture Afro-Brésilienne",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "museum",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Créé en 1998 par Karim Urbain Da Silva dans une demeure afro-brésilienne de 1890, ce musée privé retrace l'histoire des Agoudas (des…",
+    "description": "Créé en 1998 par Karim Urbain Da Silva dans une demeure afro-brésilienne de 1890, ce musée privé retrace l'histoire des Agoudas (descendants d'esclaves affranchis revenus du Brésil) et conserve une riche collection de photographies anciennes, meubles et objets royaux.",
+    "activities": "Découvrir l'architecture afro-brésilienne d'époque, parcourir les galeries de portraits historiques et écouter les récits sur les liens entre le Bénin et Bahia.",
+    "accessibility": "Situé au centre-ville de Porto-Novo, à quelques minutes à pied de la Grande Mosquée. Visites guidées sur place.",
+    "latitude": 6.4708,
+    "longitude": 2.6203,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/La_Nouvelle_Grande_Mosqu%C3%A9e_de_Porto-Novo%2C_vue_de_l%E2%80%99arri%C3%A8re.jpg/1280px-La_Nouvelle_Grande_Mosqu%C3%A9e_de_Porto-Novo%2C_vue_de_l%E2%80%99arri%C3%A8re.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Entr%C3%A9e_de_la_Grande_Mosqu%C3%A9e_de_Porto-Novo_au_B%C3%A9nin.jpg/1280px-Entr%C3%A9e_de_la_Grande_Mosqu%C3%A9e_de_Porto-Novo_au_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "La Nouvelle Grande Mosquée de Porto-Novo, vue de l’arrière.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Entrée de la Grande Mosquée de Porto-Novo au Bénin.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "jardin_plantes_nature_porto_novo",
+    "name": "Jardin des Plantes et de la Nature (JPN)",
+    "city": "Porto-Novo",
+    "department": "Ouémé",
+    "category": "nature",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Ancienne forêt sacrée du roi Toffa transformée en jardin botanique en 1895, ce poumon vert de près de 4 hectares au cœur de Porto-No…",
+    "description": "Ancienne forêt sacrée du roi Toffa transformée en jardin botanique en 1895, ce poumon vert de près de 4 hectares au cœur de Porto-Novo abrite des irokos centenaires, plus de 200 espèces végétales médicinales et des singes mones en liberté.",
+    "activities": "Promenade botanique guidée sur les plantes médicinales et sacrées du Bénin, observation des singes et moment de fraîcheur sous les arbres géants.",
+    "accessibility": "En plein centre de Porto-Novo, juste à côté du Musée Ethnographique. Allées ombragées et accessibles à tous.",
+    "latitude": 6.4738,
+    "longitude": 2.6152,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/2/24/JNPM_Porto-Novo.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/JNPM_Diospyros_monbuttensis.jpg/1280px-JNPM_Diospyros_monbuttensis.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "JNPM Porto-Novo.jpg",
+        "year": "2024",
+        "license": "CC0"
+      },
+      {
+        "file": "JNPM Diospyros monbuttensis.jpg",
+        "year": "2024",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "village_lacustre_aguegues",
+    "name": "Cité Lacustre des Aguégués",
+    "city": "Les Aguégués",
+    "department": "Ouémé",
+    "category": "heritage",
+    "circuitStage": "Porto-Novo & Vallée de l'Ouémé",
+    "shortDescription": "Commune entièrement lacustre située dans le delta du fleuve Ouémé, moins touristique mais tout aussi authentique que Ganvié.",
+    "description": "Commune entièrement lacustre située dans le delta du fleuve Ouémé, moins touristique mais tout aussi authentique que Ganvié. Les villages sur pilotis vivent au rythme des crues saisonnières, de la pêche traditionnelle et du maraîchage sur terres fertiles.",
+    "activities": "Naviguer en pirogue à travers les canaux bordés de jacinthes d'eau, visiter les marchés flottants et rencontrer les familles de pêcheurs.",
+    "accessibility": "Embarquement en pirogue depuis le débarcadère de Porto-Novo (environ 20 à 30 minutes de navigation).",
+    "latitude": 6.484872,
+    "longitude": 2.539583,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Canard_des_agu%C3%A9gu%C3%A9s_01.jpg/1280px-Canard_des_agu%C3%A9gu%C3%A9s_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Canard_des_agu%C3%A9gu%C3%A9s_02.jpg/1280px-Canard_des_agu%C3%A9gu%C3%A9s_02.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Canard des aguégués 01.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Canard des aguégués 02.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Septembre à Avril"
+  },
+  {
+    "id": "palais_royal_ketou",
+    "name": "Palais Royal d'Alakétou (Kétou)",
+    "city": "Kétou",
+    "department": "Plateau",
+    "category": "heritage",
+    "circuitStage": "Plateau Yoruba & Kétou",
+    "shortDescription": "Siège historique de la dynastie des rois Alakétou, l'un des plus anciens royaumes yoruba d'Afrique de l'Ouest fondé au XVe siècle.",
+    "description": "Siège historique de la dynastie des rois Alakétou, l'un des plus anciens royaumes yoruba d'Afrique de l'Ouest fondé au XVe siècle. Le palais demeure un haut lieu vivant de la culture yoruba-nago et des cérémonies liées aux masques Guèlèdè.",
+    "activities": "Visite protocolaire des cours historiques, découverte des récits dynastiques d'Alakétou et des liens culturels avec Ilé-Ifè.",
+    "accessibility": "Au centre de Kétou (RNIE 4). Visite sur autorisation et accompagnement d'un guide local, tenue respectueuse exigée.",
+    "latitude": 7.357104,
+    "longitude": 2.598735,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Jardin_du_Palais_Royal_%282114452061%29.jpg/1280px-Jardin_du_Palais_Royal_%282114452061%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Jardin_du_Palais_Royal_%282114453453%29.jpg/1280px-Jardin_du_Palais_Royal_%282114453453%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Jardin du Palais Royal (2114452061).jpg",
+        "year": "2025",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "Jardin du Palais Royal (2114453453).jpg",
+        "year": "2025",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "foret_pobe",
+    "name": "Forêt Relique & Palmeraie de Pobè",
+    "city": "Pobè",
+    "department": "Plateau",
+    "category": "nature",
+    "circuitStage": "Plateau Yoruba & Kétou",
+    "shortDescription": "Îlot de forêt dense humide conservé sur le plateau de Pobè aux côtés de la station historique de recherche sur le palmier à huile.",
+    "description": "Îlot de forêt dense humide conservé sur le plateau de Pobè aux côtés de la station historique de recherche sur le palmier à huile. Ce refuge écologique abrite une flore tropicale remarquable et des sentiers verdoyants typiques du département du Plateau.",
+    "activities": "Balade botanique et ornithologique, découverte de la filière traditionnelle du palmier à huile et rencontre avec les communautés locales.",
+    "accessibility": "Située à Pobè, à environ 1 h 30 de Porto-Novo par route bitumée. Accompagnement conseillé pour entrer dans la réserve forestière.",
+    "latitude": 6.982024,
+    "longitude": 2.666791,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Mirador_%28surveillance%29_sur%C3%A9lev%C3%A9_dans_la_for%C3%AAt_class%C3%A9es_de_la_Lama_au_B%C3%A9nin_13.jpg/1280px-Mirador_%28surveillance%29_sur%C3%A9lev%C3%A9_dans_la_for%C3%AAt_class%C3%A9es_de_la_Lama_au_B%C3%A9nin_13.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Mirador_%28surveillance%29_sur%C3%A9lev%C3%A9_dans_la_for%C3%AAt_class%C3%A9es_de_la_Lama_au_B%C3%A9nin_04.jpg/1280px-Mirador_%28surveillance%29_sur%C3%A9lev%C3%A9_dans_la_for%C3%AAt_class%C3%A9es_de_la_Lama_au_B%C3%A9nin_04.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Mirador (surveillance) surélevé dans la forêt classées de la Lama au Bénin 13.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Mirador (surveillance) surélevé dans la forêt classées de la Lama au Bénin 04.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "musee_epopee_amazones_rois_danhome",
+    "name": "Musée de l'Épopée des Amazones et des Rois du Danhomè",
+    "city": "Abomey",
+    "department": "Zou",
+    "category": "museum",
+    "circuitStage": "Royaume du Danhomè (Abomey)",
+    "shortDescription": "Nouveau musée de standards internationaux érigé sur le site historique des Palais Royaux d'Abomey pour accueillir les 26 trésors roy…",
+    "description": "Nouveau musée de standards internationaux érigé sur le site historique des Palais Royaux d'Abomey pour accueillir les 26 trésors royaux restitués au Bénin par la France (statues anthropomorphes des rois Ghézo, Glèlè et Béhanzin, trônes, récades et portes sacrées) ainsi que l'histoire des guerrières Mino (Amazones).",
+    "activities": "Contempler les 26 trésors royaux restitués dans une scénographie contemporaine, explorer l'histoire militaire des Amazones et combiner la visite avec les palais classés UNESCO.",
+    "accessibility": "Adossé au site des Palais Royaux au centre d'Abomey (2 h de Cotonou). Bâtiment moderne accessible aux personnes à mobilité réduite.",
+    "latitude": 7.1852,
+    "longitude": 1.9922,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/6/67/Dahomey_amazon2.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Dahomey_amazon2.jpg",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": true,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "place_goho_abomey",
+    "name": "Place Goho & Statue du Roi Béhanzin",
+    "city": "Abomey",
+    "department": "Zou",
+    "category": "monument",
+    "circuitStage": "Royaume du Danhomè (Abomey)",
+    "shortDescription": "Esplanade historique emblématique d'Abomey dominée par la célèbre statue du roi Gbèhanzin (Béhanzin), la main tendue dans un geste d…",
+    "description": "Esplanade historique emblématique d'Abomey dominée par la célèbre statue du roi Gbèhanzin (Béhanzin), la main tendue dans un geste de défi face à l'avancée coloniale de 1892. Des bas-reliefs muraux rappellent les symboles des rois du Danhomè.",
+    "activities": "Observer la statue monumentale et les fresques royales, se détendre sur la place animée en fin de journée et s'imprégner de l'histoire d'Abomey.",
+    "accessibility": "Située à l'entrée est d'Abomey sur l'axe Bohicon–Abomey. Accès libre 24 h/24.",
+    "latitude": 7.184438,
+    "longitude": 2.007552,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Symbole_de_Agonglo_roi_du_Dahomey_au_mur_de_la_place_Goho_%C3%A0_Abomey_au_B%C3%A9nin.jpg/1280px-Symbole_de_Agonglo_roi_du_Dahomey_au_mur_de_la_place_Goho_%C3%A0_Abomey_au_B%C3%A9nin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Symbole_de_Behanzin_roi_du_Dahomey_au_mur_de_la_place_Goho_%C3%A0_Abomey_au_B%C3%A9nin.jpg/1280px-Symbole_de_Behanzin_roi_du_Dahomey_au_mur_de_la_place_Goho_%C3%A0_Abomey_au_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Symbole de Agonglo roi du Dahomey au mur de la place Goho à Abomey au Bénin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Symbole de Behanzin roi du Dahomey au mur de la place Goho à Abomey au Bénin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "marche_houndjro_abomey",
+    "name": "Marché Houndjro d'Abomey",
+    "city": "Abomey",
+    "department": "Zou",
+    "category": "heritage",
+    "circuitStage": "Royaume du Danhomè (Abomey)",
+    "shortDescription": "Grand marché historique de la capitale royale du Zou, célèbre pour son animation tous les quatre jours, ses tissus appliqués d'Abome…",
+    "description": "Grand marché historique de la capitale royale du Zou, célèbre pour son animation tous les quatre jours, ses tissus appliqués d'Abomey, ses objets rituels vodun, ses poteries et ses spécialités culinaires locales.",
+    "activities": "Flâner parmi les étals colorés, découvrir l'artisanat des tisserands et forgerons d'Abomey et déguster les plats locaux (akassa, sauce arachide, agouti fumé).",
+    "accessibility": "Situé à quelques centaines de mètres des Palais Royaux d'Abomey. Accessible à pied ou en zémidjan.",
+    "latitude": 7.180774,
+    "longitude": 1.991712,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/March%C3%A9_Ou%C3%A8do.jpg/1280px-March%C3%A9_Ou%C3%A8do.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/March%C3%A9_de_Womey.jpg/1280px-March%C3%A9_de_Womey.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Marché Ouèdo.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Marché de Womey.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "palais_royal_dassa",
+    "name": "Collines Sacrées & Palais Royal d'Idaasha (Dassa-Zoumé)",
+    "city": "Dassa-Zoumé",
+    "department": "Collines",
+    "category": "nature",
+    "circuitStage": "Collines & Savalou",
+    "shortDescription": "Surnommée la « ville aux 41 collines », Dassa-Zoumé s'étend au pied d'impressionnants dômes granitiques dont la colline royale abrit…",
+    "description": "Surnommée la « ville aux 41 collines », Dassa-Zoumé s'étend au pied d'impressionnants dômes granitiques dont la colline royale abrite les tombeaux des anciens rois d'Idaasha et offre un panorama spectaculaire sur tout le département des Collines.",
+    "activities": "Randonnée sur les dômes de granit (colline des Princes, colline de Kamaté), visite guidée des sites sacrés royaux et couchers de soleil panoramiques.",
+    "accessibility": "Sur la RNIE 2 à 200 km au nord de Cotonou. Prévoir de bonnes chaussures de marche et un guide local pour les sites sacrés.",
+    "latitude": 7.78154,
+    "longitude": 2.183606,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Collines_de_Dassa.jpg/1280px-Collines_de_Dassa.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Vue_de_Dassa_depuis_la_colline_de_Kamat%C3%A9.jpg/1280px-Vue_de_Dassa_depuis_la_colline_de_Kamat%C3%A9.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Collines de Dassa.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Vue de Dassa depuis la colline de Kamaté.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "collines_glazoue",
+    "name": "Collines de Glazoué & Marché d'Igname",
+    "city": "Glazoué",
+    "department": "Collines",
+    "category": "heritage",
+    "circuitStage": "Collines & Savalou",
+    "shortDescription": "Carrefour agricole majeur du Centre-Bénin encadré de pitons granitiques spectaculaires.",
+    "description": "Carrefour agricole majeur du Centre-Bénin encadré de pitons granitiques spectaculaires. Glazoué est célèbre pour son grand marché régional du mercredi où convergent producteurs d'igname, de cajou et d'artisanat venus de tout le pays.",
+    "activities": "Découvrir l'un des plus grands marchés agricoles du Bénin (le mercredi), randonner sur les collines environnantes et goûter l'igname pilée traditionnelle.",
+    "accessibility": "Directement sur l'axe principal Cotonou–Parakou (RNIE 2), à 45 minutes au nord de Dassa-Zoumé.",
+    "latitude": 8.168117,
+    "longitude": 2.229136,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Collines.jpg/1280px-Collines.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Collines_II.jpg/1280px-Collines_II.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Collines.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Collines II.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Août à Mars"
+  },
+  {
+    "id": "plage_grand_popo",
+    "name": "Plage de Grand-Popo & Écolodges",
+    "city": "Grand-Popo",
+    "department": "Mono",
+    "category": "beach",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Longue bande de sable doré bordée de cocoteraies entre l'océan Atlantique et le fleuve Mono.",
+    "description": "Longue bande de sable doré bordée de cocoteraies entre l'océan Atlantique et le fleuve Mono. Grand-Popo est la station balnéaire la plus paisible et authentique du Bénin, réputée pour son atmosphère détendue et ses écolodges de charme.",
+    "activities": "Farniente sous les cocotiers, balades à cheval ou à vélo sur le littoral, observation des tortues marines en saison de ponte et soirées musicales.",
+    "accessibility": "À 80 km à l'ouest de Cotonou par la RNIE 1. Accessible facilement en voiture.",
+    "latitude": 6.2715,
+    "longitude": 1.8295,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Plage_de_Grand-Popo_%281%29.jpg/1280px-Plage_de_Grand-Popo_%281%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Plage_de_Grand-Popo_%282%29.jpg/1280px-Plage_de_Grand-Popo_%282%29.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Plage de Grand-Popo (1).jpg",
+        "year": "2017",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Plage de Grand-Popo (2).jpg",
+        "year": "2017",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "lac_aheme_bopa",
+    "name": "Lac Ahémé & Presqu'île de Bopa",
+    "city": "Bopa",
+    "department": "Mono",
+    "category": "nature",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Deuxième plus grand plan d'eau du Bénin (85 km²), bordé de mangroves, de collines verdoyantes et de villages de pêcheurs Pédah et Sa…",
+    "description": "Deuxième plus grand plan d'eau du Bénin (85 km²), bordé de mangroves, de collines verdoyantes et de villages de pêcheurs Pédah et Sahouè. Depuis les hauteurs de Bopa, la vue plongeante sur le lac et ses pêcheries traditionnelles (acadjas) est l'une des plus belles du Sud-Bénin.",
+    "activities": "Excursions en pirogue au lever du soleil, observation des oiseaux aquatiques, découverte des techniques de pêche ancestrales et vue panoramique depuis Bopa.",
+    "accessibility": "À 1 h 30 de Cotonou via Comè et la route panoramique longeant la rive ouest du lac.",
+    "latitude": 6.589335,
+    "longitude": 1.966894,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/8/87/Aper%C3%A7u_sur_le_passage_du_pont_sur_le_lac_Ah%C3%A9m%C3%A9_en_2018.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/3/36/LE_LAC_AHEME_AU_BENIN_en_2018.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Aperçu sur le passage du pont sur le lac Ahémé en 2018.jpg",
+        "year": "2018",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "LE LAC AHEME AU BENIN en 2018.jpg",
+        "year": "2018",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mai"
+  },
+  {
+    "id": "lac_toho_lokossa",
+    "name": "Lac Toho (Lokossa)",
+    "city": "Lokossa",
+    "department": "Mono",
+    "category": "nature",
+    "circuitStage": "Mono & Lac Ahémé",
+    "shortDescription": "Lac d'eau douce paisible en forme de croissant situé à quelques kilomètres de Lokossa.",
+    "description": "Lac d'eau douce paisible en forme de croissant situé à quelques kilomètres de Lokossa. Entouré de palmeraies et de villages ruraux, il constitue un havre écotouristique méconnu, apprécié pour ses couchers de soleil paisibles et sa biodiversité.",
+    "activities": "Balade en pirogue traditionnelle, pêche sportive ou observation des pêcheurs locaux, pique-nique au bord de l'eau et découverte des villages riverains.",
+    "accessibility": "À 10 minutes de Lokossa (chef-lieu du Mono) par route et piste carrossable.",
+    "latitude": 6.61287,
+    "longitude": 1.771457,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/V%C3%A9g%C3%A9tation_autour_de_la_lagune_d%27Adounkou%2C_Dj%C3%A8gbadji_au_sud_du_B%C3%A9nin_14.jpg/1280px-V%C3%A9g%C3%A9tation_autour_de_la_lagune_d%27Adounkou%2C_Dj%C3%A8gbadji_au_sud_du_B%C3%A9nin_14.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/V%C3%A9g%C3%A9tation_autour_de_la_lagune_d%27Adounkou%2C_Dj%C3%A8gbadji_au_sud_du_B%C3%A9nin_7.jpg/1280px-V%C3%A9g%C3%A9tation_autour_de_la_lagune_d%27Adounkou%2C_Dj%C3%A8gbadji_au_sud_du_B%C3%A9nin_7.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Végétation autour de la lagune d'Adounkou, Djègbadji au sud du Bénin 14.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Végétation autour de la lagune d'Adounkou, Djègbadji au sud du Bénin 7.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mai"
+  },
+  {
+    "id": "foret_relique_djotto_klouekanme",
+    "name": "Forêt Relique de Djotto & Colline de Lanta",
+    "city": "Klouékanmè",
+    "department": "Couffo",
+    "category": "nature",
+    "circuitStage": "Terres Adja (Couffo)",
+    "shortDescription": "Située dans le département du Couffo, la commune de Klouékanmè abrite la forêt relique de Djotto, précieux îlot de biodiversité prés…",
+    "description": "Située dans le département du Couffo, la commune de Klouékanmè abrite la forêt relique de Djotto, précieux îlot de biodiversité préservée, ainsi que la colline de Lanta qui conserve les vestiges historiques du passage allemand à la fin du XIXe siècle.",
+    "activities": "Randonnée nature dans la forêt de Djotto, ascension panoramique de la colline de Lanta, découverte de la production artisanale de sodabi et de pois d'angole.",
+    "accessibility": "Accessible par route bitumée depuis Bohicon ou Azovè/Aplahoué. Accompagnement d'un guide communal recommandé.",
+    "latitude": 7.075,
+    "longitude": 1.824425,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Nature_tout_vert_for%C3%AAt_sacr%C3%A9e_de_gnanhouinzounm%C3%A8.jpg/1280px-Nature_tout_vert_for%C3%AAt_sacr%C3%A9e_de_gnanhouinzounm%C3%A8.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Nature_tout_vert_for%C3%AAt_sacr%C3%A9e_de_gnanhouinzounm%C3%A8_4.jpg/1280px-Nature_tout_vert_for%C3%AAt_sacr%C3%A9e_de_gnanhouinzounm%C3%A8_4.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Nature tout vert forêt sacrée de gnanhouinzounmè.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Nature tout vert forêt sacrée de gnanhouinzounmè 4.jpg",
+        "year": "2021",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "marche_aplahoue",
+    "name": "Grand Marché d'Aplahoué & Culture Adja",
+    "city": "Aplahoué",
+    "department": "Couffo",
+    "category": "heritage",
+    "circuitStage": "Terres Adja (Couffo)",
+    "shortDescription": "Chef-lieu du département du Couffo à la frontière du Togo, Aplahoué est un haut lieu de la culture Adja, matrice historique des peup…",
+    "description": "Chef-lieu du département du Couffo à la frontière du Togo, Aplahoué est un haut lieu de la culture Adja, matrice historique des peuples du Sud-Bénin. Son marché animé et ses villages environnants perpétuent des traditions vivantes de danse, de poterie et de gastronomie.",
+    "activities": "Explorer le grand marché d'Aplahoué, découvrir les danses traditionnelles Adja (Agbadja, Tchébé), visiter les ateliers de poterie et goûter aux spécialités locales.",
+    "accessibility": "Accessible par la RNIE 4 depuis Lokossa ou Abomey (environ 2 h 30 de Cotonou).",
+    "latitude": 6.93961,
+    "longitude": 1.675195,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Place_publique_monuments_aux_morts_%C3%A0_Aplahou%C3%A9_%28B%C3%A9nin%291.jpg/1280px-Place_publique_monuments_aux_morts_%C3%A0_Aplahou%C3%A9_%28B%C3%A9nin%291.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Place publique monuments aux morts à Aplahoué (Bénin)1.jpg",
+        "year": "2019",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "vallee_fleuve_couffo_lalo",
+    "name": "Vallée du Fleuve Couffo (Lalo)",
+    "city": "Lalo",
+    "department": "Couffo",
+    "category": "nature",
+    "circuitStage": "Terres Adja (Couffo)",
+    "shortDescription": "Paysages verdoyants de vallées fluviales, de palmeraies et de bas-fonds maraîchers traversés par le fleuve Couffo avant son embouchu…",
+    "description": "Paysages verdoyants de vallées fluviales, de palmeraies et de bas-fonds maraîchers traversés par le fleuve Couffo avant son embouchure dans le lac Ahémé. Une immersion rurale authentique loin des circuits touristiques classiques.",
+    "activities": "Balades champêtres au bord du fleuve Couffo, écotourisme rural, observation de l'avifaune et découverte des marchés villageois traditionnels.",
+    "accessibility": "Accessible par route depuis Comè, Dogbo ou Bohicon.",
+    "latitude": 6.874445,
+    "longitude": 1.972922,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Boat_on_lake.jpg/1280px-Boat_on_lake.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Une_pirogue_au_repos_%C3%A0_Guezin.jpg/1280px-Une_pirogue_au_repos_%C3%A0_Guezin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Boat on lake.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Une pirogue au repos à Guezin.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mai"
+  },
+  {
+    "id": "cite_culturelle_dogbo",
+    "name": "Cité Culturelle & Artisanat de Dogbo-Tota",
+    "city": "Dogbo",
+    "department": "Couffo",
+    "category": "heritage",
+    "circuitStage": "Terres Adja (Couffo)",
+    "shortDescription": "Carrefour vivant du pays Adja réputé pour son artisanat traditionnel (tissage de pagnes locaux, vannerie, forge) et la vitalité de s…",
+    "description": "Carrefour vivant du pays Adja réputé pour son artisanat traditionnel (tissage de pagnes locaux, vannerie, forge) et la vitalité de ses couvents et festivités culturelles qui rythment le calendrier traditionnel du Couffo.",
+    "activities": "Visiter les ateliers de tisserands et vanniers, assister aux sorties de masques et danses traditionnelles lors des fêtes communautaires et parcourir les marchés locaux.",
+    "accessibility": "Située sur l'axe Lokossa–Azovè, à 20 minutes au nord de Lokossa.",
+    "latitude": 6.801405,
+    "longitude": 1.781282,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Exposition_d%27art_africain%2C_pagne_de_toilette_f%C3%A9minin_-_A54472S.jpg/1280px-Exposition_d%27art_africain%2C_pagne_de_toilette_f%C3%A9minin_-_A54472S.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Exposition_d%27art_africain%2C_pagne_de_toilette_f%C3%A9minin_-_A54473S.jpg/1280px-Exposition_d%27art_africain%2C_pagne_de_toilette_f%C3%A9minin_-_A54473S.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Exposition d'art africain, pagne de toilette féminin - A54472S.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Exposition d'art africain, pagne de toilette féminin - A54473S.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "palais_royal_nikki",
+    "name": "Palais Royal de Nikki & Fête de la Gaani",
+    "city": "Nikki",
+    "department": "Borgou",
+    "category": "heritage",
+    "circuitStage": "Borgou & Route de la Gaani",
+    "shortDescription": "Capitale historique du puissant royaume Baatonu (Bariba) dans le Nord-Est du Bénin.",
+    "description": "Capitale historique du puissant royaume Baatonu (Bariba) dans le Nord-Est du Bénin. Le palais impérial de l'empereur Sabi Nayina accueille chaque année la célèbre fête de la Gaani, spectaculaire rassemblement de cavaliers en tenue d'apparat, de tambours sacrés et de trompettes royales (kakaki).",
+    "activities": "Visiter le palais royal et la salle des tambours sacrés, assister aux parades équestres de la Gaani et découvrir la culture baatonu et peulh.",
+    "accessibility": "À 115 km à l'est de Parakou par route bitumée (environ 2 h). Visite du palais avec guide local.",
+    "latitude": 9.9368,
+    "longitude": 3.2131,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/F%C3%AAte_de_la_Gaani_2026.jpg/1280px-F%C3%AAte_de_la_Gaani_2026.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Musiciens_et_dignitaires_lors_de_la_f%C3%AAte_de_la_Gaani_2026_%C3%A0_Nikki.jpg/1280px-Musiciens_et_dignitaires_lors_de_la_f%C3%AAte_de_la_Gaani_2026_%C3%A0_Nikki.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Fête de la Gaani 2026.jpg",
+        "year": "2026",
+        "license": "CC0"
+      },
+      {
+        "file": "Musiciens et dignitaires lors de la fête de la Gaani 2026 à Nikki.jpg",
+        "year": "2026",
+        "license": "CC0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Période de la Gaani (calendrier lunaire) & Nov–Mars"
+  },
+  {
+    "id": "foret_classee_okpara",
+    "name": "Forêt Classée & Barrage de l'Okpara",
+    "city": "Parakou",
+    "department": "Borgou",
+    "category": "nature",
+    "circuitStage": "Borgou & Route de la Gaani",
+    "shortDescription": "Vaste espace naturel boisé et plan d'eau aménagé sur la rivière Okpara à l'est de Parakou.",
+    "description": "Vaste espace naturel boisé et plan d'eau aménagé sur la rivière Okpara à l'est de Parakou. Ce site paisible mêlant savane arborée, galeries forestières et retenue d'eau offre une escapade rafraîchissante appréciée des amoureux de nature.",
+    "activities": "Pique-nique au bord du barrage, observation des oiseaux de savane, promenades en forêt et photographie de paysages au coucher du soleil.",
+    "accessibility": "À environ 18 km à l'est de Parakou (commune de Tchaourou). Accessible en voiture ou moto par la route de Kpassa.",
+    "latitude": 9.295,
+    "longitude": 2.742,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Le_barrage_de_l%27Okpara.jpg/1280px-Le_barrage_de_l%27Okpara.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Pierre_au_bord_du_fleuve_Okpara%2C_Kpassa%2C_Parakou_au_B%C3%A9nin.jpg/1280px-Pierre_au_bord_du_fleuve_Okpara%2C_Kpassa%2C_Parakou_au_B%C3%A9nin.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Le barrage de l'Okpara.jpg",
+        "year": "2024",
+        "license": "CC0"
+      },
+      {
+        "file": "Pierre au bord du fleuve Okpara, Kpassa, Parakou au Bénin.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "parc_national_w",
+    "name": "Parc National du W du Bénin (UNESCO)",
+    "city": "Karimama",
+    "department": "Alibori",
+    "category": "park",
+    "circuitStage": "Parc du W & Alibori",
+    "shortDescription": "Joyau sauvage du complexe transfrontalier W-Arly-Pendjari inscrit au patrimoine mondial de l'UNESCO, tirant son nom des méandres en…",
+    "description": "Joyau sauvage du complexe transfrontalier W-Arly-Pendjari inscrit au patrimoine mondial de l'UNESCO, tirant son nom des méandres en forme de « W » du fleuve Niger. Couvrant plus de 5 600 km² au Bénin, il abrite éléphants, lions, buffles, hippotragues, lamantins et plus de 350 espèces d'oiseaux.",
+    "activities": "Safaris en 4×4 avec pisteurs professionnels, observation de la grande faune autour des mares, nuits en campement de brousse et exploration des rives du fleuve Niger.",
+    "accessibility": "Accès principal via Kandi et Banikoara ou Karimama (extrême nord du Bénin). Véhicule 4×4 et guide agréé indispensables.",
+    "latitude": 11.8842,
+    "longitude": 2.6544,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Eupropacris_coerulea_autour_du_co%C3%B6plexe_Pendjari.jpg/1280px-Eupropacris_coerulea_autour_du_co%C3%B6plexe_Pendjari.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0a/Courbes_du_fleuve_Niger_qui_donnent_au_parc_national_du_W_son_nom.png"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Eupropacris coerulea autour du coöplexe Pendjari.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Courbes du fleuve Niger qui donnent au parc national du W son nom.png",
+        "year": "2024",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": true,
+    "bestTimeToVisit": "Décembre à Mai"
+  },
+  {
+    "id": "chutes_de_koudou",
+    "name": "Chutes de Koudou (Parc du W)",
+    "city": "Banikoara",
+    "department": "Alibori",
+    "category": "nature",
+    "circuitStage": "Parc du W & Alibori",
+    "shortDescription": "Superbes cascades nichées au cœur du Parc National du W sur la rivière Mékrou, formant une oasis spectaculaire au milieu de la savan…",
+    "description": "Superbes cascades nichées au cœur du Parc National du W sur la rivière Mékrou, formant une oasis spectaculaire au milieu de la savane soudanienne. Le site est réputé pour sa fraîcheur et la faune sauvage qui vient s'y abreuver.",
+    "activities": "Excursion en 4×4 depuis les campements du parc, observation des chutes et de la faune riveraine, pause pique-nique dans un décor intact.",
+    "accessibility": "Situées à l'intérieur du Parc National du W (secteur ouest / Mékrou). Accès exclusivement en 4×4 accompagné d'un guide du parc.",
+    "latitude": 11.68,
+    "longitude": 2.3147,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Plaque_du_Parc_du_W.jpg/1280px-Plaque_du_Parc_du_W.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/C%C3%A9phalophe_de_grimm.jpg/1280px-C%C3%A9phalophe_de_grimm.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Plaque du Parc du W.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Céphalophe de grimm.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": true,
+    "bestTimeToVisit": "Novembre à Février"
+  },
+  {
+    "id": "campement_alfakoara",
+    "name": "Zone d'Alfakoara & Corridor des Éléphants",
+    "city": "Kandi",
+    "department": "Alibori",
+    "category": "park",
+    "circuitStage": "Parc du W & Alibori",
+    "shortDescription": "Porte d'entrée naturelle vers le Parc National du W au nord de Kandi, Alfakoara est célèbre pour ses troupeaux d'éléphants de savane…",
+    "description": "Porte d'entrée naturelle vers le Parc National du W au nord de Kandi, Alfakoara est célèbre pour ses troupeaux d'éléphants de savane qui s'approchent régulièrement des points d'eau en saison sèche, offrant des rencontres mémorables.",
+    "activities": "Observation d'éléphants depuis le mirador et en piste, safaris photographiques et séjour au campement d'Alfakoara.",
+    "accessibility": "Située sur l'axe Kandi–Malanville (RNIE 2), à environ 35 km au nord de Kandi. Accès facile par la route nationale puis courte piste.",
+    "latitude": 11.4439,
+    "longitude": 3.076,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Parc_national_de_la_Pendjari.JPG/1280px-Parc_national_de_la_Pendjari.JPG"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Parc_national_de_la_Pendjari.JPG",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Décembre à Mai"
+  },
+  {
+    "id": "fleuve_niger_malanville",
+    "name": "Rives du Fleuve Niger & Marché de Malanville",
+    "city": "Malanville",
+    "department": "Alibori",
+    "category": "nature",
+    "circuitStage": "Parc du W & Alibori",
+    "shortDescription": "À l'extrême nord-est du Bénin, face au Niger, Malanville marque la rencontre entre le pays et le majestueux fleuve Niger.",
+    "description": "À l'extrême nord-est du Bénin, face au Niger, Malanville marque la rencontre entre le pays et le majestueux fleuve Niger. Ville cosmopolite Dendi, Haoussa et Zarma, elle fascine par ses paysages sahéliens, ses rizières et son grand marché transfrontalier.",
+    "activities": "Balade en pirogue sur le fleuve Niger, découverte du grand marché cosmopolite de Malanville et excursion vers les zones humides de Karimama.",
+    "accessibility": "Terminus nord de la RNIE 2 (route entièrement bitumée depuis Cotonou et Parakou).",
+    "latitude": 11.861813,
+    "longitude": 3.386298,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Pont_Alibori_entre_la_Commune_de_Malanville_et_Karimama.jpg/1280px-Pont_Alibori_entre_la_Commune_de_Malanville_et_Karimama.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Mare_de_Bodj%C3%A9cali_sous_le_pont.jpg/1280px-Mare_de_Bodj%C3%A9cali_sous_le_pont.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Pont Alibori entre la Commune de Malanville et Karimama.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Mare de Bodjécali sous le pont.jpg",
+        "year": "2022",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mars"
+  },
+  {
+    "id": "koussoukoingou_tata",
+    "name": "Village Tata de Koussoukoingou (Koutammakou UNESCO)",
+    "city": "Boukoumbé",
+    "department": "Atacora",
+    "category": "heritage",
+    "circuitStage": "Safari Pendjari & Atacora",
+    "shortDescription": "Village emblématique de la chaîne de l'Atacora intégré en 2023 à l'extension béninoise du site UNESCO de Koutammakou, le pays des Ba…",
+    "description": "Village emblématique de la chaîne de l'Atacora intégré en 2023 à l'extension béninoise du site UNESCO de Koutammakou, le pays des Batammariba. Perchées sur un plateau rocheux, ses maisons-forteresses en terre (Takienta / Tata Somba) à greniers coniques offrent une immersion inoubliable.",
+    "activities": "Visite guidée des tata traditionnels et de leurs terrasses, randonnée panoramique sur la falaise de l'Atacora, rencontre avec les familles otammari et nuit en tata-lodge.",
+    "accessibility": "À environ 25 km au sud-ouest de Natitingou sur la route de Boukoumbé. Piste pittoresque praticable en 4×4 ou moto.",
+    "latitude": 10.183,
+    "longitude": 1.201,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Local_tata.jpg/1280px-Local_tata.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Local tata.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": true,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "villages_taneka_koko",
+    "name": "Villages Perchés de Tanéka Koko & Tanéka Béri",
+    "city": "Copargo",
+    "department": "Donga",
+    "category": "heritage",
+    "circuitStage": "Donga & Monts Tanéka",
+    "shortDescription": "Accrochés aux flancs rocailleux des monts Tanéka dans la Donga, ces villages troglodytiques et de cases rondes en terre à toits coni…",
+    "description": "Accrochés aux flancs rocailleux des monts Tanéka dans la Donga, ces villages troglodytiques et de cases rondes en terre à toits coniques préservent depuis des siècles une organisation spirituelle et sociale ancestrale dirigée par les prêtres initiatiques.",
+    "activities": "Visite guidée des concessions rondes en pierre et banco, rencontre respectueuse avec les sages et prêtres traditionnels, découverte de la banque culturelle et randonnée dans les collines.",
+    "accessibility": "À environ 20 km au nord-ouest de Djougou (commune de Copargo). Route puis courte piste, guide local obligatoire à l'entrée du village.",
+    "latitude": 9.8586,
+    "longitude": 1.4928,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Entr%C3%A9e_principale_du_site_touristique_de_Tan%C3%A9ka_B%C3%A9ri.jpg/1280px-Entr%C3%A9e_principale_du_site_touristique_de_Tan%C3%A9ka_B%C3%A9ri.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Mus%C3%A9e_banque_culturelle_de_tan%C3%A9ka_6.jpg/1280px-Mus%C3%A9e_banque_culturelle_de_tan%C3%A9ka_6.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Entrée principale du site touristique de Tanéka Béri.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Musée banque culturelle de tanéka 6.jpg",
+        "year": "2023",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": true,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Avril"
+  },
+  {
+    "id": "palais_royal_djougou",
+    "name": "Palais Royal & Grande Mosquée de Djougou",
+    "city": "Djougou",
+    "department": "Donga",
+    "category": "heritage",
+    "circuitStage": "Donga & Monts Tanéka",
+    "shortDescription": "Chef-lieu de la Donga et carrefour historique des anciennes routes caravanières vers le Togo et le Ghana.",
+    "description": "Chef-lieu de la Donga et carrefour historique des anciennes routes caravanières vers le Togo et le Ghana. Djougou séduit par la richesse de sa double identité : le palais traditionnel du roi Kpétoni (peuple Yom) et l'architecture remarquable de sa grande mosquée et de ses quartiers marchands.",
+    "activities": "Visiter le palais royal de Djougou, découvrir l'architecture de la grande mosquée, parcourir le marché cosmopolite et déguster la gastronomie du Nord-Ouest.",
+    "accessibility": "Directement accessible par route bitumée depuis Parakou (135 km) ou Natitingou (95 km).",
+    "latitude": 9.710668,
+    "longitude": 1.665161,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Stra%C3%9Fenbild_djougou.JPG/1280px-Stra%C3%9Fenbild_djougou.JPG"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Straßenbild_djougou.JPG",
+        "year": "2024",
+        "license": "CC BY-SA (Wikimedia Commons)"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Toute l'année"
+  },
+  {
+    "id": "foret_sacree_kikele_bassila",
+    "name": "Forêt Sacrée de Kikélé & Forêt Classée de Bassila",
+    "city": "Bassila",
+    "department": "Donga",
+    "category": "nature",
+    "circuitStage": "Donga & Monts Tanéka",
+    "shortDescription": "Écrin de forêt galerie et de biodiversité situé dans la commune de Bassila, surnommée le « poumon vert » du Centre-Nord béninois.",
+    "description": "Écrin de forêt galerie et de biodiversité situé dans la commune de Bassila, surnommée le « poumon vert » du Centre-Nord béninois. La forêt sacrée de Kikélé associe conservation écologique communautaire et traditions spirituelles vivantes.",
+    "activities": "Marches guidées sous les grands arbres, observation des primates et des oiseaux forestiers, et découverte des rites de protection de la nature.",
+    "accessibility": "Située dans la commune de Bassila sur l'axe RNIE 3 (Dassa–Djougou). Visite accompagnée d'un guide local.",
+    "latitude": 9.0064,
+    "longitude": 1.6639,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/For%C3%AAt_Sacr%C3%A9_de_Kik%C3%A9l%C3%A9_au_Benin_05.jpg/1280px-For%C3%AAt_Sacr%C3%A9_de_Kik%C3%A9l%C3%A9_au_Benin_05.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Toile_d%27araign%C3%A9e_dans_la_For%C3%AAt_Class%C3%A9_de_Bassila.jpg/1280px-Toile_d%27araign%C3%A9e_dans_la_For%C3%AAt_Class%C3%A9_de_Bassila.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Forêt Sacré de Kikélé au Benin 05.jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Toile d'araignée dans la Forêt Classé de Bassila.jpg",
+        "year": "2020",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mai"
+  },
+  {
+    "id": "mont_sokbaro_bassila",
+    "name": "Mont Sokbaro (Point Culminant du Bénin)",
+    "city": "Bassila",
+    "department": "Donga",
+    "category": "nature",
+    "circuitStage": "Donga & Monts Tanéka",
+    "shortDescription": "Culminant à 658 mètres d'altitude à la frontière du Togo, dans le prolongement méridional de la chaîne de l'Atacora, le Mont Sokbaro…",
+    "description": "Culminant à 658 mètres d'altitude à la frontière du Togo, dans le prolongement méridional de la chaîne de l'Atacora, le Mont Sokbaro est le plus haut sommet officiel du Bénin. Il offre un climat plus frais et des panoramas dégagés sur les collines boisées de la Donga.",
+    "activities": "Randonnée pédestre jusqu'au sommet, photographie de paysages montagneux et exploration des villages frontaliers environnants.",
+    "accessibility": "Situé au nord-ouest de Bassila (secteur de Kadégoué / frontière togolaise). Accès par piste avec véhicule robuste et guide local.",
+    "latitude": 9.327431,
+    "longitude": 1.415942,
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cha%C3%AEne_de_l%27atacora_zone_Tanguieta.jpg/1280px-Cha%C3%AEne_de_l%27atacora_zone_Tanguieta.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Cha%C3%AEne_de_l%27atacora_%C3%A0_tanguieta.jpg/1280px-Cha%C3%AEne_de_l%27atacora_%C3%A0_tanguieta.jpg"
+    ],
+    "imageAttributions": [
+      {
+        "file": "Chaîne de l'atacora zone Tanguieta.jpg",
+        "year": "2026",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Chaîne de l'atacora à tanguieta.jpg",
+        "year": "2025",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "isFeatured": false,
+    "unesco": false,
+    "bestTimeToVisit": "Novembre à Mars"
+  }
+]

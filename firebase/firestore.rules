@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Catalogue des sites touristiques : lecture publique, écriture réservée admin (Admin SDK)
+    match /places/{placeId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Données personnelles utilisateur (favoris, passeport, check-ins, notes)
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}
