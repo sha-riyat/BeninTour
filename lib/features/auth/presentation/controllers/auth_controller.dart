@@ -3,19 +3,34 @@ import 'dart:developer' as developer;
 
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../data/repositories/firebase_auth_repository.dart';
 import '../../domain/entities/auth_session.dart';
+
+/// Indique si l'utilisateur a franchi l'écran vidéo d'ouverture durant cette session.
+/// Démarre toujours à `false` à chaque lancement à froid pour profiter de la vidéo complète.
+final openingDismissedProvider =
+    NotifierProvider<OpeningDismissedNotifier, bool>(
+      OpeningDismissedNotifier.new,
+    );
+
+class OpeningDismissedNotifier extends Notifier<bool> {
+  @override
+  bool build() => false;
+
+  void dismiss() => state = true;
+
+  void reset() => state = false;
+}
 
 final authControllerProvider = NotifierProvider<AuthController, AuthSession>(
   AuthController.new,
 );
 
-/// Contrôleur d'authentification Riverpod 3 (Notifier pur, sans StateNotifier).
+/// Contrôleur d'authentification Riverpod 3 (Notifier pur).
+/// Ne mémorise plus le skip automatique du mode invité afin que l'écran vidéo
+/// d'ouverture soit toujours mis en valeur à l'ouverture de l'application.
 class AuthController extends Notifier<AuthSession> {
-  static const String _guestPrefKey = 'benin_tour_guest_mode_v2';
-  final SharedPreferencesAsync _prefs = SharedPreferencesAsync();
   StreamSubscription<AuthUser?>? _authSub;
 
   @override
@@ -40,56 +55,59 @@ class AuthController extends Notifier<AuthSession> {
       return AuthAuthenticated(current);
     }
 
-    _restoreGuestPreference();
-    return const AuthUnknown();
+    return const AuthUnauthenticated();
   }
 
-  Future<void> _restoreGuestPreference() async {
-    final isGuest = await _prefs.getBool(_guestPrefKey) ?? false;
-    if (!ref.mounted) return;
-    if (state is AuthUnknown) {
-      state = isGuest ? const AuthGuest() : const AuthUnauthenticated();
+  /// Entrée libre depuis l'écran vidéo (ou entrée directe si déjà connecté Google).
+  void enterAppFreely() {
+    if (state is! AuthAuthenticated) {
+      state = const AuthGuest();
     }
+    ref.read(openingDismissedProvider.notifier).dismiss();
   }
 
   Future<void> continueAsGuest() async {
-    await _prefs.setBool(_guestPrefKey, true);
-    state = const AuthGuest();
+    enterAppFreely();
   }
 
-  Future<void> signInWithGoogle() async {
+  /// Retourne `true` si la connexion Google a abouti et qu'on peut quitter la vidéo.
+  Future<bool> signInWithGoogle() async {
     final previous = state;
     state = switch (previous) {
+      AuthAuthenticated() => previous,
       AuthGuest() => const AuthGuest(isLoading: true),
       _ => const AuthUnauthenticated(isLoading: true),
     };
 
     try {
       final user = await ref.read(authRepositoryProvider).signInWithGoogle();
-      if (!ref.mounted) return;
+      if (!ref.mounted) return false;
 
       if (user == null) {
-        // Annulé par l'utilisateur
         state = switch (previous) {
+          AuthAuthenticated() => previous,
           AuthGuest() => const AuthGuest(),
           _ => const AuthUnauthenticated(),
         };
-        return;
+        return false;
       }
 
-      await _prefs.setBool(_guestPrefKey, false);
       state = AuthAuthenticated(user);
+      ref.read(openingDismissedProvider.notifier).dismiss();
+      return true;
     } on FirebaseAuthException catch (error) {
       developer.log(
         'FirebaseAuthException: ${error.code}',
         name: 'AuthController',
         error: error,
       );
-      final msg = error.message ?? 'Connexion Google impossible (${error.code}).';
+      final msg =
+          error.message ?? 'Connexion Google impossible (${error.code}).';
       state = switch (previous) {
         AuthGuest() => AuthGuest(errorMessage: msg),
         _ => AuthUnauthenticated(errorMessage: msg),
       };
+      return false;
     } catch (error) {
       developer.log(
         'Erreur Google Sign-In',
@@ -97,16 +115,17 @@ class AuthController extends Notifier<AuthSession> {
         error: error,
       );
       const msg =
-          'Impossible de finaliser la connexion Google. Réessaie ou explore sans compte.';
+          'Impossible de finaliser la connexion Google. Utilise « Entrer » en haut à droite pour continuer.';
       state = switch (previous) {
         AuthGuest() => const AuthGuest(errorMessage: msg),
         _ => const AuthUnauthenticated(errorMessage: msg),
       };
+      return false;
     }
   }
 
   Future<void> signOut() async {
-    await _prefs.setBool(_guestPrefKey, false);
+    ref.read(openingDismissedProvider.notifier).reset();
     await ref.read(authRepositoryProvider).signOut();
     if (!ref.mounted) return;
     state = const AuthUnauthenticated();
