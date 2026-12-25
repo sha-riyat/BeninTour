@@ -16,12 +16,8 @@ class AppConstants {
     'User-Agent': httpUserAgent,
   };
 
-  /// Tuiles cartographiques épurées (CartoDB Voyager / Dark Matter + OSM fallback).
-  static const String lightMapTileUrl =
-      'https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}@2x.png';
-  static const String darkMapTileUrl =
-      'https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png';
-  static const String osmFallbackTileUrl =
+  /// Serveur de tuiles officiel OpenStreetMap (sans clé API requise).
+  static const String osmTileUrl =
       'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 
   /// Salutations authentiques en langues nationales du Bénin.
