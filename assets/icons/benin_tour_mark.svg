@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- Symbole vectoriel monochrome pur « Le Portail d'Ouidah » -->
+  <rect x="54" y="50" width="148" height="21" rx="6.5" fill="currentColor"/>
+  <path fill="currentColor"
+    d="M68 79 C68.2 76.5 70.3 74.5 72.8 74.5 L183.2 74.5 C185.7 74.5 187.8 76.5 188 79
+       L196 197 C196.4 202.2 192.2 206.5 187 206.5 L158 206.5 L158 127
+       C158 110.43 144.57 97 128 97 C111.43 97 98 110.43 98 127 L98 206.5
+       L69 206.5 C63.8 206.5 59.6 202.2 60 197 L68 79 Z"/>
+  <circle cx="128" cy="136" r="14.5" fill="currentColor"/>
+</svg>

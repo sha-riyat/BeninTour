@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    <!-- Fond obsidienne zénithal profond (séparation nette même sur fond d'écran OLED noir) -->
+    <linearGradient id="bgObsidian" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1E28"/>
+      <stop offset="50%" stop-color="#0E1015"/>
+      <stop offset="100%" stop-color="#07080B"/>
+    </linearGradient>
+
+    <!-- Lueur atmosphérique chaude Vermillon au coeur de la voûte -->
+    <radialGradient id="vaultGlow" cx="512" cy="542" r="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E54826" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#E54826" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#E54826" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Blanc minéral mat sculpté par une lumière zénithale douce -->
+    <linearGradient id="mineralWhite" x1="512" y1="274" x2="512" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#F2F5FA"/>
+      <stop offset="100%" stop-color="#DCE2EC"/>
+    </linearGradient>
+
+    <!-- Astre Vermillon Latérite micro-éclairé -->
+    <linearGradient id="vermillonSun" x1="482" y1="492" x2="542" y2="574" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF704D"/>
+      <stop offset="48%" stop-color="#E54826"/>
+      <stop offset="100%" stop-color="#C23214"/>
+    </linearGradient>
+
+    <filter id="softLift" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+
+    <filter id="sunBloom" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feDropShadow dx="0" dy="5" stdDeviation="16" flood-color="#E54826" flood-opacity="0.50"/>
+    </filter>
+  </defs>
+
+  <!-- Toile pleine 1024x1024 -->
+  <rect width="1024" height="1024" fill="url(#bgObsidian)"/>
+  <circle cx="512" cy="542" r="275" fill="url(#vaultGlow)"/>
+
+  <!-- Portail d'Ouidah calibré à r=279px (< 313px safe-zone 66dp) pour respirer en cercle Pixel & squircle -->
+  <g transform="translate(512 520) scale(0.85) translate(-512 -512)">
+    <g filter="url(#softLift)">
+      <!-- Fronton supérieur monumental + liseré spéculaire haut -->
+      <rect x="286" y="274" width="452" height="63" rx="18" fill="url(#mineralWhite)"/>
+      <rect x="296" y="275.5" width="432" height="3" rx="1.5" fill="#FFFFFF"/>
+
+      <!-- Corps trapézoïdal monumental & grande arche centrale -->
+      <path fill="url(#mineralWhite)"
+        d="M329 375
+           C329.6 367.1 336.2 361 344.1 361
+           L679.9 361
+           C687.8 361 694.4 367.1 695 375
+           L719 731
+           C719.8 741.3 711.6 750 701.3 750
+           L603.5 750
+           L603.5 518.5
+           C603.5 467.97 562.53 427 512 427
+           C461.47 427 420.5 467.97 420.5 518.5
+           L420.5 750
+           L322.7 750
+           C312.4 750 304.2 741.3 305 731
+           L329 375 Z"/>
+    </g>
+
+    <!-- Astre Vermillon suspendu au coeur de la voûte -->
+    <g filter="url(#sunBloom)">
+      <circle cx="512" cy="533" r="44" fill="url(#vermillonSun)"/>
+      <path d="M477 515 A41.5 41.5 0 0 1 547 515" stroke="#FFC1B0" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+    </g>
+  </g>
+</svg>

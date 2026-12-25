@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <group
+        android:pivotX="512"
+        android:pivotY="512"
+        android:scaleX="0.85"
+        android:scaleY="0.85"
+        android:translateY="8">
+        <!-- Fronton supérieur monumental d'Ouidah -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M304,274 L720,274 A18,18 0 0,1 738,292 L738,319 A18,18 0 0,1 720,337 L304,337 A18,18 0 0,1 286,319 L286,292 A18,18 0 0,1 304,274 Z" />
+        <!-- Corps trapézoïdal & grande arche centrale -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M329,375 C329.6,367.1 336.2,361 344.1,361 L679.9,361 C687.8,361 694.4,367.1 695,375 L719,731 C719.8,741.3 711.6,750 701.3,750 L603.5,750 L603.5,518.5 C603.5,467.97 562.53,427 512,427 C461.47 427 420.5,467.97 420.5,518.5 L420.5,750 L322.7,750 C312.4,750 304.2,741.3 305,731 L329,375 Z" />
+        <!-- Astre suspendu dans la voûte -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M512,489.5 A43.5,43.5 0 1,1 512,576.5 A43.5,43.5 0 1,1 512,489.5 Z" />
+    </group>
+</vector>
