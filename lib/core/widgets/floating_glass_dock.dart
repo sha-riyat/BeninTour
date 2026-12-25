@@ -1,164 +1,231 @@
 import 'dart:ui';
 
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter/services.dart';
 
 import 'package:benin_tour/core/theme/app_colors.dart';
+import 'pressable_scale.dart';
 
 class FloatingDockItem {
   const FloatingDockItem({
     required this.label,
     required this.icon,
     required this.activeIcon,
-    this.badgeCount = 0,
+    this.hasDot = false,
   });
 
   final String label;
   final IconData icon;
   final IconData activeIcon;
-  final int badgeCount;
+  final bool hasDot;
 }
 
-/// Pilule de navigation flottante en verre obsidienne (non-Material générique)
-/// avec extension fluide de l'onglet actif et retour haptique natif Android.
+/// Navigation flottante translucide style Zeitgeist / Flighty :
+/// - Capsule en verre dépoli à 3 onglets avec indicateur glissant continu
+/// - Bouton rond détaché à droite (Spotlight Recherche & Découverte)
 class FloatingGlassDock extends StatelessWidget {
   const FloatingGlassDock({
     super.key,
     required this.items,
     required this.currentIndex,
     required this.onSelected,
+    required this.onOrbTap,
+    this.orbActive = false,
   });
 
   final List<FloatingDockItem> items;
   final int currentIndex;
   final ValueChanged<int> onSelected;
+  final VoidCallback onOrbTap;
+  final bool orbActive;
 
   @override
   Widget build(BuildContext context) {
     final palette = context.palette;
+    final isDark = Theme.of(context).brightness == Brightness.dark;
     final bottomInset = MediaQuery.paddingOf(context).bottom;
 
-    return Padding(
-      padding: EdgeInsets.fromLTRB(18, 0, 18, bottomInset + 14),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(999),
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
-          child: Container(
-            height: 64,
-            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 7),
-            decoration: BoxDecoration(
-              color: palette.dockBackground,
-              borderRadius: BorderRadius.circular(999),
-              border: Border.all(
-                color: Colors.white.withValues(alpha: 0.14),
-                width: 1,
-              ),
-              boxShadow: <BoxShadow>[
-                BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.22),
-                  blurRadius: 24,
-                  offset: const Offset(0, 10),
-                ),
-              ],
-            ),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: List<Widget>.generate(items.length, (index) {
-                final item = items[index];
-                final isSelected = index == currentIndex;
-                return _DockTab(
-                  item: item,
-                  isSelected: isSelected,
-                  onTap: () {
-                    HapticFeedback.selectionClick();
-                    onSelected(index);
-                  },
-                );
-              }),
-            ),
-          ),
-        ),
-      ),
+    final double alignX = items.length <= 1
+        ? 0.0
+        : -1.0 + (2.0 * currentIndex / (items.length - 1));
+
+    final shadow = BoxShadow(
+      color: Colors.black.withValues(alpha: isDark ? 0.42 : 0.09),
+      blurRadius: 28,
+      offset: const Offset(0, 10),
     );
-  }
-}
 
-class _DockTab extends StatelessWidget {
-  const _DockTab({
-    required this.item,
-    required this.isSelected,
-    required this.onTap,
-  });
-
-  final FloatingDockItem item;
-  final bool isSelected;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final palette = context.palette;
-
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
-      onTap: onTap,
-      child: AnimatedContainer(
-        duration: const Duration(milliseconds: 260),
-        curve: Curves.easeOutCubic,
-        padding: EdgeInsets.symmetric(
-          horizontal: isSelected ? 16 : 14,
-          vertical: 10,
-        ),
-        decoration: BoxDecoration(
-          color: isSelected ? palette.terracotta : Colors.transparent,
-          borderRadius: BorderRadius.circular(999),
-        ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: <Widget>[
-            Stack(
-              clipBehavior: Clip.none,
-              children: <Widget>[
-                Icon(
-                  isSelected ? item.activeIcon : item.icon,
-                  size: 22,
-                  color: isSelected
-                      ? Colors.white
-                      : palette.dockForeground.withValues(alpha: 0.72),
-                ),
-                if (item.badgeCount > 0 && !isSelected)
-                  Positioned(
-                    right: -5,
-                    top: -4,
-                    child: Container(
-                      width: 8,
-                      height: 8,
-                      decoration: BoxDecoration(
-                        color: palette.royalGold,
-                        shape: BoxShape.circle,
+    return Padding(
+      padding: EdgeInsets.fromLTRB(20, 0, 20, bottomInset + 12),
+      child: Row(
+        children: <Widget>[
+          // Capsule 3 onglets à indicateur glissant continu
+          Expanded(
+            child: Container(
+              height: 60,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(999),
+                boxShadow: <BoxShadow>[shadow],
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(999),
+                child: BackdropFilter(
+                  filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
+                  child: Container(
+                    padding: const EdgeInsets.all(5),
+                    decoration: BoxDecoration(
+                      color: palette.glassFill,
+                      borderRadius: BorderRadius.circular(999),
+                      border: Border.all(
+                        color: palette.glassBorder,
+                        width: 0.85,
                       ),
                     ),
-                  ),
-              ],
-            ),
-            AnimatedSize(
-              duration: const Duration(milliseconds: 240),
-              curve: Curves.easeOutCubic,
-              child: isSelected
-                  ? Padding(
-                      padding: const EdgeInsets.only(left: 8),
-                      child: Text(
-                        item.label,
-                        style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                          color: Colors.white,
-                          fontSize: 13,
+                    child: Stack(
+                      children: <Widget>[
+                        // Puits actif glissant en continu
+                        AnimatedAlign(
+                          duration: const Duration(milliseconds: 280),
+                          curve: Curves.easeOutCubic,
+                          alignment: Alignment(alignX, 0),
+                          child: FractionallySizedBox(
+                            widthFactor: 1 / items.length,
+                            heightFactor: 1.0,
+                            child: DecoratedBox(
+                              decoration: BoxDecoration(
+                                color: palette.ink.withValues(
+                                  alpha: isDark ? 0.14 : 0.065,
+                                ),
+                                borderRadius: BorderRadius.circular(999),
+                              ),
+                            ),
+                          ),
                         ),
-                      ),
-                    )
-                  : const SizedBox.shrink(),
+                        Row(
+                          children: List<Widget>.generate(items.length, (idx) {
+                            final item = items[idx];
+                            final selected = idx == currentIndex;
+                            return Expanded(
+                              child: PressableScale(
+                                pressedScale: 0.94,
+                                onTap: () => onSelected(idx),
+                                child: Center(
+                                  child: Column(
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: <Widget>[
+                                      Stack(
+                                        clipBehavior: Clip.none,
+                                        children: <Widget>[
+                                          Icon(
+                                            selected
+                                                ? item.activeIcon
+                                                : item.icon,
+                                            size: 21,
+                                            color: selected
+                                                ? palette.ink
+                                                : palette.ink.withValues(
+                                                    alpha: 0.44,
+                                                  ),
+                                          ),
+                                          if (item.hasDot)
+                                            Positioned(
+                                              right: -5,
+                                              top: -2,
+                                              child: Container(
+                                                width: 5.5,
+                                                height: 5.5,
+                                                decoration: BoxDecoration(
+                                                  color: palette.accent,
+                                                  shape: BoxShape.circle,
+                                                ),
+                                              ),
+                                            ),
+                                        ],
+                                      ),
+                                      const SizedBox(height: 2),
+                                      AnimatedDefaultTextStyle(
+                                        duration:
+                                            const Duration(milliseconds: 200),
+                                        style: Theme.of(context)
+                                            .textTheme
+                                            .labelSmall!
+                                            .copyWith(
+                                              fontSize: 10.5,
+                                              fontWeight: selected
+                                                  ? FontWeight.w700
+                                                  : FontWeight.w500,
+                                              letterSpacing: -0.1,
+                                              color: selected
+                                                  ? palette.ink
+                                                  : palette.ink.withValues(
+                                                      alpha: 0.44,
+                                                    ),
+                                            ),
+                                        child: Text(
+                                          item.label,
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                              ),
+                            );
+                          }),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
             ),
-          ],
-        ),
+          ),
+
+          const SizedBox(width: 10),
+
+          // Orb rond détaché à droite (Loupe Spotlight & Découverte rapide)
+          PressableScale(
+            pressedScale: 0.91,
+            haptic: PressHaptic.light,
+            onTap: onOrbTap,
+            child: Container(
+              width: 60,
+              height: 60,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                boxShadow: <BoxShadow>[shadow],
+              ),
+              child: ClipOval(
+                child: BackdropFilter(
+                  filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
+                  child: Container(
+                    decoration: BoxDecoration(
+                      color: orbActive ? palette.accent : palette.glassFill,
+                      shape: BoxShape.circle,
+                      border: Border.all(
+                        color: orbActive
+                            ? palette.accent
+                            : palette.glassBorder,
+                        width: 0.85,
+                      ),
+                    ),
+                    alignment: Alignment.center,
+                    child: Stack(
+                      clipBehavior: Clip.none,
+                      children: <Widget>[
+                        Icon(
+                          Icons.search_rounded,
+                          size: 23,
+                          color: orbActive ? Colors.white : palette.ink,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

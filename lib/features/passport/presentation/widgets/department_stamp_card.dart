@@ -1,12 +1,13 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter/services.dart';
 
 import 'package:benin_tour/core/theme/app_colors.dart';
 import 'package:benin_tour/core/theme/app_theme.dart';
+import 'package:benin_tour/core/widgets/pressable_scale.dart';
 import 'package:benin_tour/features/places/domain/entities/benin_department.dart';
 
-/// Timbre postal dentelé béninois pour chacun des 12 départements du Passeport.
-/// Inspiré des carnets de collection (Stamp Collection / África do Sul).
+/// Case d'album sobre pour chacun des 12 départements du Bénin :
+/// - Tamponné : empreinte circulaire physique à l'encre Vermillon (#E54826) légèrement inclinée
+/// - Vierge : cercle fantôme discret en attente de visite
 class DepartmentStampCard extends StatelessWidget {
   const DepartmentStampCard({
     super.key,
@@ -26,139 +27,92 @@ class DepartmentStampCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final palette = context.palette;
+    // Inclinaison naturelle déterministe pour un effet coup de tampon manuel
+    final double stampAngle =
+        ((department.index % 5) - 2) * 0.045; // ~ -5° à +5°
 
-    return GestureDetector(
-      onTap: () {
-        HapticFeedback.selectionClick();
-        onTap();
-      },
-      child: ClipPath(
-        clipper: const _PostageStampClipper(notchRadius: 4.5, notchStep: 14),
-        child: AnimatedContainer(
-          duration: const Duration(milliseconds: 280),
-          padding: const EdgeInsets.all(10),
-          decoration: BoxDecoration(
-            color: isUnlocked
-                ? department.color.withValues(alpha: 0.14)
-                : palette.surfaceVariant.withValues(alpha: 0.72),
-            border: Border.all(
-              color: isUnlocked ? department.color : palette.hairline,
-              width: isUnlocked ? 1.5 : 1,
-            ),
-          ),
-          child: Container(
-            padding: const EdgeInsets.all(8),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(10),
-              border: Border.all(
-                color: (isUnlocked ? department.color : palette.hairline)
-                    .withValues(alpha: 0.45),
-                width: 1,
-              ),
-            ),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: <Widget>[
-                    Text(
-                      department.stampCode,
-                      style: AppTheme.monoMeta(
-                        context,
-                        fontSize: 9,
-                        color: isUnlocked ? department.color : palette.inkMuted,
+    return PressableScale(
+      pressedScale: 0.95,
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.fromLTRB(10, 12, 10, 10),
+        decoration: BoxDecoration(
+          color: isUnlocked ? palette.accentSoft : palette.canvasSubtle,
+          borderRadius: BorderRadius.circular(18),
+        ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: <Widget>[
+            // Empreinte circulaire de tampon
+            Expanded(
+              child: Center(
+                child: Transform.rotate(
+                  angle: isUnlocked ? stampAngle : 0,
+                  child: Container(
+                    width: 60,
+                    height: 60,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      border: Border.all(
+                        color: isUnlocked
+                            ? palette.accent
+                            : palette.inkTertiary.withValues(alpha: 0.28),
+                        width: isUnlocked ? 1.8 : 1.0,
                       ),
                     ),
-                    Icon(
-                      isUnlocked
-                          ? Icons.verified_rounded
-                          : Icons.lock_outline_rounded,
-                      size: 14,
-                      color: isUnlocked ? department.color : palette.inkMuted,
-                    ),
-                  ],
-                ),
-                Center(
-                  child: Container(
-                    width: 40,
-                    height: 40,
-                    decoration: BoxDecoration(
-                      color: isUnlocked
-                          ? department.color
-                          : palette.surface.withValues(alpha: 0.8),
-                      shape: BoxShape.circle,
-                    ),
-                    child: Icon(
-                      department.icon,
-                      size: 20,
-                      color: isUnlocked ? Colors.white : palette.inkMuted,
+                    padding: const EdgeInsets.all(3.5),
+                    child: Container(
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        border: Border.all(
+                          color: isUnlocked
+                              ? palette.accent.withValues(alpha: 0.45)
+                              : Colors.transparent,
+                          width: 0.8,
+                        ),
+                      ),
+                      alignment: Alignment.center,
+                      child: Text(
+                        department.stampCode,
+                        style: AppTheme.tabular(
+                          context,
+                          fontSize: 13.5,
+                          fontWeight: isUnlocked
+                              ? FontWeight.w800
+                              : FontWeight.w600,
+                          color: isUnlocked
+                              ? palette.accent
+                              : palette.inkTertiary,
+                        ),
+                      ),
                     ),
                   ),
                 ),
-                Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: <Widget>[
-                    Text(
-                      department.name,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                        fontSize: 12.5,
-                        color: isUnlocked ? palette.ink : palette.inkMuted,
-                      ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      '$visitedCount/$totalCount sites',
-                      style: AppTheme.monoMeta(
-                        context,
-                        fontSize: 9.5,
-                        color: isUnlocked ? department.color : palette.inkMuted,
-                      ),
-                    ),
-                  ],
-                ),
-              ],
+              ),
             ),
-          ),
+            const SizedBox(height: 6),
+            Text(
+              department.name,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                fontSize: 12.5,
+                color: isUnlocked ? palette.ink : palette.inkSecondary,
+              ),
+            ),
+            const SizedBox(height: 1),
+            Text(
+              '$visitedCount / $totalCount',
+              style: AppTheme.tabular(
+                context,
+                fontSize: 11,
+                fontWeight: FontWeight.w500,
+                color: isUnlocked ? palette.accent : palette.inkTertiary,
+              ),
+            ),
+          ],
         ),
       ),
     );
   }
-}
-
-/// Découpe dentelée façon timbre postal authentique.
-class _PostageStampClipper extends CustomClipper<Path> {
-  const _PostageStampClipper({
-    required this.notchRadius,
-    required this.notchStep,
-  });
-
-  final double notchRadius;
-  final double notchStep;
-
-  @override
-  Path getClip(Size size) {
-    final path = Path()..addRect(Rect.fromLTWH(0, 0, size.width, size.height));
-    final holes = Path();
-
-    for (double x = notchStep; x < size.width - notchRadius; x += notchStep) {
-      holes.addOval(Rect.fromCircle(center: Offset(x, 0), radius: notchRadius));
-      holes.addOval(
-        Rect.fromCircle(center: Offset(x, size.height), radius: notchRadius),
-      );
-    }
-    for (double y = notchStep; y < size.height - notchRadius; y += notchStep) {
-      holes.addOval(Rect.fromCircle(center: Offset(0, y), radius: notchRadius));
-      holes.addOval(
-        Rect.fromCircle(center: Offset(size.width, y), radius: notchRadius),
-      );
-    }
-    return Path.combine(PathOperation.difference, path, holes);
-  }
-
-  @override
-  bool shouldReclip(covariant _PostageStampClipper oldClipper) => false;
 }

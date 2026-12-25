@@ -8,16 +8,18 @@ import 'package:go_router/go_router.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import 'package:benin_tour/core/config/app_constants.dart';
 import 'package:benin_tour/core/routing/routes.dart';
 import 'package:benin_tour/core/theme/app_colors.dart';
 import 'package:benin_tour/core/theme/app_theme.dart';
 import 'package:benin_tour/core/widgets/app_network_image.dart';
+import 'package:benin_tour/core/widgets/benin_map_tile_layer.dart';
+import 'package:benin_tour/core/widgets/pressable_scale.dart';
 import 'package:benin_tour/features/passport/presentation/controllers/passport_controller.dart';
 import 'package:benin_tour/features/places/domain/entities/place.dart';
 import 'package:benin_tour/features/places/domain/entities/place_category.dart';
 import 'package:benin_tour/features/places/presentation/controllers/places_controller.dart';
 
+/// Carte plein écran + Feuille blanche glissante à 3 paliers synchronisée (esprit Flighty / Airbnb).
 class MapPage extends ConsumerStatefulWidget {
   const MapPage({super.key});
 
@@ -27,36 +29,38 @@ class MapPage extends ConsumerStatefulWidget {
 
 class _MapPageState extends ConsumerState<MapPage> {
   final MapController _mapController = MapController();
-  late final PageController _cardController = PageController(
-    viewportFraction: 0.88,
-  );
+  final DraggableScrollableController _sheetController =
+      DraggableScrollableController();
 
   PlaceCategory? _selectedCategory;
-  int? _selectedIndex;
-  bool _syncingFromMarker = false;
+  bool _onlyUnesco = false;
+  String? _selectedPlaceId;
+  int _activeRegion = 0; // 0=Tout, 1=Sud, 2=Centre, 3=Nord
 
   static const LatLng _beninCenter = LatLng(9.15, 2.25);
 
-  void _focusZone(LatLng target, double zoom) {
+  void _focusZone(int regionIndex, LatLng target, double zoom) {
     HapticFeedback.selectionClick();
-    setState(() => _selectedIndex = null);
+    setState(() {
+      _activeRegion = regionIndex;
+      _selectedPlaceId = null;
+    });
     _mapController.move(target, zoom);
   }
 
-  void _selectPlace(List<Place> visible, int index) {
+  void _selectPlace(Place place, {bool expandSheetToMid = false}) {
     HapticFeedback.lightImpact();
-    final place = visible[index];
-    setState(() => _selectedIndex = index);
-    _mapController.move(LatLng(place.latitude, place.longitude), 11.2);
-    if (_cardController.hasClients) {
-      _syncingFromMarker = true;
-      _cardController
-          .animateToPage(
-            index,
-            duration: const Duration(milliseconds: 300),
-            curve: Curves.easeOutCubic,
-          )
-          .whenComplete(() => _syncingFromMarker = false);
+    setState(() => _selectedPlaceId = place.id);
+    // Décale légèrement le centre vers le bas pour garder le pin visible au-dessus de la feuille
+    _mapController.move(LatLng(place.latitude - 0.06, place.longitude), 11.4);
+    if (expandSheetToMid && _sheetController.isAttached) {
+      if (_sheetController.size < 0.36) {
+        _sheetController.animateTo(
+          0.46,
+          duration: const Duration(milliseconds: 280),
+          curve: Curves.easeOutCubic,
+        );
+      }
     }
   }
 
@@ -71,7 +75,7 @@ class _MapPageState extends ConsumerState<MapPage> {
 
   @override
   void dispose() {
-    _cardController.dispose();
+    _sheetController.dispose();
     _mapController.dispose();
     super.dispose();
   }
@@ -86,41 +90,49 @@ class _MapPageState extends ConsumerState<MapPage> {
         ref.watch(passportControllerProvider).asData?.value.visitedIds ??
         const <String>{};
 
-    final visiblePlaces = _selectedCategory == null
-        ? allPlaces
-        : allPlaces
-            .where((p) => p.category == _selectedCategory)
-            .toList(growable: false);
+    final visiblePlaces = allPlaces.where((p) {
+      if (_onlyUnesco && !p.unesco) return false;
+      if (_selectedCategory != null && p.category != _selectedCategory) {
+        return false;
+      }
+      return true;
+    }).toList(growable: false);
 
-    final activeIdx =
-        (_selectedIndex != null && _selectedIndex! < visiblePlaces.length)
-            ? _selectedIndex
-            : null;
+    Place? selectedPlace;
+    if (_selectedPlaceId != null) {
+      for (final p in visiblePlaces) {
+        if (p.id == _selectedPlaceId) {
+          selectedPlace = p;
+          break;
+        }
+      }
+    }
 
-    final markers = List<Marker>.generate(visiblePlaces.length, (index) {
-      final place = visiblePlaces[index];
-      final isActive = index == activeIdx;
+    final markers = visiblePlaces.map((place) {
+      final isSelected = place.id == selectedPlace?.id;
       final isVisited = visitedIds.contains(place.id);
       return Marker(
         point: LatLng(place.latitude, place.longitude),
-        width: isActive ? 175 : 40,
-        height: isActive ? 42 : 40,
+        width: isSelected ? 190 : 34,
+        height: isSelected ? 42 : 34,
         child: GestureDetector(
-          onTap: () => _selectPlace(visiblePlaces, index),
-          child: _EditorialMarker(
+          onTap: () => _selectPlace(place, expandSheetToMid: true),
+          child: _MinimalMapPin(
+            key: ValueKey<String>('pin_${place.id}_$isSelected'),
             place: place,
-            isActive: isActive,
+            isSelected: isSelected,
             isVisited: isVisited,
           ),
         ),
       );
-    });
+    }).toList(growable: false);
 
-    final bottomPadding = MediaQuery.paddingOf(context).bottom;
+    final bottomPad = MediaQuery.paddingOf(context).bottom;
 
     return Scaffold(
       body: Stack(
         children: <Widget>[
+          // Carte plein bord
           FlutterMap(
             mapController: _mapController,
             options: MapOptions(
@@ -129,169 +141,324 @@ class _MapPageState extends ConsumerState<MapPage> {
               minZoom: 5.5,
               maxZoom: 17.5,
               onTap: (_, _) {
-                if (_selectedIndex != null) {
-                  setState(() => _selectedIndex = null);
+                if (_selectedPlaceId != null) {
+                  setState(() => _selectedPlaceId = null);
                 }
               },
             ),
             children: <Widget>[
-              TileLayer(
-                urlTemplate: isDark
-                    ? AppConstants.darkMapTileUrl
-                    : AppConstants.lightMapTileUrl,
-                userAgentPackageName: AppConstants.packageName,
-                retinaMode: true,
-              ),
+              const BeninMapTileLayer(),
               MarkerLayer(markers: markers),
             ],
           ),
 
-          // Bandeau flottant supérieur : titre + filtres catégories + raccourcis Sud/Centre/Nord
+          // Capsule flottante supérieure sobre : cadrage rapide Tout · Sud · Centre · Nord
           SafeArea(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 10, 16, 8),
-                  child: Row(
-                    children: <Widget>[
-                      _GlassMapPill(
-                        child: Row(
-                          mainAxisSize: MainAxisSize.min,
+            child: Align(
+              alignment: Alignment.topCenter,
+              child: Padding(
+                padding: const EdgeInsets.only(top: 10),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(999),
+                  child: BackdropFilter(
+                    filter: ImageFilter.blur(sigmaX: 20, sigmaY: 20),
+                    child: Container(
+                      padding: const EdgeInsets.all(4),
+                      decoration: BoxDecoration(
+                        color: palette.glassFill,
+                        borderRadius: BorderRadius.circular(999),
+                        border: Border.all(
+                          color: palette.glassBorder,
+                          width: 0.8,
+                        ),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: <Widget>[
+                          _RegionTab(
+                            label: 'Tout',
+                            selected: _activeRegion == 0,
+                            onTap: () => _focusZone(0, _beninCenter, 6.5),
+                          ),
+                          _RegionTab(
+                            label: 'Sud',
+                            selected: _activeRegion == 1,
+                            onTap: () =>
+                                _focusZone(1, const LatLng(6.48, 2.22), 9.3),
+                          ),
+                          _RegionTab(
+                            label: 'Centre',
+                            selected: _activeRegion == 2,
+                            onTap: () =>
+                                _focusZone(2, const LatLng(7.75, 2.10), 8.2),
+                          ),
+                          _RegionTab(
+                            label: 'Nord',
+                            selected: _activeRegion == 3,
+                            onTap: () =>
+                                _focusZone(3, const LatLng(10.40, 1.88), 7.5),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+
+          // Feuille blanche glissante à 3 paliers (Aperçu 0.24 · Split 0.50 · Liste 0.88)
+          DraggableScrollableSheet(
+            controller: _sheetController,
+            initialChildSize: 0.36,
+            minChildSize: 0.22,
+            maxChildSize: 0.88,
+            snap: true,
+            snapSizes: const <double>[0.22, 0.50, 0.88],
+            builder: (context, scrollController) {
+              return Container(
+                decoration: BoxDecoration(
+                  color: palette.surface,
+                  borderRadius: const BorderRadius.vertical(
+                    top: Radius.circular(28),
+                  ),
+                  boxShadow: <BoxShadow>[
+                    BoxShadow(
+                      color: Colors.black.withValues(
+                        alpha: isDark ? 0.45 : 0.10,
+                      ),
+                      blurRadius: 28,
+                      offset: const Offset(0, -6),
+                    ),
+                  ],
+                ),
+                child: ClipRRect(
+                  borderRadius: const BorderRadius.vertical(
+                    top: Radius.circular(28),
+                  ),
+                  child: CustomScrollView(
+                    controller: scrollController,
+                    physics: const BouncingScrollPhysics(),
+                    slivers: <Widget>[
+                      // Poignée + En-tête + Filtres sobres
+                      SliverToBoxAdapter(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
                           children: <Widget>[
-                            Icon(
-                              Icons.map_rounded,
-                              size: 16,
-                              color: palette.terracotta,
-                            ),
-                            const SizedBox(width: 8),
-                            Text(
-                              '${visiblePlaces.length} SITES AU BÉNIN',
-                              style: AppTheme.monoMeta(
-                                context,
-                                color: palette.ink,
-                                fontSize: 10.5,
+                            const SizedBox(height: 10),
+                            Center(
+                              child: Container(
+                                width: 36,
+                                height: 4,
+                                decoration: BoxDecoration(
+                                  color: palette.hairline,
+                                  borderRadius: BorderRadius.circular(99),
+                                ),
                               ),
                             ),
+                            Padding(
+                              padding: const EdgeInsets.fromLTRB(20, 12, 20, 6),
+                              child: Row(
+                                mainAxisAlignment:
+                                    MainAxisAlignment.spaceBetween,
+                                children: <Widget>[
+                                  Text(
+                                    'Explorer la carte',
+                                    style: Theme.of(
+                                      context,
+                                    ).textTheme.titleLarge,
+                                  ),
+                                  Text(
+                                    '${visiblePlaces.length} lieux',
+                                    style: AppTheme.tabular(
+                                      context,
+                                      fontSize: 13,
+                                      color: palette.inkSecondary,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                            SingleChildScrollView(
+                              scrollDirection: Axis.horizontal,
+                              padding: const EdgeInsets.fromLTRB(20, 4, 20, 12),
+                              child: Row(
+                                children: <Widget>[
+                                  _SheetFilterPill(
+                                    label: 'Tous',
+                                    selected:
+                                        !_onlyUnesco &&
+                                        _selectedCategory == null,
+                                    onTap: () => setState(() {
+                                      _onlyUnesco = false;
+                                      _selectedCategory = null;
+                                    }),
+                                  ),
+                                  _SheetFilterPill(
+                                    label: 'UNESCO',
+                                    selected: _onlyUnesco,
+                                    onTap: () => setState(() {
+                                      _onlyUnesco = !_onlyUnesco;
+                                      _selectedCategory = null;
+                                    }),
+                                  ),
+                                  ...PlaceCategory.values.map(
+                                        (cat) => _SheetFilterPill(
+                                          label: cat.label,
+                                          selected:
+                                              !_onlyUnesco &&
+                                              _selectedCategory == cat,
+                                          onTap: () => setState(() {
+                                            _onlyUnesco = false;
+                                            _selectedCategory =
+                                                _selectedCategory == cat
+                                                ? null
+                                                : cat;
+                                          }),
+                                        ),
+                                      ),
+                                ],
+                              ),
+                            ),
+                            Divider(color: palette.hairline, height: 1),
                           ],
                         ),
                       ),
-                      const Spacer(),
-                      _ZoneShortcut(
-                        label: 'Tout',
-                        onTap: () => _focusZone(_beninCenter, 6.5),
-                      ),
-                      const SizedBox(width: 6),
-                      _ZoneShortcut(
-                        label: 'Sud',
-                        onTap: () => _focusZone(const LatLng(6.48, 2.22), 9.4),
-                      ),
-                      const SizedBox(width: 6),
-                      _ZoneShortcut(
-                        label: 'Nord',
-                        onTap: () => _focusZone(const LatLng(10.35, 1.90), 7.6),
-                      ),
-                    ],
-                  ),
-                ),
 
-                // Filtres catégories flottants
-                SingleChildScrollView(
-                  scrollDirection: Axis.horizontal,
-                  padding: const EdgeInsets.symmetric(horizontal: 16),
-                  child: Row(
-                    children: <Widget>[
-                      _MapCategoryPill(
-                        label: 'Tous',
-                        icon: Icons.apps_rounded,
-                        color: palette.terracotta,
-                        selected: _selectedCategory == null,
-                        onTap: () {
-                          HapticFeedback.selectionClick();
-                          setState(() {
-                            _selectedCategory = null;
-                            _selectedIndex = null;
-                          });
-                        },
-                      ),
-                      ...PlaceCategory.values.map(
-                        (cat) => _MapCategoryPill(
-                          label: cat.label,
-                          icon: cat.icon,
-                          color: cat.color,
-                          selected: _selectedCategory == cat,
-                          onTap: () {
-                            HapticFeedback.selectionClick();
-                            setState(() {
-                              _selectedCategory =
-                                  _selectedCategory == cat ? null : cat;
-                              _selectedIndex = null;
-                            });
+                      // Fiche active mise en avant si un marqueur est sélectionné
+                      if (selectedPlace != null)
+                        SliverToBoxAdapter(
+                          child: _SelectedPlaceBanner(
+                            place: selectedPlace,
+                            isVisited: visitedIds.contains(selectedPlace.id),
+                            onClose: () =>
+                                setState(() => _selectedPlaceId = null),
+                            onOpenDetail: () => context.push(
+                              Routes.placeDetailPath(selectedPlace!.id),
+                              extra: selectedPlace,
+                            ),
+                            onDirections: () => _openDirections(selectedPlace!),
+                          ),
+                        ),
+
+                      // Liste synchronisée façon Flighty (filets 0.75px, zéro boîtes)
+                      SliverPadding(
+                        padding: EdgeInsets.fromLTRB(
+                          20,
+                          4,
+                          20,
+                          bottomPad + 104,
+                        ),
+                        sliver: SliverList.separated(
+                          itemCount: visiblePlaces.length,
+                          separatorBuilder: (_, _) =>
+                              Divider(color: palette.hairline, height: 1),
+                          itemBuilder: (context, index) {
+                            final place = visiblePlaces[index];
+                            final isSelected = place.id == selectedPlace?.id;
+                            final isVisited = visitedIds.contains(place.id);
+                            return PressableScale(
+                              pressedScale: 0.985,
+                              onTap: () => _selectPlace(place),
+                              child: Padding(
+                                padding: const EdgeInsets.symmetric(
+                                  vertical: 11,
+                                ),
+                                child: Row(
+                                  children: <Widget>[
+                                    ClipRRect(
+                                      borderRadius: BorderRadius.circular(11),
+                                      child: SizedBox(
+                                        width: 48,
+                                        height: 48,
+                                        child: AppNetworkImage(
+                                          imageUrl: place.heroImageUrl,
+                                        ),
+                                      ),
+                                    ),
+                                    const SizedBox(width: 13),
+                                    Expanded(
+                                      child: Column(
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.start,
+                                        children: <Widget>[
+                                          Row(
+                                            children: <Widget>[
+                                              if (isVisited) ...<Widget>[
+                                                Container(
+                                                  width: 6,
+                                                  height: 6,
+                                                  decoration: BoxDecoration(
+                                                    color: palette.accent,
+                                                    shape: BoxShape.circle,
+                                                  ),
+                                                ),
+                                                const SizedBox(width: 6),
+                                              ],
+                                              Expanded(
+                                                child: Text(
+                                                  place.name,
+                                                  maxLines: 1,
+                                                  overflow:
+                                                      TextOverflow.ellipsis,
+                                                  style: Theme.of(context)
+                                                      .textTheme
+                                                      .titleSmall
+                                                      ?.copyWith(
+                                                        color: isSelected
+                                                            ? palette.accent
+                                                            : palette.ink,
+                                                      ),
+                                                ),
+                                              ),
+                                            ],
+                                          ),
+                                          const SizedBox(height: 2),
+                                          Text(
+                                            '${place.city} · ${place.department.name} · ${place.category.singularLabel}',
+                                            maxLines: 1,
+                                            overflow: TextOverflow.ellipsis,
+                                            style: Theme.of(
+                                              context,
+                                            ).textTheme.bodySmall,
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                    const SizedBox(width: 8),
+                                    PressableScale(
+                                      pressedScale: 0.88,
+                                      onTap: () => context.push(
+                                        Routes.placeDetailPath(place.id),
+                                        extra: place,
+                                      ),
+                                      child: Container(
+                                        width: 32,
+                                        height: 32,
+                                        decoration: BoxDecoration(
+                                          color: palette.canvasSubtle,
+                                          shape: BoxShape.circle,
+                                        ),
+                                        alignment: Alignment.center,
+                                        child: Icon(
+                                          Icons.arrow_forward_rounded,
+                                          size: 16,
+                                          color: palette.ink,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                            );
                           },
                         ),
                       ),
                     ],
                   ),
                 ),
-              ],
-            ),
-          ),
-
-          // Carrousel flottant synchronisé avec la caméra de la carte
-          if (activeIdx != null)
-            Positioned(
-              left: 0,
-              right: 0,
-              bottom: bottomPadding + 92,
-              height: 152,
-              child: PageView.builder(
-                controller: _cardController,
-                itemCount: visiblePlaces.length,
-                onPageChanged: (page) {
-                  if (_syncingFromMarker) return;
-                  final place = visiblePlaces[page];
-                  HapticFeedback.selectionClick();
-                  setState(() => _selectedIndex = page);
-                  _mapController.move(
-                    LatLng(place.latitude, place.longitude),
-                    11.2,
-                  );
-                },
-                itemBuilder: (context, index) {
-                  final place = visiblePlaces[index];
-                  return Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 6),
-                    child: _MapPreviewCard(
-                      place: place,
-                      isVisited: visitedIds.contains(place.id),
-                      onOpenDetail: () => context.push(
-                        Routes.placeDetailPath(place.id),
-                        extra: place,
-                      ),
-                      onOpenDirections: () => _openDirections(place),
-                    ),
-                  );
-                },
-              ),
-            ),
-
-          // Attribution OSM / Carto discrète
-          Positioned(
-            left: 16,
-            bottom: bottomPadding + (activeIdx != null ? 250 : 88),
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-              decoration: BoxDecoration(
-                color: palette.surface.withValues(alpha: 0.8),
-                borderRadius: BorderRadius.circular(8),
-              ),
-              child: Text(
-                '© OpenStreetMap • CARTO',
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                  fontSize: 10,
-                ),
-              ),
-            ),
+              );
+            },
           ),
         ],
       ),
@@ -299,55 +466,55 @@ class _MapPageState extends ConsumerState<MapPage> {
   }
 }
 
-class _EditorialMarker extends StatelessWidget {
-  const _EditorialMarker({
+class _MinimalMapPin extends StatelessWidget {
+  const _MinimalMapPin({
+    super.key,
     required this.place,
-    required this.isActive,
+    required this.isSelected,
     required this.isVisited,
   });
 
   final Place place;
-  final bool isActive;
+  final bool isSelected;
   final bool isVisited;
 
   @override
   Widget build(BuildContext context) {
-    final pinColor = isVisited ? const Color(0xFF1F7A53) : place.category.color;
+    final palette = context.palette;
 
-    if (isActive) {
-      return Center(
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-          decoration: BoxDecoration(
-            color: const Color(0xFF161412),
-            borderRadius: BorderRadius.circular(999),
-            border: Border.all(color: const Color(0xFFE5B34A), width: 1.5),
-            boxShadow: const <BoxShadow>[
-              BoxShadow(
-                color: Color(0x55000000),
-                blurRadius: 12,
-                offset: Offset(0, 4),
-              ),
-            ],
-          ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: <Widget>[
-              Icon(place.category.icon, size: 15, color: const Color(0xFFE5B34A)),
-              const SizedBox(width: 6),
-              Flexible(
-                child: Text(
-                  place.name,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    color: Color(0xFFF5F0E6),
-                    fontSize: 11.5,
-                    fontWeight: FontWeight.w700,
-                  ),
+    if (isSelected) {
+      return TweenAnimationBuilder<double>(
+        tween: Tween<double>(begin: 0.72, end: 1.0),
+        duration: const Duration(milliseconds: 280),
+        curve: Curves.easeOutBack,
+        builder: (context, scale, child) =>
+            Transform.scale(scale: scale, child: child),
+        child: Center(
+          child: Container(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+            decoration: BoxDecoration(
+              color: palette.accent,
+              borderRadius: BorderRadius.circular(999),
+              border: Border.all(color: Colors.white, width: 1.8),
+              boxShadow: const <BoxShadow>[
+                BoxShadow(
+                  color: Color(0x42000000),
+                  blurRadius: 12,
+                  offset: Offset(0, 4),
                 ),
+              ],
+            ),
+            child: Text(
+              place.name,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 12,
+                fontWeight: FontWeight.w700,
+                letterSpacing: -0.15,
               ),
-            ],
+            ),
           ),
         ),
       );
@@ -355,196 +522,27 @@ class _EditorialMarker extends StatelessWidget {
 
     return Center(
       child: Container(
-        width: 34,
-        height: 34,
+        width: 24,
+        height: 24,
         decoration: BoxDecoration(
-          color: pinColor,
+          color: isVisited ? palette.accent : palette.ink,
           shape: BoxShape.circle,
-          border: Border.all(color: Colors.white, width: 2.2),
+          border: Border.all(color: palette.surface, width: 2.4),
           boxShadow: const <BoxShadow>[
             BoxShadow(
-              color: Color(0x40000000),
-              blurRadius: 8,
-              offset: Offset(0, 3),
+              color: Color(0x2E000000),
+              blurRadius: 6,
+              offset: Offset(0, 2),
             ),
           ],
         ),
-        child: Icon(place.category.icon, size: 16, color: Colors.white),
-      ),
-    );
-  }
-}
-
-class _MapPreviewCard extends StatelessWidget {
-  const _MapPreviewCard({
-    required this.place,
-    required this.isVisited,
-    required this.onOpenDetail,
-    required this.onOpenDirections,
-  });
-
-  final Place place;
-  final bool isVisited;
-  final VoidCallback onOpenDetail;
-  final VoidCallback onOpenDirections;
-
-  @override
-  Widget build(BuildContext context) {
-    final palette = context.palette;
-
-    return GestureDetector(
-      onTap: onOpenDetail,
-      child: Container(
-        padding: const EdgeInsets.all(12),
-        decoration: BoxDecoration(
-          color: palette.surface,
-          borderRadius: BorderRadius.circular(24),
-          border: Border.all(color: palette.hairline),
-          boxShadow: const <BoxShadow>[
-            BoxShadow(
-              color: Color(0x28000000),
-              blurRadius: 20,
-              offset: Offset(0, 8),
-            ),
-          ],
-        ),
-        child: Row(
-          children: <Widget>[
-            ClipRRect(
-              borderRadius: BorderRadius.circular(18),
-              child: SizedBox(
-                width: 112,
-                height: double.infinity,
-                child: AppNetworkImage(
-                  imageUrl: place.heroImageUrl,
-                  fallbackColor: place.category.color,
-                  fallbackIcon: place.category.icon,
-                ),
-              ),
-            ),
-            const SizedBox(width: 14),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: <Widget>[
-                  Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      Row(
-                        children: <Widget>[
-                          Expanded(
-                            child: Text(
-                              '${place.city.toUpperCase()} • ${place.department.name.toUpperCase()}',
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: AppTheme.monoMeta(
-                                context,
-                                color: palette.terracotta,
-                                fontSize: 9.5,
-                              ),
-                            ),
-                          ),
-                          if (isVisited)
-                            const Icon(
-                              Icons.verified_rounded,
-                              size: 16,
-                              color: Color(0xFF1F7A53),
-                            ),
-                        ],
-                      ),
-                      const SizedBox(height: 4),
-                      Text(
-                        place.name,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTheme.editorialSerif(
-                          context,
-                          fontSize: 17,
-                          height: 1.15,
-                        ),
-                      ),
-                    ],
-                  ),
-                  Row(
-                    children: <Widget>[
-                      Expanded(
-                        child: FilledButton(
-                          style: FilledButton.styleFrom(
-                            padding: const EdgeInsets.symmetric(vertical: 8),
-                            minimumSize: const Size(0, 36),
-                          ),
-                          onPressed: onOpenDetail,
-                          child: const Text('Explorer'),
-                        ),
-                      ),
-                      const SizedBox(width: 8),
-                      IconButton.outlined(
-                        tooltip: 'Itinéraire GPS',
-                        onPressed: onOpenDirections,
-                        icon: const Icon(Icons.directions_rounded, size: 18),
-                      ),
-                    ],
-                  ),
-                ],
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _GlassMapPill extends StatelessWidget {
-  const _GlassMapPill({required this.child});
-
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) {
-    final palette = context.palette;
-    return ClipRRect(
-      borderRadius: BorderRadius.circular(999),
-      child: BackdropFilter(
-        filter: ImageFilter.blur(sigmaX: 12, sigmaY: 12),
+        alignment: Alignment.center,
         child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
+          width: 5,
+          height: 5,
           decoration: BoxDecoration(
-            color: palette.surface.withValues(alpha: 0.88),
-            borderRadius: BorderRadius.circular(999),
-            border: Border.all(color: palette.hairline),
-          ),
-          child: child,
-        ),
-      ),
-    );
-  }
-}
-
-class _ZoneShortcut extends StatelessWidget {
-  const _ZoneShortcut({required this.label, required this.onTap});
-
-  final String label;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final palette = context.palette;
-    return GestureDetector(
-      onTap: onTap,
-      child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 8),
-        decoration: BoxDecoration(
-          color: palette.dockBackground,
-          borderRadius: BorderRadius.circular(999),
-        ),
-        child: Text(
-          label,
-          style: AppTheme.monoMeta(
-            context,
-            color: palette.dockForeground,
-            fontSize: 10,
+            color: isVisited ? Colors.white : palette.surface,
+            shape: BoxShape.circle,
           ),
         ),
       ),
@@ -552,18 +550,49 @@ class _ZoneShortcut extends StatelessWidget {
   }
 }
 
-class _MapCategoryPill extends StatelessWidget {
-  const _MapCategoryPill({
+class _RegionTab extends StatelessWidget {
+  const _RegionTab({
     required this.label,
-    required this.icon,
-    required this.color,
     required this.selected,
     required this.onTap,
   });
 
   final String label;
-  final IconData icon;
-  final Color color;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final palette = context.palette;
+    return PressableScale(
+      onTap: onTap,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 200),
+        padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 7),
+        decoration: BoxDecoration(
+          color: selected ? palette.ink : Colors.transparent,
+          borderRadius: BorderRadius.circular(999),
+        ),
+        child: Text(
+          label,
+          style: Theme.of(context).textTheme.bodySmall?.copyWith(
+            fontWeight: FontWeight.w600,
+            color: selected ? palette.canvas : palette.ink,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _SheetFilterPill extends StatelessWidget {
+  const _SheetFilterPill({
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
   final bool selected;
   final VoidCallback onTap;
 
@@ -572,31 +601,164 @@ class _MapCategoryPill extends StatelessWidget {
     final palette = context.palette;
     return Padding(
       padding: const EdgeInsets.only(right: 8),
-      child: GestureDetector(
+      child: PressableScale(
         onTap: onTap,
         child: AnimatedContainer(
           duration: const Duration(milliseconds: 200),
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+          padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 7.5),
           decoration: BoxDecoration(
-            color: selected ? color : palette.surface.withValues(alpha: 0.92),
+            color: selected ? palette.ink : palette.canvasSubtle,
             borderRadius: BorderRadius.circular(999),
-            border: Border.all(color: selected ? color : palette.hairline),
           ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
+          child: Text(
+            label,
+            style: Theme.of(context).textTheme.bodySmall?.copyWith(
+              fontWeight: FontWeight.w600,
+              color: selected ? palette.canvas : palette.inkSecondary,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _SelectedPlaceBanner extends StatelessWidget {
+  const _SelectedPlaceBanner({
+    required this.place,
+    required this.isVisited,
+    required this.onClose,
+    required this.onOpenDetail,
+    required this.onDirections,
+  });
+
+  final Place place;
+  final bool isVisited;
+  final VoidCallback onClose;
+  final VoidCallback onOpenDetail;
+  final VoidCallback onDirections;
+
+  @override
+  Widget build(BuildContext context) {
+    final palette = context.palette;
+    return Container(
+      margin: const EdgeInsets.fromLTRB(20, 12, 20, 8),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: palette.canvasSubtle,
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Column(
+        children: <Widget>[
+          Row(
             children: <Widget>[
-              Icon(icon, size: 15, color: selected ? Colors.white : color),
-              const SizedBox(width: 6),
-              Text(
-                label,
-                style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                  fontSize: 12,
-                  color: selected ? Colors.white : palette.ink,
+              ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: SizedBox(
+                  width: 66,
+                  height: 66,
+                  child: AppNetworkImage(imageUrl: place.heroImageUrl),
+                ),
+              ),
+              const SizedBox(width: 13),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    Text(
+                      place.name,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      '${place.city} · ${place.department.name}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: Theme.of(context).textTheme.bodySmall,
+                    ),
+                    if (isVisited) ...<Widget>[
+                      const SizedBox(height: 3),
+                      Text(
+                        'Tamponné · ${place.department.stampCode}',
+                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                          color: palette.accent,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+              PressableScale(
+                onTap: onClose,
+                child: Padding(
+                  padding: const EdgeInsets.all(4),
+                  child: Icon(
+                    Icons.close_rounded,
+                    size: 18,
+                    color: palette.inkTertiary,
+                  ),
                 ),
               ),
             ],
           ),
-        ),
+          const SizedBox(height: 12),
+          Row(
+            children: <Widget>[
+              Expanded(
+                child: PressableScale(
+                  onTap: onOpenDetail,
+                  child: Container(
+                    height: 40,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      color: palette.accent,
+                      borderRadius: BorderRadius.circular(999),
+                    ),
+                    child: Text(
+                      'Voir la fiche',
+                      style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                        color: Colors.white,
+                        fontSize: 13,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              PressableScale(
+                onTap: onDirections,
+                child: Container(
+                  height: 40,
+                  padding: const EdgeInsets.symmetric(horizontal: 14),
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: palette.surface,
+                    borderRadius: BorderRadius.circular(999),
+                  ),
+                  child: Row(
+                    children: <Widget>[
+                      Icon(
+                        Icons.near_me_outlined,
+                        size: 15,
+                        color: palette.ink,
+                      ),
+                      const SizedBox(width: 5),
+                      Text(
+                        'Y aller',
+                        style: Theme.of(
+                          context,
+                        ).textTheme.titleSmall?.copyWith(fontSize: 13),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ],
       ),
     );
   }

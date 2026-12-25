@@ -6,7 +6,6 @@ import 'package:benin_tour/core/widgets/home_shell_page.dart';
 import 'package:benin_tour/features/auth/domain/entities/auth_session.dart';
 import 'package:benin_tour/features/auth/presentation/controllers/auth_controller.dart';
 import 'package:benin_tour/features/auth/presentation/pages/welcome_page.dart';
-import 'package:benin_tour/features/favorites/presentation/pages/favorites_page.dart';
 import 'package:benin_tour/features/map/presentation/pages/map_page.dart';
 import 'package:benin_tour/features/passport/presentation/pages/passport_page.dart';
 import 'package:benin_tour/features/places/domain/entities/place.dart';
@@ -18,13 +17,18 @@ import 'routes.dart';
 
 final _rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'root');
 
-/// Instance unique de GoRouter (jamais recréée au changement d'auth grâce à `ref.listen`).
-/// Corrige définitivement le blocage du mode invité (`AuthGuest` -> accès complet).
+/// Instance unique de GoRouter :
+/// - À chaque lancement à froid (`openingDismissedProvider == false`), affiche toujours
+///   l'ouverture vidéo `WelcomePage` (même si une session Google existe déjà).
+/// - Une fois franchie via le Slider Google ou « Entrer → », ouvre les 3 espaces.
 final goRouterProvider = Provider<GoRouter>((ref) {
   final refreshNotifier = ValueNotifier<int>(0);
   ref.onDispose(refreshNotifier.dispose);
 
   ref.listen<AuthSession>(authControllerProvider, (_, _) {
+    refreshNotifier.value++;
+  });
+  ref.listen<bool>(openingDismissedProvider, (_, _) {
     refreshNotifier.value++;
   });
 
@@ -34,17 +38,20 @@ final goRouterProvider = Provider<GoRouter>((ref) {
     refreshListenable: refreshNotifier,
     redirect: (context, state) {
       final session = ref.read(authControllerProvider);
-      final location = state.matchedLocation;
-      final isWelcome = location == Routes.welcome;
+      final openingDismissed = ref.read(openingDismissedProvider);
+      final isWelcome = state.matchedLocation == Routes.welcome;
+
+      // Tant que l'utilisateur n'a pas quitté la vidéo d'ouverture sur ce lancement
+      if (!openingDismissed) {
+        return isWelcome ? null : Routes.welcome;
+      }
 
       if (session is AuthUnknown) return null;
 
-      // Invité ou connecté Google -> accès libre à l'app
       if (session.canEnterApp) {
         return isWelcome ? Routes.explore : null;
       }
 
-      // Non authentifié -> retour écran de bienvenue
       return isWelcome ? null : Routes.welcome;
     },
     routes: <RouteBase>[
@@ -78,21 +85,11 @@ final goRouterProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-            initialLocation: Routes.favorites,
+            initialLocation: Routes.notebook,
             routes: <RouteBase>[
               GoRoute(
-                path: Routes.favorites,
-                name: Routes.favorites,
-                builder: (context, state) => const FavoritesPage(),
-              ),
-            ],
-          ),
-          StatefulShellBranch(
-            initialLocation: Routes.passport,
-            routes: <RouteBase>[
-              GoRoute(
-                path: Routes.passport,
-                name: Routes.passport,
+                path: Routes.notebook,
+                name: Routes.notebook,
                 builder: (context, state) => const PassportPage(),
               ),
             ],

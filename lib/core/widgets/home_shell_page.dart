@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import 'package:benin_tour/features/favorites/presentation/controllers/favorites_controller.dart';
+import 'package:benin_tour/features/places/presentation/controllers/places_controller.dart';
+import 'package:benin_tour/features/places/presentation/widgets/spotlight_search_sheet.dart';
 import 'floating_glass_dock.dart';
 
 class HomeShellPage extends ConsumerWidget {
@@ -19,8 +21,12 @@ class HomeShellPage extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final favoritesCount =
-        ref.watch(favoritesControllerProvider).asData?.value.length ?? 0;
+    final hasFavorites =
+        (ref.watch(favoritesControllerProvider).asData?.value.isNotEmpty ??
+        false);
+    final filter = ref.watch(exploreFilterProvider);
+    final hasSpotlightFilter =
+        filter.query.isNotEmpty || filter.department != null;
 
     return Scaffold(
       extendBody: true,
@@ -28,9 +34,11 @@ class HomeShellPage extends ConsumerWidget {
       bottomNavigationBar: FloatingGlassDock(
         currentIndex: navigationShell.currentIndex,
         onSelected: _onSelected,
+        orbActive: hasSpotlightFilter,
+        onOrbTap: () => showSpotlightSearchSheet(context),
         items: <FloatingDockItem>[
           const FloatingDockItem(
-            label: 'Explorer',
+            label: 'Accueil',
             icon: Icons.explore_outlined,
             activeIcon: Icons.explore_rounded,
           ),
@@ -40,15 +48,10 @@ class HomeShellPage extends ConsumerWidget {
             activeIcon: Icons.map_rounded,
           ),
           FloatingDockItem(
-            label: 'Favoris',
-            icon: Icons.bookmark_border_rounded,
-            activeIcon: Icons.bookmark_rounded,
-            badgeCount: favoritesCount,
-          ),
-          const FloatingDockItem(
-            label: 'Passeport',
-            icon: Icons.workspace_premium_outlined,
-            activeIcon: Icons.workspace_premium_rounded,
+            label: 'Carnet',
+            icon: Icons.book_outlined,
+            activeIcon: Icons.book_rounded,
+            hasDot: hasFavorites,
           ),
         ],
       ),
