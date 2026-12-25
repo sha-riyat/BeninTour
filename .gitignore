@@ -47,8 +47,10 @@ app.*.map.json
 # Android Kotlin session files (IDE)
 /android/.kotlin/
 
-# Android release signing secrets
+# Android release signing secrets & local APK exports
 /android/key.properties
+/releases/
+*.apk
 *.jks
 *.keystore
 firebase/seed/service-account.json
